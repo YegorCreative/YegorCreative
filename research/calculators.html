@@ -121,11 +121,11 @@ table.fout td.edge{color:var(--muted)}
 <body>
 <div class="w">
 <header class="intro">
-<span class="eyebrow">Exam 1 · Exam 2 · Final · Calculators</span>
+<span class="eyebrow">Course formulas</span>
 <h1>Calculators</h1>
-<p>Every formula from the course in one place. Each calculator also shows the <b>setup</b>: the equation with your numbers in it, which is what she wants on tests. For <b>studying and labs only</b>: her exams have no calculator and run in Honorlock.</p>
+<p>Every formula from the course in one place. Each calculator also shows the <b>setup</b>: the equation with your numbers in it, which is the setup she wants to see. For <b>studying and labs only</b>: the written checks have no calculator and run in Honorlock.</p>
 <label class="find"><span class="sr">Find a calculator</span><input class="inp" id="cfind" type="search" placeholder="Search: density, mired, lens, SNR, filter…" autocomplete="off"></label>
-<nav class="toc" aria-label="Groups"><a href="#g-e1">Exam 1</a><a href="#g-e2">Exam 2</a><a href="#g-fin">Final</a><a href="#g-filter">Filter math checker</a></nav>
+<nav class="toc" aria-label="Groups"><a href="#g-e1">Light &amp; exposure</a><a href="#g-e2">Sensors &amp; lenses</a><a href="#g-fin">Perspective</a><a href="#g-filter">Filter math checker</a></nav>
 </header>
 <div id="calcs"></div>
 
@@ -223,7 +223,7 @@ var C=[
  in:[['f1','Lens now (mm)',24],['d1','Distance now',5],['f2','New lens (mm)',200]],
  run:function(v){var d=v.d1*v.f2/v.f1;return{r:'stand about <b>'+f(d,1)+'</b> away',s:v.d1+' × '+v.f2+' ÷ '+v.f1+' = '+f(d,1)};}}
 ];
-var G={e1:['g-e1','Exam 1'],e2:['g-e2','Exam 2'],fin:['g-fin','Final']},h='';
+var G={e1:['g-e1','Light & exposure'],e2:['g-e2','Sensors & lenses'],fin:['g-fin','Perspective']},h='';
 ['e1','e2','fin'].forEach(function(g){h+='<section class="topic" id="'+G[g][0]+'"><div class="th"><span class="num">'+(g==='e1'?'1':g==='e2'?'2':'F')+'</span><div><h2>'+G[g][1]+'</h2><p>'+C.filter(function(c){return c.g===g;}).length+' calculators</p></div></div><div class="cgrid">';
  C.filter(function(c){return c.g===g;}).forEach(function(c){h+='<div class="calc" id="c-'+c.id+'" data-k="'+(c.t+' '+c.k).toLowerCase()+'"><h3>'+c.t+'</h3><div class="cfx">'+c.fx+'</div>';
   if(c.special==='eq'){h+='<div class="cin"><label>Base ISO<select class="inp" id="eqI"></select></label><label>Base shutter<select class="inp" id="eqS"></select></label><label>Base f-number<select class="inp" id="eqF"></select></label><label>Change<select class="inp" id="eqC"><option value="S">Shutter speed</option><option value="F">f-number</option><option value="I">ISO</option></select></label><label>To<select class="inp" id="eqN"></select></label><label>Compensate with<select class="inp" id="eqK"></select></label></div><div class="cres" id="eqO" aria-live="polite"></div>';}

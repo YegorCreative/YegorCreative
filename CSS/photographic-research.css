@@ -17,9 +17,47 @@
 }
 
 .research-page .research-intro {
-  margin: 0 0 24px;
+  margin: 0 0 18px;
   max-width: 40rem;
   color: #4b5563;
   font-size: 1.05rem;
   line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.research-page) {
+    scroll-behavior: smooth;
+  }
+}
+
+.research-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 28px;
+  padding: 2px 0 0;
+}
+
+.research-jumps a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(124, 58, 237, 0.22);
+  background: #fff;
+  color: #4c1d95;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.research-jumps a:hover {
+  border-color: #7c3aed;
+  background: #f3e8ff;
+}
+
+.research-jumps a:focus-visible {
+  outline: 3px solid #7c3aed;
+  outline-offset: 3px;
 }

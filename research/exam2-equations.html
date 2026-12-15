@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Exam 2 Equations</title>
+<title>Equations: Sensors &amp; Exposure</title>
 <style>
 /* ===== Equation Flashcards v2: all styles scoped under .eqf ===== */
 .eqf{
@@ -14,7 +14,7 @@
 .eqf *{box-sizing:border-box}
 .eqf-wrap{max-width:1040px;margin:0 auto}
 .eqf-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
-.eqf h2.eqf-title{font-size:30px;margin:0 0 4px;letter-spacing:-.01em}
+.eqf h1.eqf-title{font-size:30px;margin:0 0 4px;letter-spacing:-.01em}
 .eqf .eqf-intro{color:var(--eqf-muted);margin:0;max-width:52ch}
 .eqf-legend{display:flex;gap:8px;flex-wrap:wrap}
 .eqf-chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--cs);color:var(--c)}
@@ -104,7 +104,7 @@
 <section class="eqf" aria-labelledby="eqf-heading">
 <div class="eqf-wrap">
 <div class="eqf-top">
-<div><h2 class="eqf-title" id="eqf-heading">Exam 2 Equations</h2>
+<div><h1 class="eqf-title" id="eqf-heading">Equations: Sensors &amp; Exposure</h1>
 <p class="eqf-intro">Say the formula out loud first, then tap a card to check yourself. New cards are added after every lab until Oct 30.</p></div>
 <div class="eqf-legend" id="eqf-legend"></div>
 </div>
@@ -162,7 +162,7 @@ var CARDS=[
  table:[["Bits","Levels","Values"],["1","2","0–1"],["8","256","0–255"],["12","4,096","0–4,095"],["14","16,384","0–16,383"],["16","65,536","0–65,535"]],
  steps:["levels = 2^bits","= 2^10","= 1,024 levels","values 0 – 1,023"],given:"A 10-bit image",
  note:"8 bits = 1 byte. Kilobyte: 1,000 bytes (decimal) or 1,024 bytes (binary).",
- trick:"<b>Each bit doubles.</b> 8 bits → 256, so 0–255 (not 1–256!). A favorite test question.",
+ trick:"<b>Each bit doubles.</b> 8 bits → 256, so 0–255 (not 1–256!). A favorite one to remember.",
  q:"How many levels does a 14-bit raw have?",a:"2^14 = 16,384 levels (0–16,383)"},
 {g:"lec",ic:"lens",name:"Lens Equation",formula:"1/f = 1/u + 1/v",
  what:"Connects the focal length (f) with the object distance (u) and the image distance (v). Measure u and v, add the reciprocals, and FLIP the result to get f.",
@@ -183,7 +183,7 @@ var CARDS=[
  parts:["<b>d</b> = sensor diagonal (43.3 mm full frame)","<b>f</b> = focal length","A crop sensor narrows the view (APS-C ≈ ×1.5)"],
  table:[["Full frame","Angle (diagonal)"],["20 mm","≈ 94°"],["50 mm","≈ 47°"],["300 mm","≈ 8°"]],
  steps:["AOV = 2 × arctan(43.3 ÷ (2 × 50))","= 2 × arctan(0.433)","= 2 × 23.4°","≈ 47°"],given:"50 mm lens on full frame",
- note:"Formula = beyond the lecture. On the exam, know the table and the ideas.",
+ note:"Formula = beyond the lecture. Know the table and the ideas.",
  trick:"<b>Zoom in = see less.</b> Walk closer = change perspective.",
  q:"Which lens sees more of the scene: 28 mm or 200 mm?",a:"28 mm (wider angle of view)"},
 {g:"lec",ic:"lens",name:"Diopters (Supplemental Lenses)",formula:"D = 1 / f   (f in meters)\nf = 1 / D\nD_combined = D + D_s",
@@ -215,7 +215,7 @@ var CARDS=[
  parts:["<b>H</b> = hyperfocal distance","Read it off the lens's <b>depth of field scale</b>","Great for landscapes (foreground + mountains sharp)"],
  table:[["Focused at","Sharp zone"],["∞ (f/22)","20 ft → ∞"],["20 ft (H)","≈ 13 ft → ∞ (her scale)"],["Gain","≈ 7 ft"]],
  steps:["At ∞, f/22: sharp from 20 ft","So H = 20 ft","Set ∞ on the other f/22 mark","Now sharp from ≈ 13 ft to ∞"],given:"Her lens DOF scale at f/22",
- note:"Theory says H ÷ 2 (10 ft); her scale reading gave ~13 ft. Use her numbers on the exam. (Beyond: H = f² ÷ (N × c) + f.)",
+ note:"Theory says H ÷ 2 (10 ft); her scale reading gave ~13 ft. Use her numbers from class. (Beyond: H = f² ÷ (N × c) + f.)",
  trick:"<b>Focus at H, get half of H to infinity.</b>",
  q:"H = 30 ft. You focus at 30 ft. What is sharp?",a:"From 15 ft to infinity"},
 {g:"lec",ic:"lens",name:"Handheld Shutter Rule",formula:"slowest shutter = 1 ÷ (f × crop)",
@@ -283,7 +283,7 @@ function show(i,scroll){var c=CARDS[i];cur=i;colorize(panel,c.g);
  if(c.table){h+='<div class="eqf-sec" style="overflow-x:auto">'+(c.tcap?'<h4>'+c.tcap+'</h4>':'')+'<table>'+c.table.map(function(r,ri){return'<tr>'+r.map(function(x){return ri?'<td>'+x+'</td>':'<th>'+x+'</th>';}).join('')+'</tr>';}).join('')+'</table></div>';}
  h+='<div class="eqf-sec"><h4>Worked example · '+esc(c.given)+'</h4><ol class="eqf-steps">'+c.steps.map(function(s,si){return'<li'+(si===c.steps.length-1?' class="last"':'')+'>'+esc(s)+'</li>';}).join('')+'</ol>'+(c.note?'<p class="eqf-note">'+esc(c.note)+'</p>':'')+'</div>';
  h+='<div class="eqf-trick">'+BULB+'<div>'+c.trick+'</div></div>';
- h+='<div class="eqf-check"><h4 style="margin:0;font-size:12px;letter-spacing:.1em;color:var(--eqf-muted)">TEST YOURSELF</h4><div>'+esc(c.q)+'</div><button class="eqf-reveal" type="button">Show answer</button><div class="eqf-ans" hidden>'+esc(c.a)+'</div></div>';
+ h+='<div class="eqf-check"><h4 style="margin:0;font-size:12px;letter-spacing:.1em;color:var(--eqf-muted)">CHECK YOURSELF</h4><div>'+esc(c.q)+'</div><button class="eqf-reveal" type="button">Show answer</button><div class="eqf-ans" hidden>'+esc(c.a)+'</div></div>';
  mb.innerHTML=h;
  var rb=mb.querySelector('.eqf-reveal');rb.addEventListener('click',function(){rb.hidden=true;mb.querySelector('.eqf-ans').hidden=false;});
  cards.forEach(function(b,k){b.classList.toggle('is-open',k===i);b.setAttribute('aria-expanded',k===i?'true':'false');});

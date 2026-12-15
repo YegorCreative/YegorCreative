@@ -5,7 +5,7 @@
 </head><body>
 <div class="w">
 <header class="intro">
-<span class="eyebrow">Exam 2 · Lecture notes</span>
+<span class="eyebrow">Part 2 · Lecture notes</span>
 <h1>Oct 5 · Formats &amp; compression</h1>
 </header>
 <nav class="lnav" aria-label="Lectures"><a href="lecture-oct02.html">← Oct 2</a><a href="lectures.html">All lectures</a><a href="lecture-oct16.html">Oct 16 →</a></nav>
@@ -34,13 +34,13 @@
 <section class="topic" id="f3" aria-labelledby="fh3">
 <div class="th"><span class="num">03</span><div><h2 id="fh3">TIFF</h2><p>Tagged Image File Format</p></div></div>
 <ul class="clean"><li>Created by <b>Aldus</b> in <b>1986</b>, owned by <b>Adobe</b> since <b>1994</b>. Originally made for <b>scanners</b> and desktop publishing.</li><li>Flexible raster format: <b>grayscale, RGB, CMYK, CIELAB, indexed</b> color; <b>8, 16 or 32 bits per channel</b>; <b>layers</b>; <b>alpha channels</b>.</li><li>Compression: <b>none, lossless, or lossy</b>, your choice.</li><li>Classic TIFF uses <b>32-bit offsets</b>, so the max is <b>4 GB</b>. <b>BigTIFF</b> uses <b>64-bit offsets</b> for bigger files (scientific and medical images).</li></ul>
-<div class="beyond"><b>Beyond the lecture</b>In class: Adobe charges a licensing fee, so not every program offers TIFF (use that on the exam). For reference, the TIFF 6.0 specification itself is published openly.</div>
+<div class="beyond"><b>Beyond the lecture</b>In class: Adobe charges a licensing fee, so not every program offers TIFF (use that in class). For reference, the TIFF 6.0 specification itself is published openly.</div>
 <div class="check" data-q="f3"></div>
 </section>
 
 <section class="topic pick" id="f4" aria-labelledby="fh4">
 <div class="th"><span class="num">04</span><div><h2 id="fh4">JPEG</h2><p>Joint Photographic Experts Group</p></div></div>
-<div class="pickbox"><span class="rb">★ Her test pick · Test question</span><div class="pq">What happens when you edit and re-save a JPEG over and over?</div><div class="pa"><b>Generational degradation</b>: it's compressed again every save, so artifacts build up.</div></div><div class="pickbox"><span class="rb">★ Her test pick · Test question (the chart)</span><div class="pq">TIFF vs JPEG: which is better for repeated editing, and which allows transparency?</div><div class="pa"><b>TIFF</b> for both. JPEG degrades every save and has no transparency.</div></div>
+<div class="pickbox"><span class="rb">★ Key idea</span><div class="pq">What happens when you edit and re-save a JPEG over and over?</div><div class="pa"><b>Generational degradation</b>: it's compressed again every save, so artifacts build up.</div></div><div class="pickbox"><span class="rb">★ Key idea · the chart</span><div class="pq">TIFF vs JPEG: which is better for repeated editing, and which allows transparency?</div><div class="pa"><b>TIFF</b> for both. JPEG degrades every save and has no transparency.</div></div>
 <ul class="clean"><li>JPEG is <b>both a file format and a lossy compression method</b>. Lossy = data thrown away is gone.</li><li><b>8 bits per channel only.</b> Can embed a color profile. Small files (about <b>500 KB – 8 MB</b>). <b>.jpg = .jpeg</b>. Designed for efficient <b>distribution</b>.</li><li><b>Generational degradation:</b> every re-save compresses an already compressed file, and artifacts pile up fast. Editing a JPEG? Save it as TIFF or PSD first.</li><li>In-camera JPEG: <b>white balance, tone, color, sharpening, noise reduction and compression are baked in</b>. Get it right in camera (custom white balance, User 1/User 2 settings).</li></ul>
 <div class="box"><label for="jq"><b>JPEG quality: <span id="jqv">50</span></b> · re-saves: <span id="jgv">1</span></label><input type="range" id="jq" min="1" max="100" value="50" aria-label="JPEG quality"><div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn" id="jresave">Re-save again</button><button type="button" class="btn" id="jreset">Start over</button></div>
 <div class="two"><div><canvas id="jsrc" class="pix" width="96" height="96" aria-label="Original detail"></canvas><p class="cap">Original (zoomed)</p></div><div><canvas id="jout" class="pix" width="96" height="96" aria-label="JPEG result"></canvas><p class="cap" id="jcap"></p></div></div></div>
@@ -93,7 +93,7 @@
 <div class="box"><h3>Stair-stepping</h3><p>Diagonal edges turn into steps. Say <b>"stair-stepping"</b>, not "jaggies" (sounds amateur).</p></div>
 <div class="box"><h3>Pixelation = NOT an artifact</h3><p>Zooming to 3200% just magnifies pixels. That's magnification, not damage.</p></div>
 </div>
-<div class="beyond"><b>Beyond the lecture</b>On the exam, use "posterization is a JPEG artifact". In practice, banding can also appear when an 8-bit image is pushed hard in editing. That's one more reason to edit at 16 bits.</div>
+<div class="beyond"><b>Beyond the lecture</b>In class, use "posterization is a JPEG artifact". In practice, banding can also appear when an 8-bit image is pushed hard in editing. That's one more reason to edit at 16 bits.</div>
 <div class="box"><h3>See aliasing (moiré) happen</h3><label for="alias"><b>Pixels across: <span id="aliasv">400</span></b></label><input type="range" id="alias" min="40" max="400" step="10" value="400" aria-label="Sampling resolution">
 <canvas id="aliasc" class="pix" width="400" height="400" aria-label="Fine circular pattern that develops false moiré rings when under-sampled" style="max-width:360px;margin:0 auto"></canvas>
 <p class="cap" id="aliascap">Fine rings sampled with enough pixels look right. Lower the pixels and <b>false patterns (moiré)</b> appear that aren't really there.</p></div>

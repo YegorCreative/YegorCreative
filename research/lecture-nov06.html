@@ -5,7 +5,7 @@
 </head><body>
 <div class="w">
 <header class="intro">
-<span class="eyebrow">Final · Lecture notes</span>
+<span class="eyebrow">Part 3 · Lecture notes</span>
 <h1>Nov 6 · Digital filters</h1>
 </header>
 <nav class="lnav" aria-label="Lectures"><a href="lecture-nov02.html">← Nov 2</a><a href="lectures.html">All lectures</a></nav>
@@ -48,13 +48,13 @@
 <tr><td>Bilinear</td><td>Linear in <b>both</b> directions, using the pixel above, below, left and right. Good for photos, but black text turns <b>gray</b> (less contrast and sharpness).</td></tr>
 <tr><td>Bicubic</td><td>Uses a <b>cubic</b> (third-power) equation and many more neighbors. Best for pictorial images. <b>Bicubic smoother</b> for enlarging, <b>bicubic sharper</b> for reducing.</td></tr>
 </tbody></table></div>
-<p class="note">She said bicubic uses "15 of the closest neighbors". Most references say 16 (a 4 × 4 block). If it shows up on a test, ask her which number she wants.</p>
+<p class="note">She said bicubic uses "15 of the closest neighbors". Most references say 16 (a 4 × 4 block). If she asks, confirm which number she wants.</p>
 <div class="check" data-q="z3"></div>
 </section>
 
 <section class="topic pick" id="z4" aria-labelledby="zh4">
-<div class="th"><span class="num">04</span><div><h2 id="zh4">Pixel point vs pixel group processing</h2><p>"I can guarantee you're going to have to define these on a test"</p></div></div>
-<div class="pickbox"><span class="rb">★ Her test pick · "Guarantee" you'll define these</span><div class="pq">What is pixel point processing, and what is pixel group processing?</div><div class="pa"><b>Point:</b> changes <b>one pixel</b> without looking at its neighbors.<br><b>Group:</b> changes the <b>center pixel</b> using the pixels <b>around it</b>.</div></div>
+<div class="th"><span class="num">04</span><div><h2 id="zh4">Pixel point vs pixel group processing</h2><p>Key idea: define these</p></div></div>
+<div class="pickbox"><span class="rb">★ Key idea · "Guarantee" you'll define these</span><div class="pq">What is pixel point processing, and what is pixel group processing?</div><div class="pa"><b>Point:</b> changes <b>one pixel</b> without looking at its neighbors.<br><b>Group:</b> changes the <b>center pixel</b> using the pixels <b>around it</b>.</div></div>
 <div class="two">
 <div class="box"><h3>Point</h3><ul class="clean"><li>Fixing a <b>hot or bad pixel</b> by hand</li><li>A dust speck</li><li>Her example: a green bad pixel in a pupil's highlight. Group processing would turn it gray, so fix just that pixel.</li></ul></div>
 <div class="box"><h3>Group</h3><ul class="clean"><li><b>Scaling</b> (resizing)</li><li>Altering scene details</li><li>All <b>spatial filters</b>: blur, sharpen, edge finding</li></ul></div>

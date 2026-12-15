@@ -5,7 +5,7 @@
 </head><body>
 <div class="w">
 <header class="intro">
-<span class="eyebrow">Exam 2 · Lecture notes</span>
+<span class="eyebrow">Part 2 · Lecture notes</span>
 <h1>Oct 2 · RAW &amp; files</h1>
 </header>
 <nav class="lnav" aria-label="Lectures"><a href="lecture-sep28.html">← Sep 28</a><a href="lectures.html">All lectures</a><a href="lecture-oct05.html">Oct 5 →</a></nav>
@@ -59,8 +59,8 @@
 </section>
 
 <section class="topic pick" id="r5" aria-labelledby="rh5">
-<div class="th"><span class="num">05</span><div><h2 id="rh5">RAW vs JPEG</h2><p>"A really good test question"</p></div></div>
-<div class="pickbox"><span class="rb">★ Her test pick · “A really good test question”</span><div class="pq">Compared with a JPEG, a RAW file has…</div><div class="pa"><b>Higher</b> dynamic range, <b>lower</b> contrast, <b>less</b> sharp, and it's <b>not ready for output</b>.</div></div><div class="pickbox"><span class="rb">★ Her test pick · Test question</span><div class="pq">Which file is bigger: the RAW file or the demosaiced image?</div><div class="pa">The <b>demosaiced</b> image.</div></div>
+<div class="th"><span class="num">05</span><div><h2 id="rh5">RAW vs JPEG</h2><p>Key idea</p></div></div>
+<div class="pickbox"><span class="rb">★ Key idea</span><div class="pq">Compared with a JPEG, a RAW file has…</div><div class="pa"><b>Higher</b> dynamic range, <b>lower</b> contrast, <b>less</b> sharp, and it's <b>not ready for output</b>.</div></div><div class="pickbox"><span class="rb">★ Key idea</span><div class="pq">Which file is bigger: the RAW file or the demosaiced image?</div><div class="pa">The <b>demosaiced</b> image.</div></div>
 <div class="tw"><table><thead><tr><th></th><th>RAW (before processing)</th><th>JPEG</th></tr></thead><tbody>
 <tr><td>Dynamic range</td><td><b>Higher</b></td><td>Lower</td></tr>
 <tr><td>Contrast</td><td><b>Lower</b></td><td>Higher (added in processing)</td></tr>
@@ -77,7 +77,7 @@
 
 <section class="topic pick" id="r6" aria-labelledby="rh6">
 <div class="th"><span class="num">06</span><div><h2 id="rh6">Bit depth ≠ dynamic range</h2><p>Levels vs the useful range</p></div></div>
-<div class="pickbox"><span class="rb">★ Her test pick · Test question</span><div class="pq">What values can one channel of an 8-bit image hold?</div><div class="pa"><b>0 to 255</b> (256 levels)</div></div>
+<div class="pickbox"><span class="rb">★ Key idea</span><div class="pq">What values can one channel of an 8-bit image hold?</div><div class="pa"><b>0 to 255</b> (256 levels)</div></div>
 <div class="formula">gray levels = 2<sup>bits</sup></div>
 <div class="box"><label for="bits"><b><span id="bv">8</span> bits → <span id="blv">256</span> levels</b> <span class="note" id="brange"></span></label><input type="range" id="bits" min="1" max="16" value="8" aria-label="Bit depth"><canvas id="bitc" width="480" height="70" aria-label="Gradient at the chosen bit depth"></canvas><p class="cap" id="bcap"></p></div>
 <div class="tw"><table><thead><tr><th>Bits</th><th>Levels</th><th>Values</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>0–1</td></tr><tr><td><b>8 (JPEG)</b></td><td><b>256</b></td><td><b>0–255</b></td></tr><tr><td>12 (raw)</td><td>4,096</td><td>0–4,095</td></tr><tr><td>14</td><td>16,384</td><td>0–16,383</td></tr><tr><td>16</td><td>65,536</td><td>0–65,535</td></tr></tbody></table></div>
@@ -95,7 +95,7 @@
 <div class="box"><h3>Photoshop layers</h3><p>Turn a layer off and the base image is untouched.</p></div>
 </div>
 <div class="box"><h3>.xmp sidecar file</h3><p>Created next to a proprietary RAW when you edit in Adobe Camera Raw. It holds the <b>metadata and edit instructions</b>. Delete it and your edits are gone. Always keep the RAW and its .xmp <b>together</b>.</p></div>
-<div class="trick"><span>💾</span><span><b>Back up!</b> A senior lost three months of capstone work to one failed hard drive with no backup. Remember 3-2-1 from Exam 1.</span></div>
+<div class="trick"><span>💾</span><span><b>Back up!</b> A senior lost three months of capstone work to one failed hard drive with no backup. Remember 3-2-1 from the density and exposure notes.</span></div>
 <div class="check" data-q="r7"></div>
 </section>
 
