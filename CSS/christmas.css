@@ -809,3 +809,64 @@ html.xm-js .xm-fact.reveal.is-in:hover { transform: translateY(-6px); transition
   .xm-fact, .xm-actions a { transition: none; }
   .xm-fact:hover { transform: none; }
 }
+
+/* ---------- story illustrations (scripture card headers) ---------- */
+.xm-paper:has(.xm-paper__art) {
+  padding-top: 11px;
+}
+.xm-paper__art {
+  position: relative;
+  margin: 0 -11px 26px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 2px 2px 0 0;
+  background: var(--xm-paper);
+}
+.xm-paper__art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.xm-paper__art::after {
+  /* soft fade into the card */
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 26%;
+  background: linear-gradient(to bottom, rgba(255, 253, 248, 0), rgba(255, 253, 248, 0.85) 75%, var(--xm-card));
+  pointer-events: none;
+}
+.xm-paper__art::before {
+  /* faint gold hairline where the picture meets the text */
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  z-index: 1;
+  background: linear-gradient(90deg, transparent, rgba(217, 178, 106, 0.55) 20%, rgba(217, 178, 106, 0.55) 80%, transparent);
+}
+.xm-paper:has(.xm-paper__art)::before { z-index: 2; }
+.xm-paper:has(.xm-paper__art) .xm-paper__num,
+.xm-paper:has(.xm-paper__art) .xm-paper__deco { z-index: 3; }
+
+/* gentle reveal of the illustration as its card scrolls in */
+html.xm-js .xm-paper__art img {
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity 900ms ease 120ms, transform 1400ms var(--xm-ease) 120ms;
+}
+html.xm-js .xm-paper.is-in .xm-paper__art img { opacity: 1; transform: none; }
+
+@media (max-width: 640px) {
+  .xm-paper:has(.xm-paper__art) { padding-top: 10px; }
+  .xm-paper__art { margin: 0 -12px 20px; border-radius: 2px 2px 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.xm-js .xm-paper__art img { opacity: 1; transform: none; transition: none; }
+}
