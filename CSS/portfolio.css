@@ -89,6 +89,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 18px;
+  align-items: stretch;
 }
 
 .portfolio-page .pf-card {
@@ -100,6 +101,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  height: 100%;
 }
 
 .portfolio-page .pf-card__title {
@@ -113,12 +115,20 @@
   margin: 0;
   color: var(--fast-muted);
   line-height: 1.6;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  min-height: calc(1.6em * 3);
 }
 
 .portfolio-page .pf-tags {
   display: flex;
   flex-wrap: wrap;
+  align-content: flex-start;
   gap: 8px;
+  min-height: 40px;
 }
 
 .portfolio-page .pf-tag {
@@ -139,7 +149,7 @@
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
-  margin-top: 6px;
+  margin-top: auto;
 }
 
 .portfolio-page .pf-cases {
@@ -228,4 +238,66 @@
   .portfolio-page .pf-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* One 16:10 frame. These beat the later redesign.css app portrait rule. */
+.portfolio-page .pf-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.portfolio-page .pf-card__media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  display: block;
+}
+
+.portfolio-page .pf-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.portfolio-page .pf-card--app .pf-card__media {
+  aspect-ratio: 16 / 10;
+}
+
+.portfolio-page .pf-app-meta {
+  align-items: flex-start;
+}
+
+.featured-work .fw-grid {
+  align-items: stretch;
+}
+
+.featured-work .fw-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.featured-work .fw-card__media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  display: block;
+}
+
+.featured-work .fw-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.featured-work .fw-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.featured-work .fw-link,
+.featured-work .fw-card__links {
+  margin-top: auto;
 }

@@ -377,14 +377,21 @@
 
     const sideH = side ? side.offsetHeight : 0;
     const stackedCount = 3;
-    const used = playPad + winPad + hudH + padH + sideH + gap * stackedCount;
-    const maxH = playH - used;
-    let wellW = Math.min(228, Math.max(180, vw - 48));
-    if (maxH > 0 && wellW * 2 > maxH) wellW = maxH / 2;
-    if (wellW < 180) wellW = 180;
-    const wellH = wellW * 2;
-    playScreen.style.setProperty('--drop-well-w', Math.floor(wellW) + 'px');
-    playScreen.style.setProperty('--drop-well-h', Math.floor(wellH) + 'px');
+    const winBorder = winCs
+      ? (parseFloat(winCs.borderTopWidth) || 0) + (parseFloat(winCs.borderBottomWidth) || 0)
+      : 0;
+    const used = playPad + winPad + winBorder + hudH + padH + sideH + gap * stackedCount;
+    const maxH = Math.max(0, playH - used);
+    let wellW = Math.min(228, Math.max(0, vw - 48));
+    if (wellW * 2 > maxH) wellW = maxH / 2;
+    wellW = Math.floor(wellW);
+    let wellH = wellW * 2;
+    if (wellH > maxH) {
+      wellW = Math.floor(maxH / 2);
+      wellH = wellW * 2;
+    }
+    playScreen.style.setProperty('--drop-well-w', wellW + 'px');
+    playScreen.style.setProperty('--drop-well-h', wellH + 'px');
   }
 
   function startLevel(index) {
