@@ -1,15 +1,4 @@
 /* Photography page */
-.photo-page .mainHeading {
-  background-image: none;
-  min-height: auto;
-}
-
-.photo-page .site-nav a.active {
-  background: var(--fast-gradient);
-  color: #fff;
-  border-color: var(--fast-accent);
-}
-
 .photo-hero {
   padding: 120px 0 56px;
 }

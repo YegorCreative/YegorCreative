@@ -116,6 +116,17 @@
     }
   }
 
+  function readMenuChrome() {
+    const probe = document.createElement('div');
+    probe.style.cssText = 'position:absolute;visibility:hidden;pointer-events:none;height:var(--yc-chrome-top);width:var(--yc-chrome-bottom)';
+    document.body.appendChild(probe);
+    const cs = window.getComputedStyle(probe);
+    const top = clampNumber(parseFloat(cs.height), 0);
+    const bottom = clampNumber(parseFloat(cs.width), 0);
+    probe.remove();
+    return { top, bottom };
+  }
+
   function clampNumber(value, fallback) {
     const n = Number(value);
     return Number.isFinite(n) ? n : fallback;
@@ -125,24 +136,53 @@
     try {
       const vv = window.visualViewport;
       const viewportHeight = vv ? clampNumber(vv.height, window.innerHeight) : window.innerHeight;
-
-      const headerEl = document.querySelector('header.mainHeading');
-      const hudEl = gameScreen.querySelector('.game-hud');
-      const headerH = headerEl ? clampNumber(headerEl.getBoundingClientRect().height, 0) : 0;
-      const hudH = hudEl ? clampNumber(hudEl.getBoundingClientRect().height, 0) : 0;
+      const chrome = readMenuChrome();
+      const chromeTop = chrome.top;
+      const chromeBottom = chrome.bottom;
 
       const pairsCount = getPairsCount();
-      const cards = pairsCount * 2;
-      const rows = Math.max(1, Math.ceil(cards / COLS));
+      const cardCount = pairsCount * 2;
+      const rows = Math.max(1, Math.ceil(cardCount / COLS));
+      const gap = 8;
 
       root.style.setProperty('--games-cols', String(COLS));
       root.style.setProperty('--games-rows', String(rows));
+      root.style.setProperty('--games-gap', gap + 'px');
 
-      // Height is used only to keep easy boards from feeling tiny in a tall window.
-      const availableHeight = Math.max(220, viewportHeight - headerH - hudH - 88);
-      if (availableHeight && rows) {
-        root.style.setProperty('--games-min-stage', `${Math.min(availableHeight, 560)}px`);
+      const stage = gameScreen.querySelector('.game-stage__inner') || board.parentElement;
+      let stageWidth = stage ? stage.clientWidth : 0;
+      if (!stageWidth) {
+        const rail = window.matchMedia('(min-width: 1000px)').matches ? 96 : 0;
+        const viewW = vv ? clampNumber(vv.width, window.innerWidth) : window.innerWidth;
+        stageWidth = Math.max(160, Math.min(520, viewW - rail - 48));
       }
+
+      let hudH = 76;
+      let hintH = 32;
+      let frame = 52;
+      if (!gameScreen.hidden) {
+        const hudEl = gameScreen.querySelector('.game-hud');
+        const hintEl = gameScreen.querySelector('.memoji-hint');
+        const windowEl = gameScreen.querySelector('.memoji-window');
+        if (hudEl) hudH = clampNumber(hudEl.getBoundingClientRect().height, hudH);
+        if (hintEl) hintH = clampNumber(hintEl.getBoundingClientRect().height, hintH);
+        if (windowEl) {
+          const ws = window.getComputedStyle(windowEl);
+          const rowGap = clampNumber(parseFloat(ws.rowGap || ws.gap), 14);
+          frame = clampNumber(parseFloat(ws.paddingTop), 0)
+            + clampNumber(parseFloat(ws.paddingBottom), 0)
+            + rowGap * 2
+            + 16;
+        }
+      }
+
+      const widthCard = (stageWidth - gap * (COLS - 1)) / COLS;
+      const availableHeight = viewportHeight - chromeTop - chromeBottom - hudH - hintH - frame;
+      const heightCard = (availableHeight - gap * (rows - 1)) / rows;
+      const card = Math.max(18, Math.min(widthCard, heightCard));
+
+      root.style.setProperty('--games-card', card.toFixed(2) + 'px');
+      root.style.setProperty('--games-min-stage', Math.max(0, availableHeight).toFixed(2) + 'px');
     } catch {
       // Fail safely: never throw from sizing.
     }

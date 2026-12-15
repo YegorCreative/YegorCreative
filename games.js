@@ -56,7 +56,6 @@
           const viewportHeight = vv ? clampNumber(vv.height, window.innerHeight) : window.innerHeight;
           const viewportWidth = vv ? clampNumber(vv.width, window.innerWidth) : window.innerWidth;
 
-          const headerEl = document.querySelector('header.mainHeading');
           const layoutContainer = root.querySelector('.games-shell > .container');
           const heroEl = root.querySelector('.games-hero');
           const gameInfoEl = root.querySelector('.games-gameinfo');
@@ -64,7 +63,9 @@
           const boardWrapEl = root.querySelector('.games-boardwrap');
           const boardTitleEl = root.querySelector('.games-boardtitle');
 
-          const headerH = headerEl ? clampNumber(headerEl.getBoundingClientRect().height, 0) : 0;
+          const chromeStyle = window.getComputedStyle(document.documentElement);
+          const headerH = clampNumber(parseFloat(chromeStyle.getPropertyValue('--yc-chrome-top')), 0)
+            + clampNumber(parseFloat(chromeStyle.getPropertyValue('--yc-chrome-bottom')), 0);
           const heroH = heroEl ? clampNumber(heroEl.getBoundingClientRect().height, 0) : 0;
           const gameInfoH = gameInfoEl ? clampNumber(gameInfoEl.getBoundingClientRect().height, 0) : 0;
           const controlsH = controlsEl ? clampNumber(controlsEl.getBoundingClientRect().height, 0) : 0;

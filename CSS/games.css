@@ -1417,10 +1417,13 @@ body.game-memoji .games-metric__v {
 
 body.game-memoji .memoji-board {
   display: grid;
-  width: 100%;
+  width: max-content;
   max-width: 100%;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(6px, 2vw, 10px);
+  margin: 0 auto;
+  grid-template-columns: repeat(var(--games-cols, 4), var(--games-card, 64px));
+  grid-template-rows: repeat(var(--games-rows, 6), var(--games-card, 64px));
+  gap: var(--games-gap, 8px);
+  justify-content: center;
 }
 
 body.game-memoji .games-card,
@@ -1434,8 +1437,8 @@ body.game-memoji .games-fallback {
 }
 
 body.game-memoji .games-card {
-  width: 100%;
-  height: auto;
+  width: var(--games-card, 64px);
+  height: var(--games-card, 64px);
   aspect-ratio: 1;
   min-width: 0;
   border-radius: 16px;
@@ -3091,3 +3094,194 @@ body.games-page .game-preview--drop .drop-cell.is-c3 { background: #22c55e; }
 body.games-page .game-preview--drop .drop-cell.is-c4 { background: #ef4444; }
 body.games-page .game-preview--drop .drop-cell.is-c5 { background: #3b82f6; }
 body.games-page .game-preview--drop .drop-cell.is-c6 { background: #f97316; }
+
+/* Play screens fit between the top strip and the tab bar. --yc-play-h is set from those variables. */
+body.game-green .green-play:not([hidden]),
+body.game-drop .drop-play:not([hidden]),
+body.game-sweet .sweet-play:not([hidden]),
+body.game-memoji .memoji-play:not([hidden]) {
+  box-sizing: border-box;
+  height: var(--yc-play-h, calc(100dvh - var(--yc-chrome-top) - var(--yc-chrome-bottom)));
+  max-height: var(--yc-play-h, calc(100dvh - var(--yc-chrome-top) - var(--yc-chrome-bottom)));
+  padding: 8px 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+body.game-green .green-play:not([hidden]) > .container,
+body.game-drop .drop-play:not([hidden]) > .container,
+body.game-sweet .sweet-play:not([hidden]) > .container,
+body.game-memoji .memoji-play:not([hidden]) > .container {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+body.game-green .green-play:not([hidden]) .green-window,
+body.game-drop .drop-play:not([hidden]) .drop-window,
+body.game-sweet .sweet-play:not([hidden]) .sweet-window,
+body.game-memoji .memoji-play:not([hidden]) .memoji-window {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body.game-green .green-play:not([hidden]) .green-window {
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+
+body.game-green .green-play:not([hidden]) .green-stage {
+  min-height: 0;
+  height: 100%;
+}
+
+body.game-drop .drop-play:not([hidden]) .drop-window {
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+
+body.game-drop .drop-play:not([hidden]) .drop-stage {
+  min-height: 0;
+  max-height: 100%;
+}
+
+body.game-drop .drop-play:not([hidden]) .drop-well-wrap {
+  width: var(--drop-well-w, min(280px, 68vw));
+  max-width: 100%;
+}
+
+body.game-drop .drop-play:not([hidden]) .drop-well {
+  width: 100%;
+  height: var(--drop-well-h, auto);
+  max-height: 100%;
+  aspect-ratio: 10 / 20;
+}
+
+/* Phones: NEXT and the hint sit in one short row, so the well keeps the height. */
+@media (max-width: 640px) {
+  body.game-drop .drop-play:not([hidden]) {
+    padding: 0;
+  }
+
+  body.game-drop .drop-play:not([hidden]) > .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-window {
+    box-sizing: border-box;
+    padding: 6px;
+    gap: 6px;
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-stage {
+    display: contents;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .game-hud {
+    position: static;
+    top: auto;
+    z-index: auto;
+    flex-wrap: nowrap;
+    gap: 4px;
+    padding: 4px 6px;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .game-hud .games-btn {
+    min-height: 32px;
+    padding: 4px 6px;
+    font-size: 12px;
+    flex: 1 1 0;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .game-hud .games-metric {
+    gap: 0;
+    min-width: 0;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .game-hud .games-metric__k {
+    font-size: 8px;
+    letter-spacing: 0.04em;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .game-hud .games-metric__v {
+    font-size: 13px;
+    line-height: 1.1;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-side {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-next {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+    width: auto;
+    padding: 4px 8px;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-next__grid {
+    width: 36px;
+    gap: 2px;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-hint {
+    font-size: 11px;
+    line-height: 1.2;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-pad__btn {
+    min-height: 40px;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-well-wrap {
+    height: auto;
+    max-height: 100%;
+    align-self: center;
+    justify-self: center;
+  }
+
+  body.game-drop .drop-play:not([hidden]) .drop-well {
+    box-sizing: border-box;
+    max-height: none;
+    aspect-ratio: auto;
+  }
+}
+
+body.game-sweet .sweet-play:not([hidden]) .sweet-window {
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+}
+
+body.game-sweet .sweet-play:not([hidden]) .sweet-stage {
+  min-height: 0;
+  width: min(100%, var(--sweet-board, 420px));
+  height: var(--sweet-board, auto);
+  max-height: 100%;
+  margin-inline: auto;
+}
+
+body.game-sweet .sweet-play:not([hidden]) .sweet-board {
+  width: var(--sweet-board, 100%);
+  height: var(--sweet-board, auto);
+  max-width: 100%;
+  max-height: 100%;
+  grid-template-rows: repeat(6, minmax(0, 1fr));
+}
+
+body.game-sweet .sweet-play:not([hidden]) .candy {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  min-height: 0;
+}

@@ -23,7 +23,7 @@
     <meta name="theme-color" content="#7C3AED">
     <link rel="icon" type="image/png" href="./Assets/lionheadico.png">
     <link rel="stylesheet" href="CSS/redesign.css">
-    <link rel="stylesheet" href="CSS/nav-fix.css">
+    <link rel="stylesheet" href="CSS/nav.css">
 </head>
 
 <body class="game-page game-sweet">
@@ -31,33 +31,43 @@
     <div id="top" aria-hidden="true"></div>
 
     <header role="banner" class="mainHeading">
-        <div class="container">
-            <div class="mainLogo">
-                <a href="index.html"><img src="Assets/lionhead.png" alt="Yegor Creative home" height="110"></a>
-                <span class="brand-title">YegorCreative</span>
-            </div>
-            <button type="button" class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Open menu">
-                <span class="nav-toggle-bar"></span>
-                <span class="nav-toggle-bar"></span>
-                <span class="nav-toggle-bar"></span>
-            </button>
-            <nav id="primaryNav" class="site-nav primary-nav" aria-label="Primary">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="portfolio.html">Work</a></li>
-                    <li><a href="photography.html">Photos</a></li>
-                    <li><a href="pricing.html">Pricing</a></li>
-                    <li><a href="games.html" class="active">Games</a></li>
-                    <li><a href="index.html#about">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="photographic-research.html" title="Photographic Research" aria-label="Photographic Research">Research</a></li>
-                </ul>
-            </nav>
-            <div class="header-actions">
-                <a href="contact.html#contact-form" class="btn-primary header-cta"><span class="header-cta__long">Start a Project</span><span class="header-cta__short">Start</span></a>
-            </div>
-        </div>
+        <a class="yc-brand" href="index.html" aria-label="Yegor Creative home">
+            <span class="yc-brand__mark"><img src="Assets/lionhead.png" alt="" width="40" height="40"></span>
+            <span class="yc-brand__name">YegorCreative</span>
+        </a>
+        <nav class="yc-rail" aria-label="Primary">
+            <ul class="yc-rail__list">
+                <li><a class="yc-rail__link" href="index.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z"/></svg><span class="yc-rail__label">Home</span></a></li>
+                <li><a class="yc-rail__link" href="portfolio.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1"/><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M3 12h18"/></svg><span class="yc-rail__label">Portfolio</span></a></li>
+                <li><a class="yc-rail__link" href="photography.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.2"/></svg><span class="yc-rail__label">Photography</span></a></li>
+                <li><a class="yc-rail__link" href="games.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="8" width="19" height="9" rx="4.5"/><path d="M8 10.8v3.4M6.3 12.5h3.4M15.6 12h.01M17.8 13.6h.01"/></svg><span class="yc-rail__label">Games</span></a></li>
+                <li><a class="yc-rail__link" href="pricing.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 13.2 11.2 4H5a1 1 0 0 0-1 1v6.2L12.8 20a1.4 1.4 0 0 0 2 0l5.2-5.2a1.4 1.4 0 0 0 0-1.6z"/><circle cx="7.5" cy="7.5" r="1"/></svg><span class="yc-rail__label">Pricing</span></a></li>
+                <li><a class="yc-rail__link" href="index.html#about"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.2"/><path d="M5 19.2c1.3-2.8 3.6-4.2 7-4.2s5.7 1.4 7 4.2"/></svg><span class="yc-rail__label">About</span></a></li>
+                <li><a class="yc-rail__link" href="photographic-research.html" title="Photographic Research" aria-label="Photographic Research"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v5.5L5.2 18.4A2 2 0 0 0 7 21h10a2 2 0 0 0 1.8-2.6L14 8.5V3"/><path d="M8.2 14h7.6"/></svg><span class="yc-rail__label">Research</span></a></li>
+            </ul>
+            <a class="yc-rail__link yc-rail__contact" href="contact.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span class="yc-rail__label">Contact</span></a>
+        </nav>
     </header>
+    <a class="yc-cta" href="index.html#contact-form">Start a Project</a>
+    <nav class="yc-tabbar" aria-label="Primary">
+        <a class="yc-tabbar__link" href="index.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z"/></svg><span class="yc-tabbar__label">Home</span></a>
+        <a class="yc-tabbar__link" href="portfolio.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1"/><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M3 12h18"/></svg><span class="yc-tabbar__label">Portfolio</span></a>
+        <a class="yc-tabbar__cta" href="index.html#contact-form" aria-label="Start a Project"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></a>
+        <a class="yc-tabbar__link" href="photography.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.2"/></svg><span class="yc-tabbar__label">Photography</span></a>
+        <button type="button" class="yc-tabbar__more" id="navMore" aria-expanded="false" aria-controls="navMoreSheet">
+            <svg class="yc-icon yc-icon--fill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/></svg><span class="yc-tabbar__label">More</span>
+        </button>
+    </nav>
+    <div id="navMoreSheet" class="yc-sheet" hidden role="dialog" aria-modal="true" aria-label="More">
+        <button type="button" class="yc-sheet__backdrop" aria-label="Close menu" tabindex="-1"></button>
+        <nav class="yc-sheet__panel" aria-label="More">
+                <a class="yc-sheet__link" href="games.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="8" width="19" height="9" rx="4.5"/><path d="M8 10.8v3.4M6.3 12.5h3.4M15.6 12h.01M17.8 13.6h.01"/></svg><span>Games</span></a>
+                <a class="yc-sheet__link" href="pricing.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 13.2 11.2 4H5a1 1 0 0 0-1 1v6.2L12.8 20a1.4 1.4 0 0 0 2 0l5.2-5.2a1.4 1.4 0 0 0 0-1.6z"/><circle cx="7.5" cy="7.5" r="1"/></svg><span>Pricing</span></a>
+                <a class="yc-sheet__link" href="index.html#about"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.2"/><path d="M5 19.2c1.3-2.8 3.6-4.2 7-4.2s5.7 1.4 7 4.2"/></svg><span>About</span></a>
+                <a class="yc-sheet__link" href="photographic-research.html" title="Photographic Research" aria-label="Photographic Research"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 3h6M10 3v5.5L5.2 18.4A2 2 0 0 0 7 21h10a2 2 0 0 0 1.8-2.6L14 8.5V3"/><path d="M8.2 14h7.6"/></svg><span>Research</span></a>
+                <a class="yc-sheet__link" href="contact.html"><svg class="yc-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Contact</span></a>
+        </nav>
+    </div>
 
     <main id="main" role="main" class="game-main">
         <section class="game-pre" id="sweetPre">

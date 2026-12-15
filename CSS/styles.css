@@ -81,37 +81,6 @@ body {
    HERO / MAIN BANNER
    =================================== */
 
-.mainHeading {
-  width: 100%;
-  position: relative;
-  overflow: hidden;
-}
-
-.mainHeading .container {
-  position: relative;
-  z-index: 1;
-}
-
-.mainLogo {
-  width: 100%;
-  display: flex;
-  flex-direction: row;
-  margin-top: 16px;
-  margin-bottom: 8px;
-  align-items: center;
-  padding: 0 20px;
-  box-sizing: border-box;
-  gap: 12px;
-  position: relative;
-  padding-right: 70px;
-  /* Make room for burger menu */
-  z-index: 1;
-}
-
-.mainLogo h1 {
-  font-size: 20px;
-}
-
 .goodWebsite {
   width: 100%;
   text-align: center;
@@ -1186,148 +1155,6 @@ body {
   }
 }
 
-/* Global navigation - neutral base */
-
-/* Burger button (mobile) */
-.nav-toggle {
-  position: absolute;
-  top: 16px;
-  right: 20px;
-  width: 48px;
-  height: 48px;
-  border-radius: 999px;
-  border: 1px solid var(--fast-accent);
-  background: rgba(255, 255, 255, 0.55);
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  cursor: pointer;
-  z-index: 3;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-}
-
-.nav-toggle:focus-visible {
-  outline: 3px solid var(--fast-accent);
-  outline-offset: 3px;
-}
-
-.nav-toggle-bar {
-  display: block;
-  width: 22px;
-  height: 2px;
-  background: var(--fast-ink);
-  border-radius: 2px;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-
-body.nav-open .nav-toggle-bar:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-
-body.nav-open .nav-toggle-bar:nth-child(2) {
-  opacity: 0;
-}
-
-body.nav-open .nav-toggle-bar:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-
-.site-nav {
-  position: static;
-  display: block;
-  width: auto;
-  height: auto;
-  background: transparent;
-  padding: 10px 20px 0;
-  margin: 0;
-  z-index: 1;
-  box-shadow: none;
-  overflow: visible;
-}
-
-.site-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: block;
-}
-
-.site-nav a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 5px 18px;
-  min-height: 44px;
-  text-decoration: none;
-  color: var(--fast-ink);
-  border: 1px solid var(--fast-accent);
-  border-radius: 999px;
-  background-color: rgba(255, 255, 255, 0.55);
-  font-weight: 600;
-  line-height: 1;
-  transition: background-color .3s ease, color .3s ease, transform .2s ease;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-}
-
-.site-nav a:hover {
-  background: var(--fast-gradient);
-  color: #fff;
-  transform: translateY(-2px);
-  border-color: var(--fast-accent);
-}
-
-/* Active page link (set by nav-active.js) */
-.site-nav a.is-active {
-  background: var(--fast-gradient);
-  color: #fff;
-}
-
-/* Mobile overlay menu (powered by existing JS toggling body.nav-open)
-   Desktop overrides live in CSS/responsive.css at min-width: 769px */
-@media screen and (max-width: 768px) {
-  .site-nav.primary-nav {
-    position: fixed;
-    inset: 0;
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-    padding: 100px 22px 28px;
-    background: rgba(255, 255, 255, 0.92);
-    -webkit-backdrop-filter: blur(16px);
-    backdrop-filter: blur(16px);
-    opacity: 0;
-    pointer-events: none;
-    transform: translateY(-6px);
-    transition: opacity 0.2s ease, transform 0.2s ease;
-    z-index: 2;
-  }
-
-  body.nav-open .site-nav.primary-nav {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translateY(0);
-  }
-
-  .site-nav.primary-nav ul {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    align-items: center;
-    width: 100%;
-    max-width: 420px;
-  }
-
-  .site-nav.primary-nav a {
-    width: 100%;
-    text-align: center;
-    padding: 5px 18px;
-  }
-}
-
 /* ===================================
    CONTACT PAGE
    =================================== */
@@ -2068,6 +1895,13 @@ body.nav-open .nav-toggle-bar:nth-child(3) {
 .fw-link:hover {
   color: var(--fast-accent-dark);
   gap: 8px;
+}
+
+.fw-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 16px;
 }
 
 .featured-work__cta {

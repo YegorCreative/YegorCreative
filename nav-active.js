@@ -1,80 +1,107 @@
 (function initNavActive() {
   'use strict';
 
-  const getCurrentFile = () => {
-    const path = window.location.pathname || '';
-    const lastSegment = path.split('/').filter(Boolean).pop() || '';
+  const FILE_ALIASES = {
+    'matching-memoji.html': 'games.html',
+    'sweet-15.html': 'games.html',
+    'green-light.html': 'games.html',
+    'drop-15.html': 'games.html'
+  };
 
-    if (!lastSegment) {
+  const MORE_FILES = {
+    'games.html': true,
+    'pricing.html': true,
+    'contact.html': true,
+    'photographic-research.html': true
+  };
+
+  const fileFromPath = (pathname) => {
+    const lastSegment = String(pathname || '').split('/').filter(Boolean).pop() || '';
+    if (!lastSegment || !lastSegment.includes('.')) {
       return 'index.html';
     }
-
-    // Handle common hosting patterns like "/" -> index.html
-    if (!lastSegment.includes('.')) {
-      return 'index.html';
-    }
-
     return lastSegment;
   };
 
-  const getHrefFile = (href) => {
-    if (!href) {
+  const parseHref = (href) => {
+    if (!href || /^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(href)) {
       return null;
     }
-
-    // Ignore hash-only links (in-page sections)
     if (href.startsWith('#')) {
-      return null;
+      return { file: 'index.html', hash: href };
     }
-
-    // Ignore external links
-    if (/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(href)) {
-      return null;
-    }
-
-    // Only apply to actual html pages
-    if (!href.includes('.html')) {
-      return null;
-    }
-
     try {
       const url = new URL(href, window.location.href);
-      const file = url.pathname.split('/').filter(Boolean).pop() || '';
-      return file || null;
-    } catch {
+      return {
+        file: fileFromPath(url.pathname),
+        hash: url.hash || ''
+      };
+    } catch (err) {
       return null;
     }
   };
 
-  document.addEventListener('DOMContentLoaded', () => {
-    const primaryNav = document.getElementById('primaryNav');
-    if (!primaryNav) {
+  const currentTarget = () => {
+    const path = window.location.pathname || '';
+    const file = fileFromPath(path);
+    const hash = window.location.hash || '';
+
+    if (file === 'index.html' && hash === '#about') {
+      return { file: 'index.html', hash: '#about' };
+    }
+    if (FILE_ALIASES[file]) {
+      return { file: FILE_ALIASES[file], hash: '' };
+    }
+    if (file === 'photographic-research.html' || path.indexOf('/research/') !== -1) {
+      return { file: 'photographic-research.html', hash: '' };
+    }
+    return { file: file, hash: '' };
+  };
+
+  const linkMatches = (link, target) => {
+    const parsed = parseHref(link.getAttribute('href') || '');
+    if (!parsed) {
+      return false;
+    }
+    if (target.hash) {
+      return parsed.file === target.file && parsed.hash === target.hash;
+    }
+    return parsed.file === target.file && !parsed.hash;
+  };
+
+  const inMore = (target) => {
+    if (target.hash === '#about') {
+      return true;
+    }
+    return !!MORE_FILES[target.file];
+  };
+
+  const setCurrent = (el, on) => {
+    el.classList.toggle('is-active', on);
+    el.classList.remove('active');
+    if (on) {
+      el.setAttribute('aria-current', 'page');
+    } else if (el.getAttribute('aria-current') === 'page') {
+      el.removeAttribute('aria-current');
+    }
+  };
+
+  const markCurrent = () => {
+    const links = Array.from(document.querySelectorAll('.yc-rail a, .yc-tabbar a, .yc-sheet a')).filter((link) => {
+      return !link.classList.contains('yc-cta') && !link.classList.contains('yc-tabbar__cta');
+    });
+    const more = document.getElementById('navMore');
+    if (links.length === 0 && !more) {
       return;
     }
 
-    const links = Array.from(primaryNav.querySelectorAll('a'));
-    if (links.length === 0) {
-      return;
+    const target = currentTarget();
+    links.forEach((link) => setCurrent(link, linkMatches(link, target)));
+    if (more) {
+      setCurrent(more, inMore(target));
     }
+  };
 
-    const currentFile = getCurrentFile();
-
-    links.forEach((link) => {
-      link.classList.remove('is-active');
-      if (link.getAttribute('aria-current') === 'page') {
-        link.removeAttribute('aria-current');
-      }
-    });
-
-    const match = links.find((link) => {
-      const href = link.getAttribute('href') || '';
-      const hrefFile = getHrefFile(href);
-      return hrefFile === currentFile;
-    });
-
-    if (match) {
-      match.classList.add('is-active');
-      match.setAttribute('aria-current', 'page');
-    }
-  });
+  document.addEventListener('DOMContentLoaded', markCurrent);
+  window.addEventListener('hashchange', markCurrent);
 })();

@@ -32,136 +32,186 @@
 })();
 
 /* ===================================
-   BURGER MENU FUNCTIONALITY
+   MORE SHEET (mobile tab bar)
    =================================== */
 
-(function initBurgerMenu() {
-  const navToggle = document.getElementById('navToggle');
-  const primaryNav = document.getElementById('primaryNav');
+(function initMoreSheet() {
+  const moreButton = document.getElementById('navMore');
+  const sheet = document.getElementById('navMoreSheet');
+  const header = document.querySelector('header.mainHeading');
 
-  if (!navToggle || !primaryNav) {
+  if (!moreButton || !sheet) {
     return;
   }
 
-  const isMobileViewport = () => window.matchMedia('(max-width: 768px)').matches;
+  const mobileQuery = window.matchMedia('(max-width: 999px)');
+  const panel = sheet.querySelector('.yc-sheet__panel');
+  const backdrop = sheet.querySelector('.yc-sheet__backdrop');
+  const pageParts = document.querySelectorAll('main, footer.footFooter, .back-to-top');
+  let lockedScrollY = 0;
+  let scrollLocked = false;
 
-  // Helper function to get all focusable elements
-  const getFocusableElements = (container) => {
-    return Array.from(container.querySelectorAll(
-      'a, button, input, select, textarea, [tabindex]:not([tabindex="-1"])'
-    ));
+  const isOpen = () => !sheet.hasAttribute('hidden');
+
+  const focusable = () => {
+    return Array.from(sheet.querySelectorAll('a')).filter((el) => el.getClientRects().length > 0);
   };
 
-  // Toggle menu open/close
-  const toggleMenu = () => {
-    const isOpen = document.body.classList.toggle('nav-open');
-    navToggle.setAttribute('aria-expanded', String(isOpen));
-    
-    if (isOpen) {
-      navToggle.setAttribute('aria-label', 'Close menu');
-      // Prevent background scroll (mobile only)
-      if (isMobileViewport()) {
-        document.body.style.overflow = 'hidden';
+  const lockScroll = () => {
+    if (scrollLocked) {
+      return;
+    }
+    lockedScrollY = window.scrollY || 0;
+    const gap = Math.max(0, window.innerWidth - document.documentElement.clientWidth);
+    document.body.style.position = 'fixed';
+    document.body.style.top = '-' + lockedScrollY + 'px';
+    document.body.style.left = '0';
+    document.body.style.right = '0';
+    document.body.style.width = '100%';
+    if (gap) {
+      document.body.style.paddingRight = gap + 'px';
+    }
+    scrollLocked = true;
+  };
+
+  const unlockScroll = () => {
+    if (!scrollLocked) {
+      return;
+    }
+    document.body.style.position = '';
+    document.body.style.top = '';
+    document.body.style.left = '';
+    document.body.style.right = '';
+    document.body.style.width = '';
+    document.body.style.paddingRight = '';
+    scrollLocked = false;
+    window.scrollTo(0, lockedScrollY);
+  };
+
+  const setPageInert = (on) => {
+    pageParts.forEach((el) => {
+      if (on) {
+        el.setAttribute('inert', '');
       } else {
-        document.body.style.overflow = '';
+        el.removeAttribute('inert');
       }
-      // Move focus to first link in nav
-      const firstLink = primaryNav.querySelector('a');
-      if (firstLink) {
-        firstLink.focus();
+    });
+    if (header) {
+      if (on) {
+        header.setAttribute('inert', '');
+      } else {
+        header.removeAttribute('inert');
       }
-    } else {
-      navToggle.setAttribute('aria-label', 'Open menu');
-      // Restore background scroll
-      document.body.style.overflow = '';
-      // Return focus to burger button
-      navToggle.focus();
     }
   };
 
-  // Close menu when clicking a link
-  const closeOnLinkClick = (e) => {
-    if (e.target.tagName === 'A') {
-      document.body.classList.remove('nav-open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.setAttribute('aria-label', 'Open menu');
-      document.body.style.overflow = '';
-    }
-  };
-
-  // Close menu on ESC key
-  const handleKeyPress = (e) => {
-    if (e.key === 'Escape' && document.body.classList.contains('nav-open')) {
-      document.body.classList.remove('nav-open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.setAttribute('aria-label', 'Open menu');
-      document.body.style.overflow = '';
-      navToggle.focus();
-    }
-  };
-
-  // Close menu when clicking outside
-  const handleClickOutside = (e) => {
-    const isOpen = document.body.classList.contains('nav-open');
-    if (isOpen && !navToggle.contains(e.target) && !primaryNav.contains(e.target)) {
-      document.body.classList.remove('nav-open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.setAttribute('aria-label', 'Open menu');
-      document.body.style.overflow = '';
-    }
-  };
-
-  // Handle Tab key for focus trapping when menu is open
-  const handleTabKey = (e) => {
-    const isOpen = document.body.classList.contains('nav-open');
-    if (!isOpen) {
+  const closeSheet = (restoreFocus) => {
+    if (!isOpen()) {
       return;
     }
-
-    const focusableElements = getFocusableElements(primaryNav);
-    if (focusableElements.length === 0) {
-      return;
-    }
-
-    const firstElement = focusableElements[0];
-    const lastElement = focusableElements[focusableElements.length - 1];
-    const activeElement = document.activeElement;
-
-    if (e.shiftKey) {
-      // Shift + Tab
-      if (activeElement === firstElement) {
-        e.preventDefault();
-        lastElement.focus();
+    sheet.classList.remove('is-open');
+    moreButton.setAttribute('aria-expanded', 'false');
+    document.documentElement.classList.remove('nav-open');
+    setPageInert(false);
+    unlockScroll();
+    const finish = () => {
+      sheet.setAttribute('hidden', '');
+      if (restoreFocus) {
+        moreButton.focus({ preventScroll: true });
       }
+    };
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) {
+      finish();
     } else {
-      // Tab
-      if (activeElement === lastElement) {
-        e.preventDefault();
-        firstElement.focus();
-      }
+      window.setTimeout(finish, 180);
     }
   };
 
-  // Event listeners
-  navToggle.addEventListener('click', toggleMenu);
-  primaryNav.addEventListener('click', closeOnLinkClick);
+  const openSheet = () => {
+    if (!mobileQuery.matches || isOpen()) {
+      return;
+    }
+    sheet.removeAttribute('hidden');
+    moreButton.setAttribute('aria-expanded', 'true');
+    document.documentElement.classList.add('nav-open');
+    lockScroll();
+    setPageInert(true);
+    window.requestAnimationFrame(() => {
+      sheet.classList.add('is-open');
+      const first = sheet.querySelector('a');
+      if (first) {
+        first.focus({ preventScroll: true });
+      }
+    });
+  };
+
+  moreButton.addEventListener('click', () => {
+    if (isOpen()) {
+      closeSheet(true);
+    } else {
+      openSheet();
+    }
+  });
+
+  if (backdrop) {
+    backdrop.addEventListener('click', () => closeSheet(true));
+  }
+
+  document.querySelectorAll('.yc-tabbar a').forEach((link) => {
+    link.addEventListener('click', () => closeSheet(false));
+  });
+
+  sheet.addEventListener('click', (e) => {
+    if (e.target.closest('a')) {
+      closeSheet(false);
+    }
+  });
+
   document.addEventListener('keydown', (e) => {
-    handleKeyPress(e);
-    if (e.key === 'Tab') {
-      handleTabKey(e);
+    if (!isOpen()) {
+      return;
+    }
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeSheet(true);
+      return;
+    }
+    if (e.key !== 'Tab') {
+      return;
+    }
+    const items = focusable();
+    if (items.length === 0) {
+      return;
+    }
+    const first = items[0];
+    const last = items[items.length - 1];
+    const active = document.activeElement;
+    if (e.shiftKey && (active === first || !sheet.contains(active))) {
+      e.preventDefault();
+      last.focus({ preventScroll: true });
+    } else if (!e.shiftKey && (active === last || !sheet.contains(active))) {
+      e.preventDefault();
+      first.focus({ preventScroll: true });
     }
   });
-  document.addEventListener('click', handleClickOutside);
 
-  // If we switch to desktop while menu is open, close it and clear any scroll lock
-  window.addEventListener('resize', () => {
-    if (!isMobileViewport() && document.body.classList.contains('nav-open')) {
-      document.body.classList.remove('nav-open');
-      navToggle.setAttribute('aria-expanded', 'false');
-      navToggle.setAttribute('aria-label', 'Open menu');
-      document.body.style.overflow = '';
+  const onBreakpoint = () => {
+    if (!mobileQuery.matches) {
+      sheet.classList.remove('is-open');
+      sheet.setAttribute('hidden', '');
+      moreButton.setAttribute('aria-expanded', 'false');
+      document.documentElement.classList.remove('nav-open');
+      setPageInert(false);
+      unlockScroll();
     }
-  });
+  };
+
+  if (typeof mobileQuery.addEventListener === 'function') {
+    mobileQuery.addEventListener('change', onBreakpoint);
+  } else if (typeof mobileQuery.addListener === 'function') {
+    mobileQuery.addListener(onBreakpoint);
+  }
 })();
 
 /* ===================================

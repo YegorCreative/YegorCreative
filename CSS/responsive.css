@@ -40,16 +40,6 @@
 }
 
 @media screen and (min-width: 769px) {
-  .mainLogo h1 {
-    font-size: 28px;
-  }
-
-  .mainLogo {
-    padding: 0 60px;
-    padding-right: 60px;
-    /* No need for burger space on desktop */
-  }
-
   .btn-primary,
   .btn-secondary {
     padding: 12px 36px;
@@ -84,34 +74,6 @@
     font-size: 17px;
   }
 
-  /* Desktop nav behavior: hide burger and ensure inline nav */
-  .nav-toggle {
-    display: none !important;
-  }
-
-  .site-nav.primary-nav {
-    position: static;
-    width: auto;
-    height: auto;
-    background: transparent;
-    z-index: auto;
-    overflow: visible;
-    display: block;
-  }
-
-  body.nav-open .site-nav.primary-nav,
-  body.nav-open .site-nav.primary-nav ul {
-    position: static;
-    width: auto;
-    height: auto;
-    background: transparent;
-    display: inline-flex;
-    flex-direction: row;
-    max-width: none;
-    margin: 0;
-    padding: 0;
-  }
-
   .backTwo {
     background-size: 1440px;
     height: 760px;
@@ -138,22 +100,6 @@
     height: 315px;
   }
 
-  .site-nav {
-    padding: 20px 40px 10px;
-    text-align: right;
-    margin: 0 15px;
-    border-radius: 25px;
-  }
-
-  .site-nav ul {
-    justify-content: flex-end;
-    gap: 15px;
-    display: inline-flex;
-  }
-
-  .site-nav a {
-    padding: 5px 18px;
-  }
 }
 
 @media screen and (min-width: 920px) {
@@ -260,11 +206,6 @@
 }
 
 @media screen and (max-width: 768px) {
-  .site-nav.primary-nav {
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-
   /* Portfolio: stop vertical centering that squishes mobile */
   .portfolioYC {
     align-items: flex-start;

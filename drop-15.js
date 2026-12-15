@@ -326,6 +326,67 @@
     };
   }
 
+  function readMenuChrome() {
+    const probe = document.createElement('div');
+    probe.style.cssText = 'position:absolute;visibility:hidden;pointer-events:none;height:var(--yc-chrome-top);width:var(--yc-chrome-bottom)';
+    document.body.appendChild(probe);
+    const cs = window.getComputedStyle(probe);
+    const top = parseFloat(cs.height);
+    const bottom = parseFloat(cs.width);
+    probe.remove();
+    return {
+      top: Number.isFinite(top) ? top : 0,
+      bottom: Number.isFinite(bottom) ? bottom : 0
+    };
+  }
+
+  function fitDropStage() {
+    const chrome = readMenuChrome();
+    const view = window.visualViewport;
+    const vh = view ? view.height : window.innerHeight;
+    const vw = view ? view.width : window.innerWidth;
+    const playH = Math.max(220, Math.round(vh - chrome.top - chrome.bottom));
+    playScreen.style.setProperty('--yc-play-h', playH + 'px');
+    if (playScreen.hidden) return;
+
+    const hud = playScreen.querySelector('.game-hud');
+    const padEl = playScreen.querySelector('.drop-pad');
+    const side = playScreen.querySelector('.drop-side');
+    const stage = playScreen.querySelector('.drop-stage');
+    const win = playScreen.querySelector('.drop-window');
+    const hudH = hud ? hud.offsetHeight : 0;
+    const padH = padEl ? padEl.offsetHeight : 0;
+    const winCs = win ? window.getComputedStyle(win) : null;
+    const playCs = window.getComputedStyle(playScreen);
+    const winPad = winCs ? (parseFloat(winCs.paddingTop) || 0) + (parseFloat(winCs.paddingBottom) || 0) : 0;
+    const gap = winCs ? (parseFloat(winCs.rowGap || winCs.gap) || 0) : 0;
+    const playPad = (parseFloat(playCs.paddingTop) || 0) + (parseFloat(playCs.paddingBottom) || 0);
+    const phone = window.matchMedia('(max-width: 640px)').matches;
+
+    if (!phone) {
+      const stacked = stage && window.getComputedStyle(stage).flexDirection === 'column';
+      const sideH = stacked && side ? side.offsetHeight : 0;
+      const wellH = Math.max(96, playH - playPad - hudH - padH - sideH - winPad - gap * 2);
+      let wellW = wellH / 2;
+      const maxW = Math.min(280, Math.max(96, vw - 36));
+      if (wellW > maxW) wellW = maxW;
+      playScreen.style.setProperty('--drop-well-w', Math.floor(wellW) + 'px');
+      playScreen.style.setProperty('--drop-well-h', Math.floor(wellW * 2) + 'px');
+      return;
+    }
+
+    const sideH = side ? side.offsetHeight : 0;
+    const stackedCount = 3;
+    const used = playPad + winPad + hudH + padH + sideH + gap * stackedCount;
+    const maxH = playH - used;
+    let wellW = Math.min(228, Math.max(180, vw - 48));
+    if (maxH > 0 && wellW * 2 > maxH) wellW = maxH / 2;
+    if (wellW < 180) wellW = 180;
+    const wellH = wellW * 2;
+    playScreen.style.setProperty('--drop-well-w', Math.floor(wellW) + 'px');
+    playScreen.style.setProperty('--drop-well-h', Math.floor(wellH) + 'px');
+  }
+
   function startLevel(index) {
     window.clearInterval(tickTimer);
     window.clearTimeout(lockTimer);
@@ -350,6 +411,7 @@
     pre.hidden = true;
     if (levelsScreen) levelsScreen.hidden = true;
     playScreen.hidden = false;
+    fitDropStage();
     playScreen.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
     armTick();
     say('Floor ' + (levelIndex + 1) + '. Clear ' + linesNeed + ' lines.');
@@ -671,6 +733,9 @@
   });
 
   setMode(difficulty);
+  window.addEventListener('resize', fitDropStage);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', fitDropStage);
+  fitDropStage();
   try {
     const params = new URLSearchParams(window.location.search);
     if (params.get('play') === '1') startLevel(Number(params.get('level') || 0));

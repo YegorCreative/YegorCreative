@@ -812,6 +812,27 @@
     }
   }
 
+  function readMenuChrome() {
+    const probe = document.createElement('div');
+    probe.style.cssText = 'position:absolute;visibility:hidden;pointer-events:none;height:var(--yc-chrome-top);width:var(--yc-chrome-bottom)';
+    document.body.appendChild(probe);
+    const cs = window.getComputedStyle(probe);
+    const top = parseFloat(cs.height);
+    const bottom = parseFloat(cs.width);
+    probe.remove();
+    return {
+      top: Number.isFinite(top) ? top : 0,
+      bottom: Number.isFinite(bottom) ? bottom : 0
+    };
+  }
+
+  function fitGreenStage() {
+    const chrome = readMenuChrome();
+    const vh = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+    const playH = Math.max(220, Math.round(vh - chrome.top - chrome.bottom));
+    playScreen.style.setProperty('--yc-play-h', playH + 'px');
+  }
+
   function startCity(index) {
     window.clearTimeout(timer);
     window.clearTimeout(afterTimer);
@@ -831,6 +852,7 @@
     startScreen.hidden = true;
     if (citiesScreen) citiesScreen.hidden = true;
     playScreen.hidden = false;
+    fitGreenStage();
     playScreen.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
     arm();
   }
@@ -977,6 +999,9 @@
   }
 
   loadBest();
+  window.addEventListener('resize', fitGreenStage);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', fitGreenStage);
+  fitGreenStage();
   try {
     const params = new URLSearchParams(window.location.search);
     if (params.get('play') === '1') {
