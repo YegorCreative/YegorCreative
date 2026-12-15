@@ -580,6 +580,7 @@ textarea:focus-visible,
     justify-content: flex-start !important;
     align-items: center !important;
     gap: 24px;
+    max-width: none;
   }
 
   .mainLogo {
@@ -600,7 +601,7 @@ textarea:focus-visible,
   }
 
   .header-actions {
-    margin-left: 0;
+    margin-left: auto;
   }
 
   .header-cta {
@@ -613,6 +614,36 @@ textarea:focus-visible,
     gap: 12px !important;
     width: auto;
     justify-content: flex-start;
+  }
+}
+
+/* The long Photographic Research label plus the project button
+   overflow the header until the window is wide enough for full spacing. */
+@media screen and (min-width: 1040px) and (max-width: 1380px) {
+  .mainHeading .container {
+    gap: 10px;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .mainLogo img {
+    height: 64px !important;
+    width: auto;
+  }
+
+  .site-nav ul {
+    gap: 4px !important;
+  }
+
+  .site-nav ul li a {
+    min-width: 52px;
+    padding: 6px !important;
+    letter-spacing: 0.01em !important;
+  }
+
+  .header-cta {
+    padding: 8px 12px !important;
+    font-size: 13px !important;
   }
 }
 
@@ -2380,6 +2411,20 @@ textarea:focus-visible,
     box-sizing: border-box;
   }
 }
+
+
+@media screen and (min-width:1200px){
+  .mainHeading .container{flex-wrap:nowrap!important;gap:16px!important}
+  .mainLogo{flex:0 0 auto!important;margin:0!important}
+  #primaryNav.site-nav{flex:1 1 auto;min-width:0;margin:0!important;padding:0!important;display:flex!important;justify-content:flex-end}
+  #primaryNav ul{flex-wrap:nowrap!important;justify-content:flex-end!important;gap:4px!important}
+  #primaryNav ul li a{min-width:64px!important;padding:7px 8px!important}
+  .header-actions{flex:0 0 auto!important;margin-left:8px!important}
+}
+@media screen and (min-width:1040px) and (max-width:1180px){
+  .mainLogo .brand-title{display:none!important}
+}
+
 
 /* Desktop menu from 1200px. Below that, CSS/nav-fix.css hides #primaryNav.
    An ID with !important would otherwise beat nav-fix.css between 1040 and 1199px. */
