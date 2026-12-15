@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="CSS/styles.css">
     <link rel="stylesheet" href="CSS/responsive.css">
     <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Roboto:wght@300&family=Source+Serif+4:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Righteous&family=Roboto:wght@300&family=Source+Serif+4:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Merry Christmas | Yegor Creative">
     <meta property="og:description" content="The Christmas story, a note from Yegor, and a few facts about the day.">
@@ -20,7 +20,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Merry Christmas | Yegor Creative">
     <meta property="og:site_name" content="Yegor Creative">
-    <meta name="theme-color" content="#0e241c">
+    <meta name="theme-color" content="#243D39">
     <link rel="icon" type="image/png" href="./Assets/lionheadico.png">
     <link rel="apple-touch-icon" href="./Assets/lionheadico.png">
     <link rel="stylesheet" href="CSS/redesign.css">
@@ -82,74 +82,238 @@
         </nav>
     </div>
 
-    <main id="main" role="main">
-        <section class="xmas-hero" aria-labelledby="xmas-heading">
-            <div class="xmas-stars" aria-hidden="true"></div>
-            <div class="xmas-snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <h1 id="xmas-heading">Merry Christmas</h1>
-            <p class="xmas-verse">For unto you is born this day in the city of David a Saviour, which is Christ the Lord. — Luke 2:11</p>
-            <p class="xmas-note">Thank you for stopping by. Whoever you are and wherever you're reading this from, I'm praying for you this Christmas, that you'd know the peace, hope, and joy that came to us through Jesus. Merry Christmas! — Yegor</p>
+    <main id="main" role="main" class="xm">
+        <section class="xm-hero" aria-labelledby="xmas-heading">
+            <div class="xm-hero__bg" aria-hidden="true">
+                <div class="xm-glow"></div>
+                <img class="xm-corner xm-corner--tr" src="Assets/christmas/corner-tr.webp" alt="" width="760" height="911" decoding="async">
+                <img class="xm-corner xm-corner--bl" src="Assets/christmas/corner-bl.webp" alt="" width="820" height="738" decoding="async">
+                <img class="xm-spark xm-spark--1" src="Assets/christmas/spark-gold.webp" alt="" width="120" height="126">
+                <img class="xm-spark xm-spark--2" src="Assets/christmas/spark-gold.webp" alt="" width="120" height="126">
+                <img class="xm-spark xm-spark--3" src="Assets/christmas/spark-gold.webp" alt="" width="120" height="126">
+                <img class="xm-spark xm-spark--4" src="Assets/christmas/spark-gold.webp" alt="" width="120" height="126">
+                <canvas class="xmas-flakes"></canvas>
+            </div>
+            <ul class="xm-hang" aria-hidden="true">
+                <li class="xm-orn xm-orn--s1"><img src="Assets/christmas/orn-sage.webp" alt="" width="260" height="284" decoding="async"></li>
+                <li class="xm-orn xm-orn--s2"><img src="Assets/christmas/orn-red.webp" alt="" width="260" height="281" decoding="async"></li>
+                <li class="xm-orn xm-orn--s3"><img src="Assets/christmas/orn-cream.webp" alt="" width="260" height="314" decoding="async"></li>
+                <li class="xm-orn xm-orn--s4"><img src="Assets/christmas/orn-red.webp" alt="" width="260" height="281" decoding="async"></li>
+                <li class="xm-orn xm-orn--s5"><img src="Assets/christmas/orn-sage.webp" alt="" width="260" height="284" decoding="async"></li>
+            </ul>
+            <div class="xm-hero__copy">
+                <h1 class="xm-title" id="xmas-heading">Merry Christmas</h1>
+                <p class="xm-from"><span>From Yegor Creative</span></p>
+                <p class="xm-verse">For unto you is born this day in the city of David a Saviour, which is Christ the Lord. — Luke 2:11</p>
+                <div class="xm-note">
+                    <img src="Assets/christmas/ico-holly2.webp" alt="" width="200" height="203" class="xm-note__holly" loading="lazy" decoding="async">
+                    <p>Thank you for stopping by. Whoever you are and wherever you're reading this from, I'm praying for you this Christmas, that you'd know the peace, hope, and joy that came to us through Jesus. Merry Christmas! — Yegor</p>
+                </div>
+            </div>
+            <div class="xm-express" aria-hidden="true">
+                <svg class="xm-pines xm-pines--back" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMax slice">
+                    <path fill="#2d4c47" d="M0 150V96c60-14 120-30 200-24 90 6 140-22 230-20 110 2 160 28 260 22 100-6 150-30 250-26 90 4 150 26 240 20 90-6 140-24 260-18v100Z"/>
+                </svg>
+                <svg class="xm-pines xm-pines--front" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMax slice">
+                    <g fill="#1a302c"><path d="M-1.7 146.0L10.0 123.4L21.7 146.0ZM1.5 133.7L10.0 111.1L18.5 133.7ZM4.8 121.4L10.0 98.8L15.2 121.4ZM8.0 146h4v6h-4zM36.0 146.0L46.2 128.1L56.5 146.0ZM38.9 136.3L46.2 118.4L53.6 136.3ZM41.7 126.5L46.2 108.7L50.7 126.5ZM44.2 146h4v6h-4zM64.5 146.0L74.5 128.4L84.5 146.0ZM67.3 136.4L74.5 118.8L81.7 136.4ZM70.1 126.8L74.5 109.2L78.9 126.8ZM72.5 146h4v6h-4zM81.0 146.0L93.5 121.4L106.1 146.0ZM84.5 132.6L93.5 108.0L102.5 132.6ZM88.0 119.2L93.5 94.5L99.0 119.2ZM91.5 146h4v6h-4zM99.1 146.0L114.1 121.6L129.0 146.0ZM103.3 132.7L114.1 108.2L124.8 132.7ZM107.5 119.3L114.1 94.9L120.6 119.3ZM112.1 146h4v6h-4zM123.4 146.0L135.5 125.3L147.6 146.0ZM126.8 134.7L135.5 114.0L144.2 134.7ZM130.2 123.4L135.5 102.8L140.8 123.4ZM133.5 146h4v6h-4zM164.9 146.0L180.1 118.7L195.2 146.0ZM169.2 131.1L180.1 103.8L190.9 131.1ZM173.4 116.2L180.1 88.9L186.7 116.2ZM178.1 146h4v6h-4zM214.7 146.0L225.4 128.6L236.1 146.0ZM217.7 136.5L225.4 119.2L233.1 136.5ZM220.7 127.0L225.4 109.7L230.1 127.0ZM223.4 146h4v6h-4zM241.6 146.0L251.5 126.8L261.4 146.0ZM244.4 135.5L251.5 116.3L258.6 135.5ZM247.1 125.1L251.5 105.9L255.9 125.1ZM249.5 146h4v6h-4zM261.5 146.0L278.1 114.2L294.8 146.0ZM266.1 128.7L278.1 96.9L290.1 128.7ZM270.8 111.4L278.1 79.6L285.5 111.4ZM276.1 146h4v6h-4zM296.8 146.0L312.4 117.6L328.1 146.0ZM301.1 130.5L312.4 102.0L323.7 130.5ZM305.5 115.0L312.4 86.5L319.3 115.0ZM310.4 146h4v6h-4zM336.8 146.0L345.8 128.3L354.7 146.0ZM339.3 136.4L345.8 118.7L352.2 136.4ZM341.8 126.7L345.8 109.0L349.7 126.7ZM343.8 146h4v6h-4zM353.2 146.0L369.5 116.8L385.8 146.0ZM357.8 130.1L369.5 100.8L381.3 130.1ZM362.3 114.1L369.5 84.9L376.7 114.1ZM367.5 146h4v6h-4zM380.9 146.0L396.3 118.5L411.7 146.0ZM385.2 131.0L396.3 103.6L407.4 131.0ZM389.5 116.1L396.3 88.6L403.1 116.1ZM394.3 146h4v6h-4zM404.1 146.0L422.7 114.6L441.4 146.0ZM409.3 128.9L422.7 97.5L436.2 128.9ZM414.5 111.8L422.7 80.4L430.9 111.8ZM420.7 146h4v6h-4zM432.0 146.0L447.6 118.8L463.1 146.0ZM436.3 131.1L447.6 103.9L458.8 131.1ZM440.7 116.3L447.6 89.0L454.4 116.3ZM445.6 146h4v6h-4zM473.8 146.0L490.1 115.9L506.3 146.0ZM478.4 129.6L490.1 99.4L501.8 129.6ZM482.9 113.1L490.1 83.0L497.2 113.1ZM488.1 146h4v6h-4zM525.1 146.0L535.5 127.3L545.9 146.0ZM528.0 135.8L535.5 117.1L543.0 135.8ZM530.9 125.6L535.5 106.9L540.1 125.6ZM533.5 146h4v6h-4zM544.8 146.0L557.8 120.4L570.7 146.0ZM548.4 132.0L557.8 106.4L567.1 132.0ZM552.1 118.0L557.8 92.4L563.5 118.0ZM555.8 146h4v6h-4zM656.9 146.0L676.2 111.8L695.4 146.0ZM662.3 127.4L676.2 93.2L690.0 127.4ZM667.7 108.7L676.2 74.6L684.6 108.7ZM674.2 146h4v6h-4zM678.4 146.0L695.9 116.4L713.3 146.0ZM683.3 129.8L695.9 100.2L708.4 129.8ZM688.2 113.7L695.9 84.1L703.5 113.7ZM693.9 146h4v6h-4zM724.8 146.0L736.9 124.2L748.9 146.0ZM728.2 134.1L736.9 112.3L745.5 134.1ZM731.6 122.2L736.9 100.4L742.2 122.2ZM734.9 146h4v6h-4zM817.3 146.0L837.5 113.0L857.7 146.0ZM822.9 128.0L837.5 95.0L852.0 128.0ZM828.6 110.0L837.5 77.0L846.4 110.0ZM835.5 146h4v6h-4zM850.0 146.0L863.3 121.7L876.6 146.0ZM853.7 132.8L863.3 108.5L872.9 132.8ZM857.4 119.5L863.3 95.3L869.1 119.5ZM861.3 146h4v6h-4zM917.8 146.0L932.6 120.4L947.5 146.0ZM921.9 132.1L932.6 106.5L943.3 132.1ZM926.1 118.1L932.6 92.5L939.2 118.1ZM930.6 146h4v6h-4zM948.7 146.0L958.0 129.4L967.2 146.0ZM951.3 137.0L958.0 120.4L964.6 137.0ZM953.9 127.9L958.0 111.3L962.0 127.9ZM956.0 146h4v6h-4zM969.3 146.0L986.3 118.9L1003.4 146.0ZM974.0 131.2L986.3 104.1L998.6 131.2ZM978.8 116.4L986.3 89.4L993.8 116.4ZM984.3 146h4v6h-4zM1008.4 146.0L1023.7 119.9L1038.9 146.0ZM1012.7 131.7L1023.7 105.6L1034.6 131.7ZM1016.9 117.5L1023.7 91.3L1030.4 117.5ZM1021.7 146h4v6h-4zM1049.7 146.0L1060.6 128.5L1071.5 146.0ZM1052.7 136.4L1060.6 118.9L1068.4 136.4ZM1055.8 126.9L1060.6 109.4L1065.4 126.9ZM1058.6 146h4v6h-4zM1080.4 146.0L1100.4 113.1L1120.4 146.0ZM1086.0 128.1L1100.4 95.2L1114.8 128.1ZM1091.6 110.2L1100.4 77.3L1109.2 110.2ZM1098.4 146h4v6h-4zM1117.1 146.0L1129.4 122.0L1141.7 146.0ZM1120.5 132.9L1129.4 109.0L1138.3 132.9ZM1124.0 119.9L1129.4 95.9L1134.8 119.9ZM1127.4 146h4v6h-4zM1156.2 146.0L1165.2 128.3L1174.2 146.0ZM1158.7 136.4L1165.2 118.7L1171.6 136.4ZM1161.2 126.7L1165.2 109.1L1169.1 126.7ZM1163.2 146h4v6h-4zM1178.3 146.0L1189.0 126.5L1199.7 146.0ZM1181.3 135.3L1189.0 115.8L1196.7 135.3ZM1184.3 124.7L1189.0 105.2L1193.7 124.7ZM1187.0 146h4v6h-4zM1199.9 146.0L1208.5 129.5L1217.1 146.0ZM1202.3 137.0L1208.5 120.5L1214.7 137.0ZM1204.7 128.0L1208.5 111.5L1212.3 128.0ZM1206.5 146h4v6h-4zM1217.6 146.0L1229.3 122.7L1241.1 146.0ZM1220.9 133.3L1229.3 110.0L1237.8 133.3ZM1224.2 120.6L1229.3 97.3L1234.5 120.6ZM1227.3 146h4v6h-4zM1257.3 146.0L1271.8 118.0L1286.4 146.0ZM1261.3 130.7L1271.8 102.8L1282.3 130.7ZM1265.4 115.5L1271.8 87.5L1278.2 115.5ZM1269.8 146h4v6h-4zM1284.2 146.0L1296.9 123.0L1309.5 146.0ZM1287.8 133.5L1296.9 110.5L1306.0 133.5ZM1291.3 120.9L1296.9 97.9L1302.4 120.9ZM1294.9 146h4v6h-4zM1297.7 146.0L1318.3 113.6L1338.9 146.0ZM1303.5 128.3L1318.3 96.0L1333.1 128.3ZM1309.3 110.7L1318.3 78.3L1327.4 110.7ZM1316.3 146h4v6h-4zM1336.3 146.0L1349.4 120.5L1362.4 146.0ZM1340.0 132.1L1349.4 106.5L1358.8 132.1ZM1343.6 118.1L1349.4 92.6L1355.1 118.1ZM1347.4 146h4v6h-4zM1357.9 146.0L1370.2 123.1L1382.5 146.0ZM1361.4 133.5L1370.2 110.6L1379.1 133.5ZM1364.8 121.0L1370.2 98.1L1375.6 121.0ZM1368.2 146h4v6h-4zM1401.6 146.0L1411.4 126.5L1421.3 146.0ZM1404.4 135.4L1411.4 115.8L1418.5 135.4ZM1407.1 124.7L1411.4 105.2L1415.8 124.7ZM1409.4 146h4v6h-4z"/></g>
+                </svg>
+                <div class="xm-run"><div class="xm-train-wrap">
+                    <span class="xm-steam"><i></i><i></i><i></i></span>
+                    <svg class="xm-train" viewBox="0 0 960 176">
+                                <ellipse cx="480" cy="164" rx="440" ry="7" fill="rgba(18,14,12,0.28)"/>
+                                <g class="xmas-car">
+                                    <rect x="22" y="58" width="196" height="68" rx="9" fill="#8d1d31"/>
+                                    <rect x="30" y="44" width="180" height="20" rx="7" fill="#171717"/>
+                                    <rect x="34" y="108" width="172" height="5" rx="1" fill="#e0c07a"/>
+                                    <rect x="40" y="72" width="26" height="24" rx="2" fill="#ffe6ad"/>
+                                    <rect x="74" y="72" width="26" height="24" rx="2" fill="#ffe6ad"/>
+                                    <rect x="108" y="72" width="26" height="24" rx="2" fill="#ffe6ad"/>
+                                    <rect x="142" y="72" width="26" height="24" rx="2" fill="#ffe6ad"/>
+                                    <rect x="176" y="70" width="28" height="30" rx="2" fill="#6f1828"/>
+                                    <circle cx="30" cy="92" r="5" fill="#c4373a"/>
+                                    <g class="xmas-wheel"><circle cx="68" cy="146" r="15" fill="#141414"/><circle cx="68" cy="146" r="7" fill="#2a2a2a"/><path d="M68 133v26M55 146h26M60 138l16 16M76 138l-16 16" stroke="#e4c98a" stroke-width="1.5"/></g>
+                                    <g class="xmas-wheel"><circle cx="176" cy="146" r="15" fill="#141414"/><circle cx="176" cy="146" r="7" fill="#2a2a2a"/><path d="M176 133v26M163 146h26M168 138l16 16M184 138l-16 16" stroke="#e4c98a" stroke-width="1.5"/></g>
+                                    <circle cx="68" cy="146" r="3.2" fill="#f0d7a4"/><circle cx="176" cy="146" r="3.2" fill="#f0d7a4"/>
+                                </g>
+                                <g class="xmas-car">
+                                    <rect x="236" y="58" width="196" height="68" rx="9" fill="#a3263a"/>
+                                    <rect x="244" y="44" width="180" height="20" rx="7" fill="#171717"/>
+                                    <rect x="248" y="108" width="172" height="5" rx="1" fill="#e0c07a"/>
+                                    <rect x="254" y="72" width="26" height="24" rx="2" fill="#ffe6ad"/>
+                                    <rect x="288" y="72" width="26" height="24" rx="2" fill="#ffe6ad"/>
+                                    <rect x="322" y="72" width="26" height="24" rx="2" fill="#ffe6ad"/>
+                                    <rect x="356" y="72" width="26" height="24" rx="2" fill="#ffe6ad"/>
+                                    <rect x="390" y="70" width="28" height="30" rx="2" fill="#7a1c30"/>
+                                    <g class="xmas-wheel"><circle cx="282" cy="146" r="15" fill="#141414"/><circle cx="282" cy="146" r="7" fill="#2a2a2a"/><path d="M282 133v26M269 146h26M274 138l16 16M290 138l-16 16" stroke="#e4c98a" stroke-width="1.5"/></g>
+                                    <g class="xmas-wheel"><circle cx="390" cy="146" r="15" fill="#141414"/><circle cx="390" cy="146" r="7" fill="#2a2a2a"/><path d="M390 133v26M377 146h26M382 138l16 16M398 138l-16 16" stroke="#e4c98a" stroke-width="1.5"/></g>
+                                    <circle cx="282" cy="146" r="3.2" fill="#f0d7a4"/><circle cx="390" cy="146" r="3.2" fill="#f0d7a4"/>
+                                </g>
+                                <g>
+                                    <path d="M452 78c10-22 28-34 52-34 18 0 34 8 46 22v52H452V78z" fill="#1a1a1a"/>
+                                    <path d="M468 70c14-6 40-4 62 10 8 6 4 10-8 8-22-8-40-10-54-4z" fill="#2a2a2a"/>
+                                    <rect x="456" y="74" width="150" height="52" rx="6" fill="#161616"/>
+                                    <rect x="464" y="108" width="134" height="4" fill="#e0c07a"/>
+                                    <ellipse cx="500" cy="62" rx="16" ry="9" fill="#333"/>
+                                    <ellipse cx="536" cy="56" rx="20" ry="11" fill="#3a3a3a"/>
+                                    <g class="xmas-wheel"><circle cx="492" cy="146" r="15" fill="#121212"/><circle cx="492" cy="146" r="7" fill="#2a2a2a"/><path d="M492 133v26M479 146h26M484 138l16 16M500 138l-16 16" stroke="#e4c98a" stroke-width="1.5"/></g>
+                                    <g class="xmas-wheel"><circle cx="572" cy="146" r="15" fill="#121212"/><circle cx="572" cy="146" r="7" fill="#2a2a2a"/><path d="M572 133v26M559 146h26M564 138l16 16M580 138l-16 16" stroke="#e4c98a" stroke-width="1.5"/></g>
+                                    <circle cx="492" cy="146" r="3.2" fill="#f0d7a4"/><circle cx="572" cy="146" r="3.2" fill="#f0d7a4"/>
+                                </g>
+                                <g class="xmas-loco">
+                                    <path d="M690 146h168" stroke="#5e584f" stroke-width="5" stroke-linecap="round"/>
+                                    <rect x="706" y="72" width="168" height="48" rx="24" fill="#1a1a1a"/>
+                                    <rect x="724" y="78" width="8" height="36" fill="#c6a15e"/>
+                                    <rect x="780" y="78" width="8" height="36" fill="#c6a15e"/>
+                                    <rect x="836" y="78" width="8" height="36" fill="#c6a15e"/>
+                                    <ellipse cx="748" cy="70" rx="16" ry="10" fill="#2c2c2c"/>
+                                    <rect x="820" y="40" width="22" height="36" rx="3" fill="#121212"/>
+                                    <ellipse cx="831" cy="40" rx="16" ry="6" fill="#2e2e2e"/>
+                                    <rect x="868" y="78" width="36" height="40" rx="8" fill="#141414"/>
+                                    <circle cx="898" cy="96" r="8" fill="#fff6d2"/>
+                                    <polygon points="906,84 958,52 958,128 906,108" fill="url(#xmasBeam)"/>
+                                    <path d="M888 118l34 16H868l8-16z" fill="#101010"/>
+                                    <rect x="640" y="46" width="86" height="82" rx="8" fill="#121212"/>
+                                    <rect x="654" y="58" width="42" height="30" rx="3" fill="#d5eef6"/>
+                                    <path d="M658 62h10v22h-10z" fill="#ffffff" opacity="0.35"/>
+                                    <rect x="668" y="112" width="150" height="5" fill="#8d1d31"/>
+                                    <g class="xmas-wheel"><circle cx="690" cy="146" r="17" fill="#101010"/><circle cx="690" cy="146" r="8" fill="#2a2a2a"/><path d="M690 131v30M675 146h30M680 136l20 20M700 136l-20 20" stroke="#e4c98a" stroke-width="1.7"/></g>
+                                    <g class="xmas-wheel"><circle cx="758" cy="146" r="17" fill="#101010"/><circle cx="758" cy="146" r="8" fill="#2a2a2a"/><path d="M758 131v30M743 146h30M748 136l20 20M768 136l-20 20" stroke="#e4c98a" stroke-width="1.7"/></g>
+                                    <g class="xmas-wheel"><circle cx="826" cy="146" r="17" fill="#101010"/><circle cx="826" cy="146" r="8" fill="#2a2a2a"/><path d="M826 131v30M811 146h30M816 136l20 20M836 136l-20 20" stroke="#e4c98a" stroke-width="1.7"/></g>
+                                    <circle cx="690" cy="146" r="3.4" fill="#f0d7a4"/><circle cx="758" cy="146" r="3.4" fill="#f0d7a4"/><circle cx="826" cy="146" r="3.4" fill="#f0d7a4"/>
+                                    <g class="xmas-steam">
+                                        <circle cx="832" cy="30" r="8"/><circle cx="820" cy="22" r="6"/><circle cx="844" cy="18" r="7"/>
+                                    </g>
+                                </g>
+                            </svg>
+                </div></div>
+                <div class="xm-ground"></div>
+            </div>
+            <div class="xm-controls">
+                <div class="xm-modes" role="group" aria-label="Snowfall">
+                    <button type="button" data-snow="light" aria-pressed="false">Light</button>
+                    <button type="button" data-snow="steady" aria-pressed="true">Steady</button>
+                    <button type="button" data-snow="blizzard" aria-pressed="false">Blizzard</button>
+                </div>
+                <button type="button" class="xm-pause" aria-pressed="false" aria-label="Pause the Christmas scene"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M8 5.5v13l10.5-6.5z"/></svg></button>
+            </div>
         </section>
 
-        <article class="xmas-wrap xmas-story">
-            <p class="xmas-kicker">Luke 2:1–20</p>
-            <h2>The Christmas Story</h2>
-
-            <section class="xmas-scripture" aria-labelledby="birth">
+        <section class="xm-story" aria-labelledby="story-heading">
+            <header class="xm-head reveal">
+                <p class="xm-kicker">Luke 2:1–20</p>
+                <h2 id="story-heading">The Christmas Story</h2>
+                <div class="xm-rule" aria-hidden="true"><span></span><img src="Assets/christmas/ico-snow-red.webp" alt="" width="200" height="200" loading="lazy" decoding="async"><span></span></div>
+            </header>
+            <div class="xm-papers">
+            <section class="xm-paper reveal" aria-labelledby="birth">
+                <span class="xm-paper__num" aria-hidden="true">I</span>
+                <img src="Assets/christmas/ico-holly.webp" alt="" width="200" height="191" class="xm-paper__deco" loading="lazy" decoding="async">
                 <h3 id="birth">The Birth of Jesus</h3>
                 <p><sup>1</sup>And it came to pass in those days, that there went out a decree from Caesar Augustus, that all the world should be taxed. <sup>2</sup>(<em>And</em> this taxing was first made when Cyrenius was governor of Syria.) <sup>3</sup>And all went to be taxed, every one into his own city.</p>
                 <p><sup>4</sup>And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:) <sup>5</sup>To be taxed with Mary his espoused wife, being great with child.</p>
                 <p><sup>6</sup>And so it was, that, while they were there, the days were accomplished that she should be delivered. <sup>7</sup>And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.</p>
+            
             </section>
-
-            <section class="xmas-scripture" aria-labelledby="shepherds">
+            <section class="xm-paper reveal" aria-labelledby="shepherds">
+                <span class="xm-paper__num" aria-hidden="true">II</span>
+                <img src="Assets/christmas/ico-berries.webp" alt="" width="200" height="113" class="xm-paper__deco" loading="lazy" decoding="async">
                 <h3 id="shepherds">The Shepherds and the Angels</h3>
                 <p><sup>8</sup>And there were in the same country shepherds abiding in the field, keeping watch over their flock by night. <sup>9</sup>And, lo, the angel of the Lord came upon them, and the glory of the Lord shone round about them: and they were sore afraid.</p>
                 <p><sup>10</sup>And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. <sup>11</sup>For unto you is born this day in the city of David a Saviour, which is Christ the Lord. <sup>12</sup>And this <em>shall be</em> a sign unto you; Ye shall find the babe wrapped in swaddling clothes, lying in a manger.</p>
                 <p><sup>13</sup>And suddenly there was with the angel a multitude of the heavenly host praising God, and saying, <sup>14</sup>Glory to God in the highest, and on earth peace, good will toward men.</p>
+            
             </section>
-
-            <section class="xmas-scripture" aria-labelledby="haste">
+            <section class="xm-paper reveal" aria-labelledby="haste">
+                <span class="xm-paper__num" aria-hidden="true">III</span>
+                <img src="Assets/christmas/ico-holly2.webp" alt="" width="200" height="203" class="xm-paper__deco" loading="lazy" decoding="async">
                 <h3 id="haste">They Came with Haste</h3>
                 <p><sup>15</sup>And it came to pass, as the angels were gone away from them into heaven, the shepherds said one to another, Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us. <sup>16</sup>And they came with haste, and found Mary, and Joseph, and the babe lying in a manger.</p>
                 <p><sup>17</sup>And when they had seen <em>it</em>, they made known abroad the saying which was told them concerning this child. <sup>18</sup>And all they that heard <em>it</em> wondered at those things which were told them by the shepherds.</p>
                 <p><sup>19</sup>But Mary kept all these things, and pondered <em>them</em> in her heart. <sup>20</sup>And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them.</p>
+            
             </section>
-
-            <section class="xmas-scripture" aria-labelledby="wise">
+            <section class="xm-paper reveal" aria-labelledby="wise">
+                <span class="xm-paper__num" aria-hidden="true">IV</span>
+                <img src="Assets/christmas/spark-gold.webp" alt="" width="120" height="126" class="xm-paper__deco" loading="lazy" decoding="async">
                 <p class="xmas-kicker">Matthew 2:1–11</p>
                 <h3 id="wise">The Wise Men</h3>
                 <p><sup>1</sup>Now when Jesus was born in Bethlehem of Judaea in the days of Herod the king, behold, there came wise men from the east to Jerusalem, <sup>2</sup>Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him.</p>
                 <p><sup>3</sup>When Herod the king had heard <em>these things</em>, he was troubled, and all Jerusalem with him. <sup>4</sup>And when he had gathered all the chief priests and scribes of the people together, he demanded of them where Christ should be born. <sup>5</sup>And they said unto him, In Bethlehem of Judaea: for thus it is written by the prophet, <sup>6</sup>And thou Bethlehem, <em>in</em> the land of Juda, art not the least among the princes of Juda: for out of thee shall come a Governor, that shall rule my people Israel.</p>
                 <p><sup>7</sup>Then Herod, when he had privily called the wise men, enquired of them diligently what time the star appeared. <sup>8</sup>And he sent them to Bethlehem, and said, Go and search diligently for the young child; and when ye have found <em>him</em>, bring me word again, that I may come and worship him also.</p>
                 <p><sup>9</sup>When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was. <sup>10</sup>When they saw the star, they rejoiced with exceeding great joy. <sup>11</sup>And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh.</p>
+            
             </section>
-            <p class="xmas-credit">Scripture: King James Version (public domain).</p>
-        </article>
+            </div>
+            <p class="xm-credit">Scripture: King James Version (public domain).</p>
+        </section>
 
-        <section class="xmas-facts" aria-labelledby="facts-heading">
-            <div class="xmas-wrap">
-                <p class="xmas-kicker">A few things worth knowing</p>
+        <section class="xm-facts" aria-labelledby="facts-heading">
+            <div class="xm-facts__flakes" aria-hidden="true">
+                <img src="Assets/christmas/flake-a.webp" alt="" width="260" height="300" class="f1" loading="lazy" decoding="async"><img src="Assets/christmas/flake-b.webp" alt="" width="260" height="291" class="f2" loading="lazy" decoding="async"><img src="Assets/christmas/flake-c.webp" alt="" width="200" height="226" class="f3" loading="lazy" decoding="async"><img src="Assets/christmas/flake-a.webp" alt="" width="260" height="300" class="f4" loading="lazy" decoding="async"><img src="Assets/christmas/flake-b.webp" alt="" width="260" height="291" class="f5" loading="lazy" decoding="async">
+            </div>
+            <header class="xm-head xm-head--light reveal">
+                <p class="xm-kicker">A few things worth knowing</p>
                 <h2 id="facts-heading">Fun Facts About Christmas</h2>
-                <div class="xmas-grid">
-                    <article class="xmas-card"><span aria-hidden="true">📜</span><p>The word "Christmas" comes from Old English "Cristes mæsse", meaning "Christ's Mass." It first appears in writing in 1038.</p></article>
-                    <article class="xmas-card"><span aria-hidden="true">📅</span><p>The earliest record of Christmas celebrated on December 25 is from Rome in 336 AD.</p></article>
-                    <article class="xmas-card"><span aria-hidden="true">Χ</span><p>"Xmas" isn't taking Christ out of Christmas. X is the Greek letter chi, the first letter of "Christos."</p></article>
-                    <article class="xmas-card"><span aria-hidden="true">🎁</span><p>The Bible never says there were three wise men. It mentions three gifts: gold, frankincense, and myrrh.</p></article>
-                    <article class="xmas-card"><span aria-hidden="true">🍞</span><p>Bethlehem means "house of bread" in Hebrew, fitting for the birthplace of the one who called Himself the Bread of Life (John 6:35).</p></article>
-                    <article class="xmas-card"><span aria-hidden="true">📖</span><p>Only Luke tells about the shepherds, and only Matthew tells about the wise men.</p></article>
-                    <article class="xmas-card"><span aria-hidden="true">🎸</span><p>"Silent Night" was first performed on Christmas Eve 1818 in Oberndorf, Austria, accompanied by guitar.</p></article>
-                    <article class="xmas-card"><span aria-hidden="true">🕊</span><p>During the Christmas Truce of 1914 in World War I, soldiers on both sides stopped fighting and sang carols across the trenches.</p></article>
-                </div>
+                <div class="xm-rule" aria-hidden="true"><span></span><img src="Assets/christmas/spark-gold.webp" alt="" width="120" height="126" loading="lazy" decoding="async"><span></span></div>
+            </header>
+            <div class="xm-grid">
+                    <article class="xm-fact reveal" style="--i:0">
+                        <span class="xm-fact__icon" aria-hidden="true"><img src="Assets/christmas/ico-snow-red.webp" alt="" width="200" height="200" loading="lazy" decoding="async"></span>
+                        <span class="xm-fact__no" aria-hidden="true">No. 01</span>
+                        <p>The word "Christmas" comes from Old English "Cristes mæsse", meaning "Christ's Mass." It first appears in writing in 1038.</p>
+                    </article>
+                    <article class="xm-fact reveal" style="--i:1">
+                        <span class="xm-fact__icon" aria-hidden="true"><img src="Assets/christmas/ico-holly.webp" alt="" width="200" height="191" loading="lazy" decoding="async"></span>
+                        <span class="xm-fact__no" aria-hidden="true">No. 02</span>
+                        <p>The earliest record of Christmas celebrated on December 25 is from Rome in 336 AD.</p>
+                    </article>
+                    <article class="xm-fact reveal" style="--i:2">
+                        <span class="xm-fact__icon" aria-hidden="true"><img src="Assets/christmas/ico-snow-green.webp" alt="" width="200" height="178" loading="lazy" decoding="async"></span>
+                        <span class="xm-fact__no" aria-hidden="true">No. 03</span>
+                        <p>"Xmas" isn't taking Christ out of Christmas. X is the Greek letter chi, the first letter of "Christos."</p>
+                    </article>
+                    <article class="xm-fact reveal" style="--i:3">
+                        <span class="xm-fact__icon" aria-hidden="true"><img src="Assets/christmas/orn-red.webp" alt="" width="260" height="281" loading="lazy" decoding="async"></span>
+                        <span class="xm-fact__no" aria-hidden="true">No. 04</span>
+                        <p>The Bible never says there were three wise men. It mentions three gifts: gold, frankincense, and myrrh.</p>
+                    </article>
+                    <article class="xm-fact reveal" style="--i:0">
+                        <span class="xm-fact__icon" aria-hidden="true"><img src="Assets/christmas/ico-berries.webp" alt="" width="200" height="113" loading="lazy" decoding="async"></span>
+                        <span class="xm-fact__no" aria-hidden="true">No. 05</span>
+                        <p>Bethlehem means "house of bread" in Hebrew, fitting for the birthplace of the one who called Himself the Bread of Life (John 6:35).</p>
+                    </article>
+                    <article class="xm-fact reveal" style="--i:1">
+                        <span class="xm-fact__icon" aria-hidden="true"><img src="Assets/christmas/orn-cream.webp" alt="" width="260" height="314" loading="lazy" decoding="async"></span>
+                        <span class="xm-fact__no" aria-hidden="true">No. 06</span>
+                        <p>Only Luke tells about the shepherds, and only Matthew tells about the wise men.</p>
+                    </article>
+                    <article class="xm-fact reveal" style="--i:2">
+                        <span class="xm-fact__icon" aria-hidden="true"><img src="Assets/christmas/ico-snow-red2.webp" alt="" width="200" height="190" loading="lazy" decoding="async"></span>
+                        <span class="xm-fact__no" aria-hidden="true">No. 07</span>
+                        <p>"Silent Night" was first performed on Christmas Eve 1818 in Oberndorf, Austria, accompanied by guitar.</p>
+                    </article>
+                    <article class="xm-fact reveal" style="--i:3">
+                        <span class="xm-fact__icon" aria-hidden="true"><img src="Assets/christmas/ico-holly2.webp" alt="" width="200" height="203" loading="lazy" decoding="async"></span>
+                        <span class="xm-fact__no" aria-hidden="true">No. 08</span>
+                        <p>During the Christmas Truce of 1914 in World War I, soldiers on both sides stopped fighting and sang carols across the trenches.</p>
+                    </article>
             </div>
         </section>
 
-        <section class="xmas-close" aria-labelledby="close-heading">
-            <h2 id="close-heading">Merry Christmas from my family to yours. I'm praying for you!</h2>
-            <div class="xmas-actions">
-                <a class="btn-primary" href="index.html">Back to Home</a>
+        <section class="xm-close" aria-labelledby="close-heading">
+            <div class="xm-card reveal">
+                <div class="xm-card__garland" aria-hidden="true"><img src="Assets/christmas/garland.webp" alt="" width="1800" height="432" loading="lazy" decoding="async"></div>
+                <div class="xm-card__body">
+                    <img src="Assets/christmas/ico-snow-red2.webp" alt="" width="200" height="190" class="xm-card__flake" loading="lazy" decoding="async">
+                    <h2 id="close-heading">Merry Christmas from my family to yours. I'm praying for you!</h2>
+                    <div class="xm-actions">
+                        <a class="btn-primary" href="index.html">Back to Home</a>
                 <a class="btn-secondary" href="index.html#contact-form">Start a Project</a>
+                    </div>
+                </div>
+                <div class="xm-card__bouquet" aria-hidden="true"><img src="Assets/christmas/bouquet.webp" alt="" width="1300" height="502" loading="lazy" decoding="async"></div>
             </div>
+            <p class="xm-credits">Illustrations: <a href="https://www.freepik.com" target="_blank" rel="noopener noreferrer">Freepik</a> <span aria-hidden="true">·</span> Hero scene inspired by <a target="_blank" rel="noopener noreferrer" href="https://codepen.io/Raed-Ennab/pen/01a266fb-a1e3-70ee-850a-f3953fd3685c">Snowfall Express by Raed Ennab</a></p>
         </section>
     </main>
 
@@ -173,6 +337,7 @@
     <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">Top</button>
     <script src="script.js"></script>
     <script src="nav-active.js"></script>
+    <script src="christmas-scene.js"></script>
 </body>
 
 </html>
