@@ -101,16 +101,339 @@
         <section class="photo-gallery" id="gallery" aria-labelledby="galleryHeading">
             <div class="container">
                 <header class="section-header">
-                    <h2 id="galleryHeading">Selected work</h2>
-                    <p class="section-subtitle">Frames go here tomorrow. This grid is ready for the real pictures.</p>
+                    <h2 id="galleryHeading">Photography portfolio</h2>
+                    <p class="section-subtitle">Five series from Bryce Canyon, the desert Southwest, the mountains, wildlife and portraits. Choose a series to see every photo.</p>
                 </header>
-                <div class="photo-mosaic" aria-hidden="true">
-                    <span class="photo-slot photo-slot--tall"></span>
-                    <span class="photo-slot"></span>
-                    <span class="photo-slot"></span>
-                    <span class="photo-slot photo-slot--wide"></span>
-                    <span class="photo-slot"></span>
-                    <span class="photo-slot photo-slot--tall"></span>
+
+                <div class="pg-overview" id="pgOverview">
+                    <ul class="pg-series-grid">
+                        <li class="pg-series pg-series--lead">
+                            <a class="pg-series__link" href="#series-bryce" data-series="bryce">
+                                <img class="pg-series__img" src="Assets/photography/07-bryce-canyon-sunlit-amphitheater.webp" alt="Sunlit hoodoos and green forest in the Bryce Canyon amphitheater" width="1450" height="967" loading="eager" fetchpriority="high" decoding="async">
+                                <span class="pg-series__body">
+                                    <span class="pg-series__kicker">Series 01</span>
+                                    <span class="pg-series__title">Bryce Canyon</span>
+                                    <span class="pg-series__desc">Orange and white hoodoos, rim trails and wide overlooks.</span>
+                                    <span class="pg-series__meta"><span class="pg-series__count">14 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="pg-series">
+                            <a class="pg-series__link" href="#series-desert" data-series="desert">
+                                <img class="pg-series__img" src="Assets/photography/24-double-arch-sandstone.webp" alt="A sandstone double arch glowing in warm light" width="1450" height="967" loading="lazy" decoding="async">
+                                <span class="pg-series__body">
+                                    <span class="pg-series__kicker">Series 02</span>
+                                    <span class="pg-series__title">Desert &amp; Arches</span>
+                                    <span class="pg-series__desc">Sandstone canyons, desert buttes, a double arch and red-rock overlooks.</span>
+                                    <span class="pg-series__meta"><span class="pg-series__count">8 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="pg-series">
+                            <a class="pg-series__link" href="#series-mountains" data-series="mountains">
+                                <img class="pg-series__img" src="Assets/photography/30-yosemite-valley-waterfall-reflection.webp" alt="Yosemite Valley with a waterfall reflected in a calm river" width="1450" height="967" loading="lazy" decoding="async">
+                                <span class="pg-series__body">
+                                    <span class="pg-series__kicker">Series 03</span>
+                                    <span class="pg-series__title">Mountains &amp; Valleys</span>
+                                    <span class="pg-series__desc">Alpine lakes, pine forests, granite cliffs and valley reflections.</span>
+                                    <span class="pg-series__meta"><span class="pg-series__count">12 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="pg-series">
+                            <a class="pg-series__link" href="#series-wildlife" data-series="wildlife">
+                                <img class="pg-series__img" src="Assets/photography/18-elk-grazing-in-meadow.webp" alt="An elk grazing in a green meadow with mountains behind" width="1450" height="967" loading="lazy" decoding="async">
+                                <span class="pg-series__body">
+                                    <span class="pg-series__kicker">Series 04</span>
+                                    <span class="pg-series__title">Wildlife</span>
+                                    <span class="pg-series__desc">Bison, elk and a pronghorn in meadows and open grassland.</span>
+                                    <span class="pg-series__meta"><span class="pg-series__count">4 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="pg-series">
+                            <a class="pg-series__link" href="#series-portraits" data-series="portraits">
+                                <img class="pg-series__img" src="Assets/photography/35-close-up-portrait-in-beanie.webp" alt="Close-up portrait of a man in a green knit beanie outdoors" width="1450" height="967" loading="lazy" decoding="async">
+                                <span class="pg-series__body">
+                                    <span class="pg-series__kicker">Series 05</span>
+                                    <span class="pg-series__title">Portraits</span>
+                                    <span class="pg-series__desc">Two portraits: one on granite above a valley, one close-up outdoors.</span>
+                                    <span class="pg-series__meta"><span class="pg-series__count">2 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="pg-seriesview" id="pgSeriesView">
+                    <div class="pg-seriesnav">
+                        <a class="pg-back" href="#gallery" data-back><span aria-hidden="true">&larr;</span> All series</a>
+                        <nav class="pg-jump" aria-label="Photo series">
+                            <ul class="pg-jump__list">
+                                <li><a class="pg-jump__link" href="#series-bryce" data-series="bryce">Bryce Canyon <span class="pg-jump__count">14</span></a></li>
+                                <li><a class="pg-jump__link" href="#series-desert" data-series="desert">Desert &amp; Arches <span class="pg-jump__count">8</span></a></li>
+                                <li><a class="pg-jump__link" href="#series-mountains" data-series="mountains">Mountains &amp; Valleys <span class="pg-jump__count">12</span></a></li>
+                                <li><a class="pg-jump__link" href="#series-wildlife" data-series="wildlife">Wildlife <span class="pg-jump__count">4</span></a></li>
+                                <li><a class="pg-jump__link" href="#series-portraits" data-series="portraits">Portraits <span class="pg-jump__count">2</span></a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <section class="pg-series-panel" id="series-bryce" data-series="bryce" aria-labelledby="seriesTitle-bryce">
+                        <header class="pg-series-head">
+                            <p class="pg-series-head__kicker">Series 01 &middot; 14 photos</p>
+                            <h3 class="pg-series-head__title" id="seriesTitle-bryce" tabindex="-1">Bryce Canyon</h3>
+                            <p class="pg-series-head__desc">Orange and white hoodoos, rim trails and wide overlooks.</p>
+                        </header>
+                        <ul class="pg-mag">
+                            <li class="pg-mag__item" data-d="6" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Sunlit hoodoos and green forest in the Bryce Canyon amphitheater">
+                                    <img src="Assets/photography/07-bryce-canyon-sunlit-amphitheater.webp" alt="Sunlit hoodoos and green forest in the Bryce Canyon amphitheater" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Bryce Canyon amphitheater with orange hoodoos, pines and distant mesas under a cloudy sky">
+                                    <img src="Assets/photography/01-bryce-canyon-overlook.webp" alt="Bryce Canyon amphitheater with orange hoodoos, pines and distant mesas under a cloudy sky" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Rows of red-orange hoodoos seen from the rim at Bryce Canyon">
+                                    <img src="Assets/photography/02-bryce-canyon-hoodoos-rim.webp" alt="Rows of red-orange hoodoos seen from the rim at Bryce Canyon" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: A bare tree on the canyon edge above Bryce Canyon hoodoos">
+                                    <img src="Assets/photography/03-bryce-canyon-bare-tree.webp" alt="A bare tree on the canyon edge above Bryce Canyon hoodoos" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A winding dirt trail through the hoodoos of Bryce Canyon">
+                                    <img src="Assets/photography/04-bryce-canyon-trail-switchbacks.webp" alt="A winding dirt trail through the hoodoos of Bryce Canyon" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Pale hoodoos and scattered pines at Bryce Canyon under a blue sky">
+                                    <img src="Assets/photography/05-bryce-canyon-hoodoos-blue-sky.webp" alt="Pale hoodoos and scattered pines at Bryce Canyon under a blue sky" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: A hiker in red standing at a wooden fence overlooking Bryce Canyon">
+                                    <img src="Assets/photography/06-bryce-canyon-hiker-overlook.webp" alt="A hiker in red standing at a wooden fence overlooking Bryce Canyon" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Hoodoos half in shadow with a forested valley beyond at Bryce Canyon">
+                                    <img src="Assets/photography/08-bryce-canyon-hoodoos-in-shadow.webp" alt="Hoodoos half in shadow with a forested valley beyond at Bryce Canyon" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="6" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: View through a natural rock window onto Bryce Canyon hoodoos">
+                                    <img src="Assets/photography/09-bryce-canyon-natural-window.webp" alt="View through a natural rock window onto Bryce Canyon hoodoos" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Bryce Canyon rim with hoodoos below and sunlit cliffs on the right">
+                                    <img src="Assets/photography/10-bryce-canyon-rim-overlook.webp" alt="Bryce Canyon rim with hoodoos below and sunlit cliffs on the right" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Wide view across Bryce Canyon with hoodoos and green valley">
+                                    <img src="Assets/photography/11-bryce-canyon-wide-view.webp" alt="Wide view across Bryce Canyon with hoodoos and green valley" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Looking down into Bryce Canyon from a pale rock ledge">
+                                    <img src="Assets/photography/12-bryce-canyon-valley-floor.webp" alt="Looking down into Bryce Canyon from a pale rock ledge" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Morning light on Bryce Canyon hoodoos and the green valley floor">
+                                    <img src="Assets/photography/13-bryce-canyon-morning-light.webp" alt="Morning light on Bryce Canyon hoodoos and the green valley floor" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Bryce Canyon hoodoos seen from a rounded rock ledge">
+                                    <img src="Assets/photography/14-bryce-canyon-from-ledge.webp" alt="Bryce Canyon hoodoos seen from a rounded rock ledge" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                        </ul>
+                        <p class="pg-series-foot"><a class="pg-back" href="#gallery" data-back><span aria-hidden="true">&larr;</span> Back to all series</a></p>
+                    </section>
+
+                    <section class="pg-series-panel" id="series-desert" data-series="desert" aria-labelledby="seriesTitle-desert">
+                        <header class="pg-series-head">
+                            <p class="pg-series-head__kicker">Series 02 &middot; 8 photos</p>
+                            <h3 class="pg-series-head__title" id="seriesTitle-desert" tabindex="-1">Desert &amp; Arches</h3>
+                            <p class="pg-series-head__desc">Sandstone canyons, desert buttes, a double arch and red-rock overlooks.</p>
+                        </header>
+                        <ul class="pg-mag">
+                            <li class="pg-mag__item" data-d="6" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: A sandstone double arch glowing in warm light">
+                                    <img src="Assets/photography/24-double-arch-sandstone.webp" alt="A sandstone double arch glowing in warm light" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A desert canyon with tall sandstone walls and a sandy floor">
+                                    <img src="Assets/photography/22-desert-canyon-sandstone-walls.webp" alt="A desert canyon with tall sandstone walls and a sandy floor" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A sunlit corridor between red sandstone canyon walls">
+                                    <img src="Assets/photography/23-desert-canyon-corridor.webp" alt="A sunlit corridor between red sandstone canyon walls" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: The sun bursting through a rock alcove above a desert valley">
+                                    <img src="Assets/photography/25-sunburst-through-rock-alcove.webp" alt="The sun bursting through a rock alcove above a desert valley" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Smooth slickrock with shrubs and distant desert buttes">
+                                    <img src="Assets/photography/26-desert-slickrock-and-buttes.webp" alt="Smooth slickrock with shrubs and distant desert buttes" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A rounded desert butte beside canyon cliffs">
+                                    <img src="Assets/photography/27-desert-butte-and-canyon-rim.webp" alt="A rounded desert butte beside canyon cliffs" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Layered red rock hills with pines and shrubs">
+                                    <img src="Assets/photography/38-red-rock-hills-and-pines.webp" alt="Layered red rock hills with pines and shrubs" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Looking down into Zion Canyon between towering red cliffs">
+                                    <img src="Assets/photography/39-zion-canyon-overlook.webp" alt="Looking down into Zion Canyon between towering red cliffs" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                        </ul>
+                        <p class="pg-series-foot"><a class="pg-back" href="#gallery" data-back><span aria-hidden="true">&larr;</span> Back to all series</a></p>
+                    </section>
+
+                    <section class="pg-series-panel" id="series-mountains" data-series="mountains" aria-labelledby="seriesTitle-mountains">
+                        <header class="pg-series-head">
+                            <p class="pg-series-head__kicker">Series 03 &middot; 12 photos</p>
+                            <h3 class="pg-series-head__title" id="seriesTitle-mountains" tabindex="-1">Mountains &amp; Valleys</h3>
+                            <p class="pg-series-head__desc">Alpine lakes, pine forests, granite cliffs and valley reflections.</p>
+                        </header>
+                        <ul class="pg-mag">
+                            <li class="pg-mag__item" data-d="6" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Yosemite Valley with a waterfall reflected in a calm river">
+                                    <img src="Assets/photography/30-yosemite-valley-waterfall-reflection.webp" alt="Yosemite Valley with a waterfall reflected in a calm river" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A partly frozen mountain lake reflecting snowy peaks and pines">
+                                    <img src="Assets/photography/19-frozen-mountain-lake.webp" alt="A partly frozen mountain lake reflecting snowy peaks and pines" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Dense pine forest stretching toward layered mountain ridges">
+                                    <img src="Assets/photography/20-pine-forest-and-mountain-ridges.webp" alt="Dense pine forest stretching toward layered mountain ridges" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: A mountain lake below snow-covered peaks and evergreen forest">
+                                    <img src="Assets/photography/21-mountain-lake-and-snowy-peaks.webp" alt="A mountain lake below snow-covered peaks and evergreen forest" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Misty Yosemite Valley cliffs reflected in a calm river">
+                                    <img src="Assets/photography/28-misty-yosemite-valley-reflection.webp" alt="Misty Yosemite Valley cliffs reflected in a calm river" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Half Dome and Yosemite cliffs reflected in still water by a meadow">
+                                    <img src="Assets/photography/29-yosemite-meadow-reflection.webp" alt="Half Dome and Yosemite cliffs reflected in still water by a meadow" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Snow-dusted Yosemite cliffs and trees reflected in still water">
+                                    <img src="Assets/photography/31-yosemite-valley-reflections.webp" alt="Snow-dusted Yosemite cliffs and trees reflected in still water" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A deep forested mountain valley seen from above">
+                                    <img src="Assets/photography/33-mountain-valley-from-above.webp" alt="A deep forested mountain valley seen from above" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="6" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Granite peaks rising above a forested valley under a cloudy sky">
+                                    <img src="Assets/photography/34-granite-peaks-and-valley.webp" alt="Granite peaks rising above a forested valley under a cloudy sky" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Half Dome above the forested Yosemite Valley">
+                                    <img src="Assets/photography/36-half-dome-and-valley.webp" alt="Half Dome above the forested Yosemite Valley" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Half Dome and granite cliffs wrapped in low clouds">
+                                    <img src="Assets/photography/37-half-dome-in-low-clouds.webp" alt="Half Dome and granite cliffs wrapped in low clouds" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="6" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A wooden boardwalk curving across an open plain under gray clouds">
+                                    <img src="Assets/photography/40-boardwalk-across-open-plain.webp" alt="A wooden boardwalk curving across an open plain under gray clouds" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                        </ul>
+                        <p class="pg-series-foot"><a class="pg-back" href="#gallery" data-back><span aria-hidden="true">&larr;</span> Back to all series</a></p>
+                    </section>
+
+                    <section class="pg-series-panel" id="series-wildlife" data-series="wildlife" aria-labelledby="seriesTitle-wildlife">
+                        <header class="pg-series-head">
+                            <p class="pg-series-head__kicker">Series 04 &middot; 4 photos</p>
+                            <h3 class="pg-series-head__title" id="seriesTitle-wildlife" tabindex="-1">Wildlife</h3>
+                            <p class="pg-series-head__desc">Bison, elk and a pronghorn in meadows and open grassland.</p>
+                        </header>
+                        <ul class="pg-mag">
+                            <li class="pg-mag__item" data-d="6" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: An elk grazing in a green meadow with mountains behind">
+                                    <img src="Assets/photography/18-elk-grazing-in-meadow.webp" alt="An elk grazing in a green meadow with mountains behind" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A bison near a small pond with bare trees and a shelter behind">
+                                    <img src="Assets/photography/15-bison-by-the-pond.webp" alt="A bison near a small pond with bare trees and a shelter behind" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: A pronghorn antelope walking through dry golden grass">
+                                    <img src="Assets/photography/16-pronghorn-in-dry-grass.webp" alt="A pronghorn antelope walking through dry golden grass" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="6" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: A herd of bison grazing on a pale hillside dotted with pines">
+                                    <img src="Assets/photography/17-bison-herd-on-hillside.webp" alt="A herd of bison grazing on a pale hillside dotted with pines" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                        </ul>
+                        <p class="pg-series-foot"><a class="pg-back" href="#gallery" data-back><span aria-hidden="true">&larr;</span> Back to all series</a></p>
+                    </section>
+
+                    <section class="pg-series-panel" id="series-portraits" data-series="portraits" aria-labelledby="seriesTitle-portraits">
+                        <header class="pg-series-head">
+                            <p class="pg-series-head__kicker">Series 05 &middot; 2 photos</p>
+                            <h3 class="pg-series-head__title" id="seriesTitle-portraits" tabindex="-1">Portraits</h3>
+                            <p class="pg-series-head__desc">Two portraits: one on granite above a valley, one close-up outdoors.</p>
+                        </header>
+                        <ul class="pg-mag">
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Close-up portrait of a man in a green knit beanie outdoors">
+                                    <img src="Assets/photography/35-close-up-portrait-in-beanie.webp" alt="Close-up portrait of a man in a green knit beanie outdoors" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: A person standing with arms crossed on a granite slope above a mountain valley">
+                                    <img src="Assets/photography/32-portrait-on-granite-above-valley.webp" alt="A person standing with arms crossed on a granite slope above a mountain valley" width="1450" height="967" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                        </ul>
+                        <p class="pg-series-foot"><a class="pg-back" href="#gallery" data-back><span aria-hidden="true">&larr;</span> Back to all series</a></p>
+                    </section>
+
                 </div>
             </div>
         </section>
@@ -186,9 +509,24 @@
     </footer>
     <div class="lastQuote">Business is complicated, your web solutions can be  simple. @YegorCreative2021</div>
     <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">Top</button>
-    <script src="script.js"></script>
+        <div class="photo-lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-labelledby="photoLightboxTitle" hidden>
+        <div class="photo-lightbox__bar">
+            <p class="photo-lightbox__count" id="photoLightboxCount" aria-live="polite"></p>
+            <p class="visually-hidden" id="photoLightboxTitle">Photo viewer</p>
+            <button type="button" class="photo-lightbox__btn photo-lightbox__close" id="photoLightboxClose" aria-label="Close photo viewer">&times;</button>
+        </div>
+        <button type="button" class="photo-lightbox__btn photo-lightbox__nav photo-lightbox__nav--prev" id="photoLightboxPrev" aria-label="Previous photo">&#8249;</button>
+        <figure class="photo-lightbox__figure">
+            <img class="photo-lightbox__img" id="photoLightboxImg" alt="" width="1450" height="967" decoding="async">
+            <figcaption class="photo-lightbox__caption" id="photoLightboxCaption"></figcaption>
+        </figure>
+        <button type="button" class="photo-lightbox__btn photo-lightbox__nav photo-lightbox__nav--next" id="photoLightboxNext" aria-label="Next photo">&#8250;</button>
+    </div>
+
+<script src="script.js"></script>
     <script src="nav-active.js"></script>
     <script src="photography.js"></script>
+    <script src="photo-gallery.js"></script>
 </body>
 
 </html>
