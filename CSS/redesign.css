@@ -2222,3 +2222,52 @@ section[aria-label="MTC Technology Discipline Hero"] > .goodWebsite {
     mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 19V5M5 12l7-7 7 7' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
   }
 }
+
+/* ===================================
+   SELECT DROPDOWNS: custom chevron inset from the edge,
+   room for long options, clear keyboard focus
+   =================================== */
+select:not([multiple]):not([size]) {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 6l4.5 4.5L12.5 6' fill='none' stroke='%23111827' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 18px center !important;
+  background-size: 16px 16px !important;
+  padding-right: 48px !important;
+  cursor: pointer;
+}
+select::-ms-expand {
+  display: none;
+}
+select:not([multiple]):not([size]):hover {
+  border-color: rgba(124, 58, 237, 0.55) !important;
+  background-color: #ffffff !important;
+}
+select:focus-visible,
+.form-row select:focus-visible,
+.contact-form select:focus-visible {
+  outline: 3px solid #7c3aed !important;
+  outline-offset: 3px !important;
+  border-color: #7c3aed !important;
+  box-shadow: 0 0 0 6px rgba(124, 58, 237, 0.16) !important;
+}
+/* Mouse click focus keeps the softer existing look */
+select:focus:not(:focus-visible) {
+  outline: none !important;
+}
+/* Windows High Contrast: drop the custom image and restore the native arrow */
+@media (forced-colors: active) {
+  select:not([multiple]):not([size]) {
+    -webkit-appearance: auto !important;
+    -moz-appearance: auto !important;
+    appearance: auto !important;
+    background-image: none !important;
+    forced-color-adjust: auto;
+  }
+  select:focus-visible {
+    outline: 3px solid Highlight !important;
+    outline-offset: 3px !important;
+  }
+}
