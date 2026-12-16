@@ -24,6 +24,7 @@
     <link rel="icon" type="image/png" href="./Assets/lionheadico.png">
     <link rel="stylesheet" href="CSS/redesign.css">
     <link rel="stylesheet" href="CSS/nav.css">
+    <link rel="stylesheet" href="CSS/xmas-banner.css">
 </head>
 
 <body class="photo-page">
@@ -81,6 +82,42 @@
     </div>
 
     <main id="main" role="main">
+        <!-- CHRISTMAS-TEMP START -->
+        <aside class="yc-xmas-banner" id="ycXmasBanner" aria-labelledby="ycXmasBannerTitle">
+            <div class="yc-xmas-banner__art" aria-hidden="true">
+                <img class="yc-xmas-banner__corner yc-xmas-banner__corner--l" src="Assets/christmas/corner-bl.webp" alt="" width="820" height="738" decoding="async">
+                <img class="yc-xmas-banner__corner yc-xmas-banner__corner--r" src="Assets/christmas/corner-tr.webp" alt="" width="760" height="911" decoding="async">
+                <svg class="yc-xmas-banner__lights" viewBox="0 0 1200 90" preserveAspectRatio="none" focusable="false">
+                    <defs>
+                        <radialGradient id="ycXmasGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".85"/><stop offset=".45" stop-color="#f6c76a" stop-opacity=".28"/><stop offset="1" stop-color="#f6c76a" stop-opacity="0"/></radialGradient>
+                    </defs>
+                    <path d="M0 6 C 100 6, 100 52, 200 52 S 300 6, 400 6 S 500 52, 600 52 S 700 6, 800 6 S 900 52, 1000 52 S 1100 6, 1200 6" fill="none" stroke="rgba(232,214,170,.38)" stroke-width="1.4"/>
+                    <g class="yc-xmas-lights">
+                        <g transform="translate(100 30)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#ffd98a"/></g>
+                        <g transform="translate(200 52)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#fff1c9"/></g>
+                        <g transform="translate(300 30)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#ffd98a"/></g>
+                        <g transform="translate(400 6)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#f3b8a6"/></g>
+                        <g transform="translate(500 30)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#ffd98a"/></g>
+                        <g transform="translate(600 52)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#fff1c9"/></g>
+                        <g transform="translate(700 30)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#ffd98a"/></g>
+                        <g transform="translate(800 6)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#f3b8a6"/></g>
+                        <g transform="translate(900 30)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#ffd98a"/></g>
+                        <g transform="translate(1000 52)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#fff1c9"/></g>
+                        <g transform="translate(1100 30)"><circle r="16" fill="url(#ycXmasGlow)"/><rect x="-2" y="-4" width="4" height="5" rx="1" fill="#c9a45c"/><ellipse cy="6" rx="4.2" ry="6.2" fill="#ffd98a"/></g>
+                    </g>
+                </svg>
+                <span class="yc-xmas-banner__snow"></span>
+            </div>
+            <div class="yc-xmas-banner__content">
+                <p class="yc-xmas-banner__kicker"><span aria-hidden="true"></span>Christmas 2026<span aria-hidden="true"></span></p>
+                <h2 class="yc-xmas-banner__title" id="ycXmasBannerTitle">Merry <em>Christmas</em></h2>
+                <p class="yc-xmas-banner__text">Thank you for an amazing 2026. Wishing you joy and peace this season.</p>
+                <a class="yc-xmas-banner__link" href="christmas.html">Read the Christmas story <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <button type="button" class="yc-xmas-banner__close" aria-label="Dismiss Christmas banner"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </aside>
+        <script src="xmas-banner.js"></script>
+        <!-- CHRISTMAS-TEMP END -->
         <section class="photo-hero" aria-labelledby="photoHeroHeading">
             <div class="container photo-hero__grid">
                 <div class="photo-hero__copy">

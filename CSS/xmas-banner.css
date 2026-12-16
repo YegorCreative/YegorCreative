@@ -1,0 +1,59 @@
+/* Temporary Christmas banner (remove after the season, together with the CHRISTMAS-TEMP blocks). */
+body .yc-xmas-banner{position:relative;isolation:isolate;overflow:hidden;padding:0;display:flex;align-items:center;justify-content:center;
+  min-height:clamp(200px,17vw,232px);margin:12px 16px 8px;border-radius:24px;color:#f6f1e6;text-align:center;
+  background:radial-gradient(70% 120% at 50% 45%, #2a5247 0%, #223f3a 42%, #18302b 100%);
+  box-shadow:0 18px 40px -24px rgba(15,42,33,.75), inset 0 0 0 1px rgba(228,194,122,.16)}
+.yc-xmas-banner__art{position:absolute;inset:0;pointer-events:none;z-index:0}
+.yc-xmas-banner__corner{position:absolute;bottom:0;height:104%;width:auto;max-width:none;
+  -webkit-mask-image:linear-gradient(to right,#000 55%,transparent 100%);mask-image:linear-gradient(to right,#000 55%,transparent 100%)}
+.yc-xmas-banner__corner--l{left:0}
+.yc-xmas-banner__corner--r{right:0;transform:scaleX(-1)}
+.yc-xmas-banner__lights{position:absolute;left:0;top:0;width:100%;height:clamp(44px,6vw,72px)}
+.yc-xmas-lights{animation:yc-xmas-twinkle 4.5s ease-in-out infinite}
+@keyframes yc-xmas-twinkle{0%,100%{opacity:1}50%{opacity:.78}}
+.yc-xmas-banner__snow{position:absolute;inset:-40px 0 0 0;opacity:.55;
+  background-image:radial-gradient(circle, rgba(255,255,255,.9) 0 1.3px, transparent 2px),radial-gradient(circle, rgba(255,255,255,.6) 0 1px, transparent 1.8px),radial-gradient(circle, rgba(255,255,255,.75) 0 1.6px, transparent 2.4px);
+  background-size:140px 160px, 90px 110px, 210px 230px;background-position:0 0, 40px 30px, 100px 70px;
+  animation:yc-xmas-snow 14s linear infinite}
+@keyframes yc-xmas-snow{from{transform:translateY(0)}to{transform:translateY(40px)}}
+.yc-xmas-banner__content{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;
+  max-width:min(640px,62%);padding:clamp(34px,3.6vw,42px) 16px clamp(18px,2.2vw,22px)}
+.yc-xmas-banner__kicker{display:flex;align-items:center;gap:12px;margin:0;font-family:'Outfit',sans-serif;font-size:.74rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#e4c27a}
+.yc-xmas-banner__kicker span{display:block;width:34px;height:1px;background:linear-gradient(90deg,transparent,#e4c27a)}
+.yc-xmas-banner__kicker span:last-child{background:linear-gradient(90deg,#e4c27a,transparent)}
+body .yc-xmas-banner .yc-xmas-banner__title{margin:0;font-family:'Outfit',sans-serif !important;font-weight:700;font-size:clamp(2.2rem,3.9vw,3.3rem);line-height:1.05;letter-spacing:-.02em;color:#fbf7ee !important;text-wrap:balance}
+body .yc-xmas-banner .yc-xmas-banner__title em{font-style:normal;background:linear-gradient(180deg,#f6dfa2 0%,#e4c27a 55%,#c99f4f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.yc-xmas-banner__text{margin:0;font-family:'Inter',sans-serif;font-size:clamp(.92rem,1.2vw,1.05rem);line-height:1.5;color:rgba(246,241,230,.86);text-wrap:balance}
+.yc-xmas-banner .yc-xmas-banner__link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;margin-top:6px;padding:11px 24px;border-radius:999px;
+  background:linear-gradient(180deg,#f3dca6 0%,#e7c47c 100%);border:1.5px solid rgba(255,236,190,.5);color:#14302a;font-family:'Outfit',sans-serif;font-weight:600;font-size:15px;line-height:1.2;text-decoration:none;white-space:nowrap;box-sizing:border-box;
+  box-shadow:0 1px 2px rgba(0,0,0,.18), 0 6px 16px -6px rgba(0,0,0,.45);transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.yc-xmas-banner .yc-xmas-banner__link:hover{transform:translateY(-1px);filter:brightness(1.04);text-decoration:none;box-shadow:0 2px 4px rgba(0,0,0,.2), 0 10px 20px -8px rgba(0,0,0,.5)}
+.yc-xmas-banner .yc-xmas-banner__link:focus-visible,.yc-xmas-banner .yc-xmas-banner__close:focus-visible{outline:3px solid #f1d79b;outline-offset:3px}
+.yc-xmas-banner .yc-xmas-banner__close{position:absolute;z-index:2;top:12px;right:12px;display:inline-grid;place-items:center;width:32px;height:32px;padding:0;border:1px solid rgba(246,241,230,.22);border-radius:50%;
+  background:rgba(15,32,28,.35);color:rgba(246,241,230,.8);cursor:pointer;backdrop-filter:blur(4px);transition:background-color .18s ease,color .18s ease}
+.yc-xmas-banner .yc-xmas-banner__close svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.yc-xmas-banner .yc-xmas-banner__close:hover{background:rgba(255,255,255,.14);color:#fff}
+@media (max-width: 999px){
+  body .yc-xmas-banner{margin:0 12px 14px;min-height:220px}
+  .yc-xmas-banner__corner{height:100%;opacity:.9}
+  .yc-xmas-banner__content{max-width:76%}
+}
+@media (max-width: 620px){
+  body .yc-xmas-banner{min-height:250px}
+  .yc-xmas-banner__corner{height:40%;opacity:.95;bottom:0;-webkit-mask-image:linear-gradient(to right,#000 40%,transparent 100%),linear-gradient(to top,#000 55%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,#000 40%,transparent 100%),linear-gradient(to top,#000 55%,transparent 100%);mask-composite:intersect}
+  .yc-xmas-banner__corner--l{left:-4%}
+  .yc-xmas-banner__corner--r{right:-4%}
+  .yc-xmas-banner__content{max-width:100%;padding:54px 48px 26px;gap:8px}
+  body .yc-xmas-banner .yc-xmas-banner__title{font-size:clamp(2rem,9vw,2.5rem)}
+  .yc-xmas-banner__kicker span{width:24px}
+  .yc-xmas-banner .yc-xmas-banner__close{top:10px;right:10px}
+}
+@media (max-width: 340px){
+  body .yc-xmas-banner{min-height:270px}
+  .yc-xmas-banner__content{padding:50px 16px 24px}
+  .yc-xmas-banner__text{font-size:.9rem}
+}
+@media (prefers-reduced-motion: reduce){
+  .yc-xmas-lights,.yc-xmas-banner__snow{animation:none}
+  .yc-xmas-banner .yc-xmas-banner__link{transition:none}
+}
