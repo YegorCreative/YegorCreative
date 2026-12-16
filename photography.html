@@ -86,14 +86,30 @@
                 <div class="photo-hero__copy">
                     <p class="photo-hero__label">Photography</p>
                     <h1 id="photoHeroHeading" class="photo-hero__title">Pictures for people and businesses.</h1>
-                    <p class="photo-hero__sub">Portraits, brand, events. One page to see the work, check starting prices, and open the gallery I sent you.</p>
+                    <p class="photo-hero__sub">Portraits, brand and event photography. Browse the portfolio, see starting prices, or open the gallery I sent you.</p>
                     <div class="photo-hero__cta">
                         <a href="#shoots" class="btn-primary">See shoot prices</a>
-                        <a href="#pickup" class="btn-secondary">I have a gallery code</a>
+                        <a href="#pickup" class="btn-secondary photo-hero__code"><svg class="photo-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M7 10h4M7 14h7M15 10h2"/></svg>I have a gallery code</a>
                     </div>
+                    <ul class="photo-hero__facts" aria-label="Portfolio at a glance">
+                        <li><strong>50</strong> photos</li>
+                        <li><strong>6</strong> series</li>
+                        <li>Rochester, NY</li>
+                    </ul>
                 </div>
                 <div class="photo-hero__visual">
-                    <img src="Assets/yegorH.webp" alt="Yegor Hambaryan">
+                    <figure class="photo-hero__shot photo-hero__shot--a">
+                        <img src="Assets/photography/07-bryce-canyon-sunlit-amphitheater.webp" alt="Sunlit hoodoos and green forest in the Bryce Canyon amphitheater" width="1450" height="967" loading="eager" decoding="async">
+                    </figure>
+                    <figure class="photo-hero__portrait">
+                        <img src="Assets/yegorH.webp" alt="Yegor Hambaryan" width="1200" height="1800" fetchpriority="high" decoding="async">
+                    </figure>
+                    <figure class="photo-hero__shot photo-hero__shot--b">
+                        <img src="Assets/photography/24-double-arch-sandstone.webp" alt="A double sandstone arch against a blue sky" width="1450" height="967" loading="lazy" decoding="async">
+                    </figure>
+                    <figure class="photo-hero__shot photo-hero__shot--c">
+                        <img src="Assets/photography/30-yosemite-valley-waterfall-reflection.webp" alt="Yosemite valley and waterfall reflected in still water" width="1450" height="967" loading="lazy" decoding="async">
+                    </figure>
                 </div>
             </div>
         </section>
@@ -102,16 +118,27 @@
             <div class="container">
                 <header class="section-header">
                     <h2 id="galleryHeading">Photography portfolio</h2>
-                    <p class="section-subtitle">Five series from Bryce Canyon, the desert Southwest, the mountains, wildlife and portraits. Choose a series to see every photo.</p>
+                    <p class="section-subtitle">Six series, starting with the newest, Water Tension, followed by Bryce Canyon, the desert Southwest, the mountains, wildlife and portraits. Choose a series to see every photo.</p>
                 </header>
 
                 <div class="pg-overview" id="pgOverview">
                     <ul class="pg-series-grid">
                         <li class="pg-series pg-series--lead">
-                            <a class="pg-series__link" href="#series-bryce" data-series="bryce">
-                                <img class="pg-series__img" src="Assets/photography/07-bryce-canyon-sunlit-amphitheater.webp" alt="Sunlit hoodoos and green forest in the Bryce Canyon amphitheater" width="1450" height="967" loading="eager" fetchpriority="high" decoding="async">
+                            <a class="pg-series__link" href="#series-water" data-series="water">
+                                <img class="pg-series__img" src="Assets/photography/water-tension/wt-05504.webp" alt="A plume of glowing red dye spreading through water against a dark background" width="2400" height="1600" loading="eager" fetchpriority="high" decoding="async">
                                 <span class="pg-series__body">
-                                    <span class="pg-series__kicker">Series 01</span>
+                                    <span class="pg-series__kicker">Series 01 &middot; Newest</span>
+                                    <span class="pg-series__title">Water Tension</span>
+                                    <span class="pg-series__desc">Close-up studies of the edge of water: drops, dye, ice and ripples.</span>
+                                    <span class="pg-series__meta"><span class="pg-series__count">10 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="pg-series">
+                            <a class="pg-series__link" href="#series-bryce" data-series="bryce">
+                                <img class="pg-series__img" src="Assets/photography/07-bryce-canyon-sunlit-amphitheater.webp" alt="Sunlit hoodoos and green forest in the Bryce Canyon amphitheater" width="1450" height="967" loading="eager" decoding="async">
+                                <span class="pg-series__body">
+                                    <span class="pg-series__kicker">Series 02</span>
                                     <span class="pg-series__title">Bryce Canyon</span>
                                     <span class="pg-series__desc">Orange and white hoodoos, rim trails and wide overlooks.</span>
                                     <span class="pg-series__meta"><span class="pg-series__count">14 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
@@ -122,7 +149,7 @@
                             <a class="pg-series__link" href="#series-desert" data-series="desert">
                                 <img class="pg-series__img" src="Assets/photography/24-double-arch-sandstone.webp" alt="A sandstone double arch glowing in warm light" width="1450" height="967" loading="lazy" decoding="async">
                                 <span class="pg-series__body">
-                                    <span class="pg-series__kicker">Series 02</span>
+                                    <span class="pg-series__kicker">Series 03</span>
                                     <span class="pg-series__title">Desert &amp; Arches</span>
                                     <span class="pg-series__desc">Sandstone canyons, desert buttes, a double arch and red-rock overlooks.</span>
                                     <span class="pg-series__meta"><span class="pg-series__count">8 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
@@ -133,7 +160,7 @@
                             <a class="pg-series__link" href="#series-mountains" data-series="mountains">
                                 <img class="pg-series__img" src="Assets/photography/30-yosemite-valley-waterfall-reflection.webp" alt="Yosemite Valley with a waterfall reflected in a calm river" width="1450" height="967" loading="lazy" decoding="async">
                                 <span class="pg-series__body">
-                                    <span class="pg-series__kicker">Series 03</span>
+                                    <span class="pg-series__kicker">Series 04</span>
                                     <span class="pg-series__title">Mountains &amp; Valleys</span>
                                     <span class="pg-series__desc">Alpine lakes, pine forests, granite cliffs and valley reflections.</span>
                                     <span class="pg-series__meta"><span class="pg-series__count">12 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
@@ -144,7 +171,7 @@
                             <a class="pg-series__link" href="#series-wildlife" data-series="wildlife">
                                 <img class="pg-series__img" src="Assets/photography/18-elk-grazing-in-meadow.webp" alt="An elk grazing in a green meadow with mountains behind" width="1450" height="967" loading="lazy" decoding="async">
                                 <span class="pg-series__body">
-                                    <span class="pg-series__kicker">Series 04</span>
+                                    <span class="pg-series__kicker">Series 05</span>
                                     <span class="pg-series__title">Wildlife</span>
                                     <span class="pg-series__desc">Bison, elk and a pronghorn in meadows and open grassland.</span>
                                     <span class="pg-series__meta"><span class="pg-series__count">4 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
@@ -155,7 +182,7 @@
                             <a class="pg-series__link" href="#series-portraits" data-series="portraits">
                                 <img class="pg-series__img" src="Assets/photography/35-close-up-portrait-in-beanie.webp" alt="Close-up portrait of a man in a green knit beanie outdoors" width="1450" height="967" loading="lazy" decoding="async">
                                 <span class="pg-series__body">
-                                    <span class="pg-series__kicker">Series 05</span>
+                                    <span class="pg-series__kicker">Series 06</span>
                                     <span class="pg-series__title">Portraits</span>
                                     <span class="pg-series__desc">Two portraits: one on granite above a valley, one close-up outdoors.</span>
                                     <span class="pg-series__meta"><span class="pg-series__count">2 photos</span><span class="pg-series__cta">View series <span aria-hidden="true">&rarr;</span></span></span>
@@ -170,6 +197,7 @@
                         <a class="pg-back" href="#gallery" data-back><span aria-hidden="true">&larr;</span> All series</a>
                         <nav class="pg-jump" aria-label="Photo series">
                             <ul class="pg-jump__list">
+                                <li><a class="pg-jump__link" href="#series-water" data-series="water">Water Tension <span class="pg-jump__count">10</span></a></li>
                                 <li><a class="pg-jump__link" href="#series-bryce" data-series="bryce">Bryce Canyon <span class="pg-jump__count">14</span></a></li>
                                 <li><a class="pg-jump__link" href="#series-desert" data-series="desert">Desert &amp; Arches <span class="pg-jump__count">8</span></a></li>
                                 <li><a class="pg-jump__link" href="#series-mountains" data-series="mountains">Mountains &amp; Valleys <span class="pg-jump__count">12</span></a></li>
@@ -179,9 +207,79 @@
                         </nav>
                     </div>
 
+                    <section class="pg-series-panel" id="series-water" data-series="water" aria-labelledby="seriesTitle-water">
+                        <header class="pg-series-head">
+                            <p class="pg-series-head__kicker">Series 01 &middot; Newest &middot; 10 photos</p>
+                            <h3 class="pg-series-head__title" id="seriesTitle-water" tabindex="-1">Water Tension</h3>
+                            <p class="pg-series-head__desc">Close-up studies of the edge of water: drops, dye, ice and ripples.</p>
+                        </header>
+                        <div class="pg-story">
+                            <p class="pg-story__label">Artist statement</p>
+                            <div class="pg-story__text">
+                                <p>What caught my attention was the edge of the water. A thin line of light can make a curve look solid enough to touch. My eye follows that line the way it would follow the rim of a piece of glass. Then I remember how easily the water could lose that shape. That tension between how solid it looks and how briefly it holds together is what keeps me looking.</p>
+                                <p>To find that edge, I tried water in several forms. I dropped water with pipettes, shot through a fish tank, froze ice cubes and added food coloring so the color would show how the water moved and mixed. I also used a vibrating tool on the table to send ripples across the surface. I worked close up with a macro lens and lit the water from behind or the side, so the light gathered along its outline against a dark background. Fast shutter speeds froze the motion, and a shallow depth of field kept the edge sharp while everything around it fell away.</p>
+                                <p>I like the idea that something small enough to overlook could fill a frame and take a while to recognize. I hope the next time someone watches a drop run down a window, they catch themselves looking for that edge.</p>
+                            </div>
+                            <p class="pg-story__byline">Yegor Hambaryan &middot; Photo Arts I &middot; December 2, 2026</p>
+                        </div>
+                        <ul class="pg-mag">
+                            <li class="pg-mag__item" data-d="6" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: A plume of glowing red dye spreading through water against a dark background">
+                                    <img src="Assets/photography/water-tension/wt-05504.webp" alt="A plume of glowing red dye spreading through water against a dark background" width="2400" height="1600" loading="eager" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Orange and red dye curling upward in water under a streak of light">
+                                    <img src="Assets/photography/water-tension/wt-05509.webp" alt="Orange and red dye curling upward in water under a streak of light" width="2400" height="1600" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item pg-mag__item--portrait" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: White and pale blue wisps of dye swirling against black, lit from the side">
+                                    <img src="Assets/photography/water-tension/wt-06230.webp" alt="White and pale blue wisps of dye swirling against black, lit from the side" width="2000" height="3000" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Ripples spreading across a water surface in blue, purple and gold light">
+                                    <img src="Assets/photography/water-tension/wt-3547.webp" alt="Ripples spreading across a water surface in blue, purple and gold light" width="2400" height="1600" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: White foam and bubbles around a dark shape, with a small rainbow streak">
+                                    <img src="Assets/photography/water-tension/wt-06396.webp" alt="White foam and bubbles around a dark shape, with a small rainbow streak" width="2400" height="1600" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="2" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Dark, red and yellow water drops beaded on a textured surface">
+                                    <img src="Assets/photography/water-tension/wt-06442.webp" alt="Dark, red and yellow water drops beaded on a textured surface" width="2400" height="1600" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Clusters of bubbles and droplets catching light in water">
+                                    <img src="Assets/photography/water-tension/wt-05434.webp" alt="Clusters of bubbles and droplets catching light in water" width="2400" height="1600" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="3" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Turquoise ice crystals and frost framing a dark gap">
+                                    <img src="Assets/photography/water-tension/wt-05879.webp" alt="Turquoise ice crystals and frost framing a dark gap" width="2400" height="1600" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="6" data-m="1">
+                                <button type="button" class="photo-card" aria-label="View larger: Ice cubes tinted green and red, with meltwater trails running down">
+                                    <img src="Assets/photography/water-tension/wt-05931.webp" alt="Ice cubes tinted green and red, with meltwater trails running down" width="2400" height="1600" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                            <li class="pg-mag__item" data-d="6" data-m="2">
+                                <button type="button" class="photo-card" aria-label="View larger: Thin streams of blue, pink and purple running down a wet surface">
+                                    <img src="Assets/photography/water-tension/wt-05937.webp" alt="Thin streams of blue, pink and purple running down a wet surface" width="2400" height="1600" loading="lazy" decoding="async">
+                                </button>
+                            </li>
+                        </ul>
+                        <p class="pg-series-foot"><a class="pg-back" href="#gallery" data-back><span aria-hidden="true">&larr;</span> Back to all series</a></p>
+                    </section>
+
                     <section class="pg-series-panel" id="series-bryce" data-series="bryce" aria-labelledby="seriesTitle-bryce">
                         <header class="pg-series-head">
-                            <p class="pg-series-head__kicker">Series 01 &middot; 14 photos</p>
+                            <p class="pg-series-head__kicker">Series 02 &middot; 14 photos</p>
                             <h3 class="pg-series-head__title" id="seriesTitle-bryce" tabindex="-1">Bryce Canyon</h3>
                             <p class="pg-series-head__desc">Orange and white hoodoos, rim trails and wide overlooks.</p>
                         </header>
@@ -262,7 +360,7 @@
 
                     <section class="pg-series-panel" id="series-desert" data-series="desert" aria-labelledby="seriesTitle-desert">
                         <header class="pg-series-head">
-                            <p class="pg-series-head__kicker">Series 02 &middot; 8 photos</p>
+                            <p class="pg-series-head__kicker">Series 03 &middot; 8 photos</p>
                             <h3 class="pg-series-head__title" id="seriesTitle-desert" tabindex="-1">Desert &amp; Arches</h3>
                             <p class="pg-series-head__desc">Sandstone canyons, desert buttes, a double arch and red-rock overlooks.</p>
                         </header>
@@ -313,7 +411,7 @@
 
                     <section class="pg-series-panel" id="series-mountains" data-series="mountains" aria-labelledby="seriesTitle-mountains">
                         <header class="pg-series-head">
-                            <p class="pg-series-head__kicker">Series 03 &middot; 12 photos</p>
+                            <p class="pg-series-head__kicker">Series 04 &middot; 12 photos</p>
                             <h3 class="pg-series-head__title" id="seriesTitle-mountains" tabindex="-1">Mountains &amp; Valleys</h3>
                             <p class="pg-series-head__desc">Alpine lakes, pine forests, granite cliffs and valley reflections.</p>
                         </header>
@@ -384,7 +482,7 @@
 
                     <section class="pg-series-panel" id="series-wildlife" data-series="wildlife" aria-labelledby="seriesTitle-wildlife">
                         <header class="pg-series-head">
-                            <p class="pg-series-head__kicker">Series 04 &middot; 4 photos</p>
+                            <p class="pg-series-head__kicker">Series 05 &middot; 4 photos</p>
                             <h3 class="pg-series-head__title" id="seriesTitle-wildlife" tabindex="-1">Wildlife</h3>
                             <p class="pg-series-head__desc">Bison, elk and a pronghorn in meadows and open grassland.</p>
                         </header>
@@ -415,7 +513,7 @@
 
                     <section class="pg-series-panel" id="series-portraits" data-series="portraits" aria-labelledby="seriesTitle-portraits">
                         <header class="pg-series-head">
-                            <p class="pg-series-head__kicker">Series 05 &middot; 2 photos</p>
+                            <p class="pg-series-head__kicker">Series 06 &middot; 2 photos</p>
                             <h3 class="pg-series-head__title" id="seriesTitle-portraits" tabindex="-1">Portraits</h3>
                             <p class="pg-series-head__desc">Two portraits: one on granite above a valley, one close-up outdoors.</p>
                         </header>
@@ -485,26 +583,51 @@
                         </ul>
                     </article>
                 </div>
-                <p class="photo-note">Prefer email? <a href="mailto:yegor@yegorcreative.com">yegor@yegorcreative.com</a></p>
-                <div class="photo-hero__cta photo-hero__cta--center">
+                <div class="photo-contact">
                     <a href="contact.html#contact-form" class="btn-primary">Request a Quote</a>
+                    <div class="photo-email">
+                        <a class="photo-email__link" href="mailto:yegor@yegorcreative.com">
+                            <svg class="photo-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+                            <span>yegor@yegorcreative.com</span>
+                        </a>
+                        <button type="button" class="photo-email__copy" data-copy="yegor@yegorcreative.com" aria-label="Copy email address">
+                            <svg class="photo-ico photo-email__copy-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                            <svg class="photo-ico photo-email__check-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                            <span class="photo-email__copy-text">Copy</span>
+                        </button>
+                    </div>
+                    <span class="visually-hidden" id="photoCopyStatus" role="status" aria-live="polite"></span>
                 </div>
+                <p class="photo-note">Prefer email? Write to me directly and I’ll get back to you.</p>
             </div>
         </section>
 
         <section class="photo-pickup" id="pickup" aria-labelledby="pickupHeading">
             <div class="container">
                 <div class="photo-pickup__card">
-                    <h2 id="pickupHeading">Your pictures</h2>
-                    <p>If I photographed you, I sent a short code. Enter it here. You’ll get the iCloud album so you can look and download.</p>
-                    <form class="photo-pickup__form" id="photoPickupForm">
-                        <label class="visually-hidden" for="galleryCode">Gallery code</label>
-                        <input type="text" id="galleryCode" name="code" autocomplete="off" spellcheck="false" placeholder="your-code">
-                        <button type="submit" class="btn-primary">Open gallery</button>
-                    </form>
-                    <p class="photo-pickup__msg" id="galleryMsg" role="status"></p>
-                    <a class="btn-secondary photo-pickup__go" id="galleryGo" hidden href="#" target="_blank" rel="noopener noreferrer">Open in iCloud</a>
-                    <p class="photo-pickup__fine">This does not list anyone’s name. Only the code I gave you works.</p>
+                    <div class="photo-pickup__main">
+                        <p class="photo-pickup__kicker">Client gallery</p>
+                        <h2 id="pickupHeading">Find your photos</h2>
+                        <p class="photo-pickup__lead">Enter the short code I sent you to open your iCloud album, where you can view and download your pictures.</p>
+                        <form class="photo-pickup__form" id="photoPickupForm">
+                            <label class="visually-hidden" for="galleryCode">Gallery code</label>
+                            <div class="photo-pickup__field">
+                                <svg class="photo-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="12" r="3.5"/><path d="M11.5 12H21M18 12v3M15 12v2.5"/></svg>
+                                <input type="text" id="galleryCode" name="code" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="your-code">
+                            </div>
+                            <button type="submit" class="btn-primary">Open gallery</button>
+                        </form>
+                        <div class="photo-pickup__result">
+                            <p class="photo-pickup__msg" id="galleryMsg" role="status"></p>
+                            <a class="photo-pickup__go" id="galleryGo" hidden href="#" target="_blank" rel="noopener noreferrer">Open in iCloud</a>
+                        </div>
+                        <p class="photo-pickup__fine"><svg class="photo-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><span>This does not list anyone’s name. Only the code I gave you works.</span></p>
+                    </div>
+                    <div class="photo-pickup__prints" aria-hidden="true">
+                        <img class="photo-pickup__print photo-pickup__print--1" src="Assets/photography/30-yosemite-valley-waterfall-reflection.webp" alt="" width="1450" height="967" loading="lazy" decoding="async">
+                        <img class="photo-pickup__print photo-pickup__print--2" src="Assets/photography/07-bryce-canyon-sunlit-amphitheater.webp" alt="" width="1450" height="967" loading="lazy" decoding="async">
+                        <img class="photo-pickup__print photo-pickup__print--3" src="Assets/photography/35-close-up-portrait-in-beanie.webp" alt="" width="1450" height="967" loading="lazy" decoding="async">
+                    </div>
                 </div>
             </div>
         </section>

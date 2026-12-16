@@ -125,16 +125,98 @@
 
     <main id="main" role="main">
         <!-- CHRISTMAS-TEMP START -->
-        <aside class="yc-xmas-banner" id="ycXmasBanner">
-            <a href="christmas.html">🎄 Merry Christmas! Read the Christmas story →</a>
-            <button type="button" aria-label="Dismiss Christmas banner">×</button>
+        <aside class="yc-xmas-banner" id="ycXmasBanner" aria-label="Christmas announcement">
+            <span class="yc-xmas-banner__orns" aria-hidden="true">
+                <span class="yc-xmas-orn yc-xmas-orn--a yc-xmas-orn--1"><svg viewBox="0 0 20 40" aria-hidden="true" focusable="false"><path d="M10 0v12" stroke="rgba(246,241,230,.45)" stroke-width="1"/><rect x="7.5" y="11" width="5" height="4" rx="1" fill="#f3e3b8"/><circle cx="10" cy="25" r="9.5" fill="#d9b26a"/><ellipse cx="7" cy="22" rx="2.2" ry="3" fill="#fff" opacity=".35" transform="rotate(25 7 22)"/></svg></span>
+                <span class="yc-xmas-orn yc-xmas-orn--b yc-xmas-orn--2"><svg viewBox="0 0 20 40" aria-hidden="true" focusable="false"><path d="M10 0v12" stroke="rgba(246,241,230,.45)" stroke-width="1"/><rect x="7.5" y="11" width="5" height="4" rx="1" fill="#e8c98a"/><circle cx="10" cy="25" r="9.5" fill="#b3262e"/><ellipse cx="7" cy="22" rx="2.2" ry="3" fill="#fff" opacity=".35" transform="rotate(25 7 22)"/></svg></span>
+                <span class="yc-xmas-orn yc-xmas-orn--c yc-xmas-orn--3"><svg viewBox="0 0 20 40" aria-hidden="true" focusable="false"><path d="M10 0v12" stroke="rgba(246,241,230,.45)" stroke-width="1"/><rect x="7.5" y="11" width="5" height="4" rx="1" fill="#d9b26a"/><circle cx="10" cy="25" r="9.5" fill="#f6f1e6"/><ellipse cx="7" cy="22" rx="2.2" ry="3" fill="#fff" opacity=".35" transform="rotate(25 7 22)"/></svg></span>
+                <span class="yc-xmas-orn yc-xmas-orn--d yc-xmas-orn--2"><svg viewBox="0 0 20 40" aria-hidden="true" focusable="false"><path d="M10 0v12" stroke="rgba(246,241,230,.45)" stroke-width="1"/><rect x="7.5" y="11" width="5" height="4" rx="1" fill="#f3e3b8"/><circle cx="10" cy="25" r="9.5" fill="#d9b26a"/><ellipse cx="7" cy="22" rx="2.2" ry="3" fill="#fff" opacity=".35" transform="rotate(25 7 22)"/></svg></span>
+                <span class="yc-xmas-orn yc-xmas-orn--e yc-xmas-orn--1"><svg viewBox="0 0 20 40" aria-hidden="true" focusable="false"><path d="M10 0v12" stroke="rgba(246,241,230,.45)" stroke-width="1"/><rect x="7.5" y="11" width="5" height="4" rx="1" fill="#e8c98a"/><circle cx="10" cy="25" r="9.5" fill="#b3262e"/><ellipse cx="7" cy="22" rx="2.2" ry="3" fill="#fff" opacity=".35" transform="rotate(25 7 22)"/></svg></span>
+            </span>
+            <div class="yc-xmas-banner__row">
+                <p class="yc-xmas-banner__kicker">Christmas 2026</p>
+                <span class="yc-xmas-banner__dot" aria-hidden="true"></span>
+                <p class="yc-xmas-banner__title">Merry Christmas!</p>
+                <a class="yc-xmas-banner__link" href="christmas.html"><span class="yc-xmas-banner__label-full">Read the Christmas story</span><span class="yc-xmas-banner__label-short">Read the story</span><span class="yc-xmas-banner__arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+            <button type="button" class="yc-xmas-banner__close" aria-label="Dismiss Christmas banner"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
         </aside>
         <style>
-            .yc-xmas-banner{display:flex;align-items:center;justify-content:center;gap:12px;margin:0;padding:8px 16px;background:#14352a;color:#f6f1e6;font-size:.95rem;line-height:1.3;text-align:center}
-            .yc-xmas-banner a{color:#e4c27a;font-weight:600;text-decoration:none}
-            .yc-xmas-banner a:hover{text-decoration:underline}
-            .yc-xmas-banner button{flex:0 0 auto;width:32px;height:32px;border:0;border-radius:999px;background:transparent;color:#f6f1e6;font-size:1.25rem;line-height:1;cursor:pointer}
-            .yc-xmas-banner button:hover{background:rgba(255,255,255,.12)}
+            body .yc-xmas-banner{position:relative;display:flex;align-items:center;justify-content:center;margin:0;padding:0 clamp(52px,6vw,72px);min-height:64px;overflow:hidden;isolation:isolate;color:#f6f1e6;text-align:left;
+              background:
+                radial-gradient(circle at 20% 60%, rgba(255,255,255,.07) 0 1.2px, transparent 2.2px),
+                radial-gradient(circle at 47% 30%, rgba(255,255,255,.06) 0 1px, transparent 2px),
+                radial-gradient(circle at 73% 70%, rgba(255,255,255,.07) 0 1.2px, transparent 2.2px),
+                radial-gradient(600px 120px at 50% 130%, rgba(217,178,106,.14), transparent 70%),
+                linear-gradient(100deg, #0f2a21 0%, #14352a 50%, #1b4636 100%);
+              background-size:220px 64px, 180px 64px, 260px 64px, auto, auto}
+            .yc-xmas-banner__orns{position:absolute;inset:0;pointer-events:none}
+            .yc-xmas-orn{position:absolute;top:0;display:block;width:16px;transform-origin:50% 0;animation:yc-xmas-sway 6s ease-in-out infinite}
+            .yc-xmas-orn svg{display:block;width:100%;height:auto}
+            .yc-xmas-orn--a{left:6%}
+            .yc-xmas-orn--b{left:17%;animation-delay:-2s}
+            .yc-xmas-orn--b svg{width:13px;margin-left:1.5px}
+            .yc-xmas-orn--c{left:83%;animation-delay:-3.5s}
+            .yc-xmas-orn--c svg{width:13px;margin-left:1.5px}
+            .yc-xmas-orn--d{left:93%;animation-delay:-1.2s}
+            .yc-xmas-orn--e{display:none}
+            @keyframes yc-xmas-sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+            .yc-xmas-banner__row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 14px;padding:12px 0;min-width:0}
+            .yc-xmas-banner__kicker{margin:0;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#d9b26a;white-space:nowrap}
+            .yc-xmas-banner__dot{width:4px;height:4px;border-radius:50%;background:rgba(217,178,106,.7)}
+            .yc-xmas-banner__title{margin:0;font-family:'Outfit','Righteous',sans-serif;font-size:1.15rem;line-height:1.2;font-weight:700;color:#fbf7ee;white-space:nowrap}
+            .yc-xmas-banner .yc-xmas-banner__link{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;margin-left:6px;padding:0 16px;border-radius:999px;background:#e4c27a;color:#14352a;font-weight:700;font-size:.875rem;line-height:1;text-decoration:none;white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.18);transition:background-color .18s ease,transform .18s ease}
+            .yc-xmas-banner__arrow{display:inline-block;transition:transform .18s ease}
+            .yc-xmas-banner .yc-xmas-banner__link:hover{background:#f1d79b;text-decoration:none;transform:translateY(-1px)}
+            .yc-xmas-banner .yc-xmas-banner__link:hover .yc-xmas-banner__arrow{transform:translateX(2px)}
+            .yc-xmas-banner .yc-xmas-banner__link:focus-visible,.yc-xmas-banner .yc-xmas-banner__close:focus-visible{outline:3px solid #f1d79b;outline-offset:3px}
+            .yc-xmas-banner .yc-xmas-banner__close{position:absolute;right:14px;top:50%;transform:translateY(-50%);display:inline-grid;place-items:center;width:32px;height:32px;padding:0;border:1px solid rgba(246,241,230,.26);border-radius:999px;background:rgba(255,255,255,.06);color:#f6f1e6;cursor:pointer;transition:background-color .18s ease,border-color .18s ease}
+            .yc-xmas-banner .yc-xmas-banner__close svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+            .yc-xmas-banner .yc-xmas-banner__close:hover{background:rgba(255,255,255,.16);border-color:rgba(246,241,230,.5)}
+            @media (min-width: 1000px){
+              body .yc-xmas-banner{margin:12px 16px 4px;border-radius:24px;box-shadow:0 12px 28px -18px rgba(20,53,42,.7)}
+            }
+            @media (max-width: 999px){
+              body .yc-xmas-banner{margin:0 12px 14px;padding:0 50px;border-radius:24px;min-height:60px;box-shadow:0 12px 26px -18px rgba(20,53,42,.7)}
+              .yc-xmas-banner .yc-xmas-banner__close{right:10px}
+              .yc-xmas-orn--a{left:4%}
+              .yc-xmas-orn--b{display:none}
+              .yc-xmas-orn--c{display:none}
+              .yc-xmas-orn--d{left:95%}
+            }
+            @media (min-width: 621px) and (max-width: 999px){
+              .yc-xmas-orn--d{display:none}
+            }
+            @media (min-width: 621px) and (max-width: 674px){
+              .yc-xmas-banner__row{gap:6px 10px}
+              .yc-xmas-banner .yc-xmas-banner__link{margin-left:2px;padding:0 13px;font-size:.84rem}
+            }
+            @media (max-width: 620px){
+              body .yc-xmas-banner{justify-content:flex-start;padding:0 50px 0 16px}
+              .yc-xmas-banner__row{justify-content:flex-start;gap:2px 10px;padding:12px 0}
+              .yc-xmas-banner__kicker{flex:1 1 100%;font-size:.64rem}
+              .yc-xmas-banner__dot{display:none}
+              .yc-xmas-banner__title{font-size:1.05rem}
+              .yc-xmas-banner__title{flex:1 1 auto}
+              .yc-xmas-banner .yc-xmas-banner__link{height:40px;margin-left:auto;padding:0 13px;font-size:.82rem}
+              .yc-xmas-orn{display:none}
+            }
+            .yc-xmas-banner__label-short{display:none}
+            @media (min-width: 380px) and (max-width: 479px), (min-width: 621px) and (max-width: 644px){
+              .yc-xmas-banner__label-full{display:none}
+              .yc-xmas-banner__label-short{display:inline}
+            }
+            @media (max-width: 379px){
+              body .yc-xmas-banner{padding:0 14px}
+              .yc-xmas-banner__row{padding:12px 0 14px}
+              .yc-xmas-banner__kicker{padding-right:40px}
+              .yc-xmas-banner .yc-xmas-banner__link{flex:1 1 100%;margin:8px 0 0;height:40px}
+              .yc-xmas-banner .yc-xmas-banner__close{top:10px;right:10px;transform:none}
+            }
+            @media (prefers-reduced-motion: reduce){
+              .yc-xmas-orn{animation:none}
+              .yc-xmas-banner .yc-xmas-banner__link,.yc-xmas-banner__arrow{transition:none}
+            }
         </style>
         <script>
             (function () {
