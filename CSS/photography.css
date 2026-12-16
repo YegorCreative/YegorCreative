@@ -101,10 +101,39 @@
   font-size: 20px;
 }
 
-.photo-pack__price {
-  margin: 0 0 10px;
+.photo-pack .photo-pack__price {
+  margin: 0 0 12px;
+  font-size: 28px;
+  line-height: 1.15;
   font-weight: 800;
+  letter-spacing: -0.01em;
   color: #7c3aed;
+}
+
+.photo-pack__list {
+  margin: 0;
+  padding: 12px 0 0;
+  list-style: none;
+  border-top: 1px solid rgba(124, 58, 237, 0.14);
+  color: rgba(17, 24, 39, 0.7);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.photo-pack__list li {
+  position: relative;
+  padding: 3px 0 3px 18px;
+}
+
+.photo-pack__list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.68em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #7c3aed;
 }
 
 .photo-pack p {
@@ -208,6 +237,10 @@
 }
 
 @media (max-width: 640px) {
+  .photo-pack__price {
+    font-size: 26px;
+  }
+
   .photo-mosaic {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 140px 110px 140px;
