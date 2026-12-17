@@ -1,0 +1,1445 @@
+/* =========================================================
+   Green Light — premium redesign (scoped to body.game-green)
+   Loads after games.css / redesign.css / nav.css.
+   ========================================================= */
+
+body.game-green {
+  --gl-ink: #08070d;
+  --gl-panel: #100e1a;
+  --gl-panel-2: #171426;
+  --gl-line: rgba(255, 255, 255, 0.08);
+  --gl-line-strong: rgba(255, 255, 255, 0.16);
+  --gl-text: #f4f2fb;
+  --gl-muted: rgba(226, 222, 240, 0.66);
+  --gl-faint: rgba(226, 222, 240, 0.42);
+  --gl-violet: #8b5cf6;
+  --gl-violet-soft: #c4b5fd;
+  --gl-red: #ff3b4f;
+  --gl-amber: #ffb020;
+  --gl-green: #2ee58a;
+  --gl-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --gl-display: 'Outfit', 'Inter', system-ui, sans-serif;
+  --gl-body: 'Inter', system-ui, sans-serif;
+  background: var(--gl-ink) !important;
+  color: var(--gl-text);
+  overflow-x: hidden;
+}
+
+html:has(body.game-green) {
+  background: #08070d !important;
+}
+
+body.game-green .game-main {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(900px 520px at 78% 8%, rgba(124, 58, 237, 0.22), transparent 62%),
+    radial-gradient(700px 420px at 8% 60%, rgba(76, 29, 149, 0.16), transparent 65%),
+    linear-gradient(180deg, #0b0a12 0%, #08070d 100%);
+  color: var(--gl-text);
+  padding: 0;
+}
+
+/* fine grain */
+body.game-green .game-main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+body.game-green .gl-wrap {
+  width: min(1180px, 100% - 48px);
+  margin: 0 auto;
+}
+
+body.game-green .gl-sr {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- shared type ---------- */
+body.game-green .gl-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 22px;
+  font-family: var(--gl-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gl-violet-soft);
+}
+body.game-green .gl-eyebrow__dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--gl-green);
+  box-shadow: 0 0 0 3px rgba(46, 229, 138, 0.16), 0 0 14px rgba(46, 229, 138, 0.7);
+}
+
+/* ---------- buttons ---------- */
+body.game-green .gl-btn {
+  -webkit-appearance: none;
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-family: var(--gl-display);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 220ms var(--gl-ease), box-shadow 220ms var(--gl-ease), background 220ms ease, border-color 220ms ease, color 220ms ease;
+}
+body.game-green .gl-btn--primary {
+  color: #fff;
+  background: linear-gradient(180deg, #8b5cf6 0%, #6d28d9 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 14px 34px -10px rgba(124, 58, 237, 0.75), 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+body.game-green .gl-btn--primary:hover {
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), 0 20px 40px -10px rgba(139, 92, 246, 0.85), 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+body.game-green .gl-btn--primary:active { transform: translateY(0) scale(0.985); }
+body.game-green .gl-btn__arrow { transition: transform 220ms var(--gl-ease); font-weight: 400; }
+body.game-green .gl-btn--primary:hover .gl-btn__arrow { transform: translateX(3px); }
+body.game-green .gl-btn--ghost {
+  color: var(--gl-text);
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--gl-line-strong);
+}
+body.game-green .gl-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+body.game-green :is(.gl-btn, .gl-hud__btn, .gl-sound, .green-city-pick, .green-stage):focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 3px;
+}
+body.game-green .green-stage:focus-visible { outline-offset: -4px; }
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+body.game-green .gl-intro {
+  padding: clamp(40px, 6vw, 84px) 0 clamp(56px, 7vw, 96px);
+  background: none;
+}
+body.game-green .gl-intro__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+body.game-green .gl-title {
+  margin: 0 0 22px;
+  font-family: var(--gl-display) !important;
+  font-weight: 600;
+  font-size: clamp(64px, 9vw, 124px);
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+  color: var(--gl-text) !important;
+  background: linear-gradient(180deg, #ffffff 20%, #c9c2e6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body.game-green .gl-title__dot {
+  background: linear-gradient(180deg, #4ade80, #16a34a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+body.game-green .gl-lede {
+  margin: 0 0 30px;
+  max-width: 34em;
+  font-family: var(--gl-body);
+  font-size: clamp(16px, 1.3vw, 18px);
+  line-height: 1.65;
+  color: var(--gl-muted);
+}
+body.game-green .gl-steps {
+  list-style: none;
+  margin: 0 0 34px;
+  padding: 0;
+  border-top: 1px solid var(--gl-line);
+}
+body.game-green .gl-steps li {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 14px;
+  align-items: baseline;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--gl-line);
+  font-family: var(--gl-body);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--gl-muted);
+}
+body.game-green .gl-steps strong { color: var(--gl-text); font-weight: 600; }
+body.game-green .gl-steps__n {
+  font-family: var(--gl-display);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--gl-violet-soft);
+}
+body.game-green .gl-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+body.game-green .gl-intro__stats {
+  display: flex;
+  gap: 40px;
+  margin: 38px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--gl-line);
+}
+body.game-green .gl-intro__stats div { display: grid; gap: 6px; }
+body.game-green .gl-intro__stats dt {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gl-faint);
+}
+body.game-green .gl-intro__stats dd {
+  margin: 0;
+  font-family: var(--gl-display);
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  color: var(--gl-text);
+}
+
+/* poster */
+body.game-green .gl-poster {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  max-height: 640px;
+  margin-left: auto;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #0c0a16;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 40px 80px -30px rgba(0, 0, 0, 0.9),
+    0 0 120px -30px rgba(124, 58, 237, 0.45);
+}
+body.game-green .gl-poster__sky {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(60% 40% at 30% 62%, rgba(124, 58, 237, 0.35), transparent 70%),
+    linear-gradient(180deg, #0a0916 0%, #15112a 45%, #251a45 66%, #1a1330 100%);
+}
+body.game-green .gl-poster__moon {
+  position: absolute;
+  top: 9%; right: 12%;
+  width: 54px; height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 36%, #fbf8ff, #d9d2f2 60%, #a99fd0 100%);
+  box-shadow: 0 0 40px 8px rgba(214, 205, 255, 0.22), 0 0 120px 30px rgba(167, 139, 250, 0.12);
+}
+body.game-green .gl-poster__city {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: 30%;
+  width: 100%;
+  height: 44%;
+}
+body.game-green .gl-poster__street {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 30%;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 3px),
+    linear-gradient(180deg, #1b1826 0%, #0e0c15 100%);
+}
+body.game-green .gl-poster__street::after {
+  content: "";
+  position: absolute;
+  left: 22%; right: 22%; top: 0; bottom: 0;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.0) 0 6%, rgba(226, 222, 240, 0.16) 6% 13%);
+  -webkit-mask-image: linear-gradient(180deg, #000, rgba(0,0,0,.35));
+  mask-image: linear-gradient(180deg, #000, rgba(0,0,0,.35));
+}
+body.game-green .gl-poster__lion {
+  position: absolute;
+  left: 9%;
+  bottom: 5%;
+  height: 34%;
+  width: auto;
+  filter: drop-shadow(0 18px 14px rgba(0, 0, 0, 0.55));
+}
+body.game-green .gl-poster__caption {
+  position: absolute;
+  left: 22px; right: 22px; top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--gl-body);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(226, 222, 240, 0.55);
+}
+
+/* =========================================================
+   SIGNAL (shared by poster + stage)
+   ========================================================= */
+body.game-green .gl-signal {
+  position: absolute;
+  z-index: 3;
+  display: block;
+}
+body.game-green .gl-signal__pole,
+body.game-green .green-signal__arm.gl-signal__pole {
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 5px;
+  height: 260px;
+  margin-left: -2.5px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #2a2733, #57515f 45%, #1d1b24);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+body.game-green .gl-signal__box,
+body.game-green .green-signal__box.gl-signal__box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 8px;
+  width: auto;
+  height: auto;
+  border-radius: 16px;
+  background:
+    linear-gradient(180deg, #26232e 0%, #14121a 60%, #0d0b12 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.6),
+    0 18px 34px rgba(0, 0, 0, 0.55),
+    0 2px 4px rgba(0, 0, 0, 0.5);
+}
+body.game-green .gl-signal .green-lamp {
+  position: relative;
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, #1a1820, #0a090d 75%);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.9), inset 0 -1px 0 rgba(255, 255, 255, 0.06), 0 0 0 2px #050407;
+  transition: background 160ms ease, box-shadow 200ms ease;
+}
+body.game-green .gl-signal .green-lamp::before {
+  /* visor hood */
+  content: "";
+  position: absolute;
+  left: -5px; right: -5px; top: -6px;
+  height: 13px;
+  border-radius: 14px 14px 3px 3px;
+  background: linear-gradient(180deg, #2d2a36, #121017);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  pointer-events: none;
+}
+body.game-green .gl-signal .green-lamp::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 30%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 38%);
+  opacity: 0;
+  transition: opacity 160ms ease;
+  z-index: 2;
+}
+/* poster lamps: red lit */
+body.game-green .gl-signal--poster { right: 14%; top: 24%; }
+body.game-green .gl-signal--poster .gl-signal__box { gap: 8px; padding: 10px 9px; }
+body.game-green .gl-signal--poster .green-lamp { width: 30px; height: 30px; }
+body.game-green .gl-signal--poster .green-lamp.is-red {
+  background: radial-gradient(circle at 50% 42%, #ffd1d6 0%, #ff4d60 28%, #d3122c 70%, #7a0a1a 100%);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.35), 0 0 0 2px #050407, 0 0 22px 4px rgba(255, 59, 79, 0.6), 0 0 70px 18px rgba(255, 59, 79, 0.22);
+}
+body.game-green .gl-signal--poster .green-lamp.is-red::after { opacity: 1; }
+body.game-green .gl-signal--poster .green-lamp.is-wait,
+body.game-green .gl-signal--poster .green-lamp.is-go { background: radial-gradient(circle at 50% 40%, #1a1820, #0a090d 75%); }
+
+/* =========================================================
+   CITIES
+   ========================================================= */
+body.game-green .gl-cities {
+  padding: clamp(36px, 5vw, 72px) 0 clamp(56px, 7vw, 96px);
+  background: none;
+}
+body.game-green .gl-cities__panel {
+  padding: clamp(24px, 3.4vw, 44px);
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.02));
+  box-shadow: inset 0 0 0 1px var(--gl-line), 0 40px 80px -40px rgba(0, 0, 0, 0.8);
+}
+body.game-green .gl-cities__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+body.game-green .gl-cities__title {
+  margin: 0 0 10px;
+  font-family: var(--gl-display) !important;
+  font-size: clamp(36px, 4.6vw, 56px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  color: var(--gl-text) !important;
+}
+body.game-green .gl-cities__sub {
+  margin: 0;
+  max-width: 40em;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--gl-muted);
+}
+body.game-green .gl-chances {
+  flex: none;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--gl-line-strong);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 13px !important;
+  color: var(--gl-text) !important;
+  white-space: nowrap;
+}
+body.game-green .green-city-grid.gl-city-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+body.game-green .gl-city-grid .green-city-pick {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  column-gap: 12px;
+  row-gap: 6px;
+  align-items: end;
+  min-height: 118px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid var(--gl-line);
+  background: linear-gradient(180deg, #171426 0%, #110f1c 100%);
+  text-align: left;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  overflow: hidden;
+  transition: transform 240ms var(--gl-ease), border-color 240ms ease, background 240ms ease;
+  font-family: var(--gl-body);
+}
+body.game-green .gl-city-grid .green-city-pick__art {
+  position: absolute;
+  right: 0; bottom: 0;
+  grid-row: auto;
+  width: 58%;
+  height: 70%;
+  border-radius: 0;
+  opacity: 0.55;
+  background: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%);
+  mask-image: linear-gradient(90deg, transparent, #000 45%);
+  pointer-events: none;
+}
+body.game-green .gl-city-grid .green-city-pick__art svg { width: 100%; height: 100%; display: block; }
+body.game-green .gl-city-grid .green-city-pick__num {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+  font-family: var(--gl-display);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: var(--gl-faint);
+}
+body.game-green .gl-city-grid .green-city-pick__name {
+  grid-column: 1;
+  grid-row: 2;
+  font-family: var(--gl-display);
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--gl-text);
+}
+body.game-green .gl-city-grid .green-city-pick__state {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  justify-self: end;
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gl-faint);
+}
+body.game-green .gl-city-grid .green-city-pick:not(:disabled):hover {
+  transform: translateY(-2px);
+  border-color: rgba(196, 181, 253, 0.45);
+}
+body.game-green .gl-city-grid .green-city-pick.is-current {
+  border-color: rgba(167, 139, 250, 0.7);
+  background:
+    radial-gradient(120% 120% at 0% 0%, rgba(139, 92, 246, 0.38), transparent 60%),
+    linear-gradient(180deg, #1d1830, #13101f);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 18px 40px -22px rgba(124, 58, 237, 0.8);
+}
+body.game-green .gl-city-grid .green-city-pick.is-current .green-city-pick__num,
+body.game-green .gl-city-grid .green-city-pick.is-current .green-city-pick__state { color: var(--gl-violet-soft); }
+body.game-green .gl-city-grid .green-city-pick.is-current .green-city-pick__name { color: #fff; }
+body.game-green .gl-city-grid .green-city-pick.is-cleared .green-city-pick__state { color: var(--gl-green); }
+body.game-green .gl-city-grid .green-city-pick.is-locked {
+  opacity: 1;
+  cursor: not-allowed;
+  background: linear-gradient(180deg, #12101b, #0e0c16);
+}
+body.game-green .gl-city-grid .green-city-pick.is-locked .green-city-pick__name { color: rgba(226, 222, 240, 0.38); }
+body.game-green .gl-city-grid .green-city-pick.is-locked .green-city-pick__art { opacity: 0.22; }
+body.game-green .gl-city-grid .green-city-pick__state svg { width: 13px; height: 13px; vertical-align: -2px; }
+body.game-green .gl-cities__actions { margin-top: 28px; }
+
+/* =========================================================
+   PLAY
+   ========================================================= */
+body.game-green .green-play.gl-play { padding: 14px 0 18px; background: none; }
+body.game-green .gl-play__wrap {
+  width: min(1180px, 100% - 40px);
+  display: flex;
+  flex-direction: column;
+}
+body.game-green .green-window.gl-window {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 26px;
+  border: 1px solid var(--gl-line);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.015));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 40px 90px -40px rgba(0, 0, 0, 0.9);
+}
+
+/* HUD */
+body.game-green .game-hud.gl-hud {
+  position: relative;
+  top: auto;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 18px;
+  padding: 6px 6px 6px 8px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--gl-line);
+}
+body.game-green .gl-hud__nav { display: flex; gap: 4px; }
+body.game-green .gl-hud__btn {
+  -webkit-appearance: none; appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 0 13px;
+  border-radius: 12px;
+  border: 0;
+  background: transparent;
+  color: var(--gl-muted);
+  font-family: var(--gl-body);
+  font-size: 13.5px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 180ms ease, color 180ms ease;
+}
+body.game-green .gl-hud__btn svg {
+  width: 16px; height: 16px;
+  fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+}
+body.game-green .gl-hud__btn:hover { background: rgba(255, 255, 255, 0.06); color: var(--gl-text); }
+
+body.game-green .gl-hud__city {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  text-align: center;
+}
+body.game-green .gl-hud__k {
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gl-faint);
+}
+body.game-green .gl-hud__v { color: var(--gl-muted); font-variant-numeric: tabular-nums; margin-left: 4px; }
+body.game-green .gl-hud__name {
+  font-family: var(--gl-display);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--gl-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+body.game-green .gl-hud__metrics { display: flex; align-items: center; gap: 22px; padding-right: 4px; }
+body.game-green .gl-metric {
+  display: grid;
+  gap: 5px;
+  justify-items: start;
+  min-width: 0;
+}
+body.game-green .gl-metric__k {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gl-faint);
+  line-height: 1;
+}
+body.game-green .gl-metric__v {
+  font-family: var(--gl-display);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--gl-text);
+  white-space: nowrap;
+}
+body.game-green .green-pips.gl-pips { display: flex; gap: 5px; align-items: center; height: 17px; }
+body.game-green .gl-pips i {
+  width: 18px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.12);
+  transition: background 300ms ease, box-shadow 300ms ease;
+}
+body.game-green .gl-pips i.is-done {
+  background: var(--gl-green);
+  box-shadow: 0 0 10px rgba(46, 229, 138, 0.55);
+}
+body.game-green .gl-pips i.is-now {
+  background: rgba(196, 181, 253, 0.9);
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.18);
+}
+body.game-green .gl-chances-dots { display: flex; gap: 5px; align-items: center; height: 17px; }
+body.game-green .gl-chances-dots i {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: #c4b5fd;
+  box-shadow: 0 0 8px rgba(167, 139, 250, 0.6);
+  transition: background 300ms ease, box-shadow 300ms ease;
+}
+body.game-green .gl-chances-dots i.is-lost {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+}
+body.game-green .gl-sound {
+  -webkit-appearance: none; appearance: none;
+  display: inline-grid;
+  place-items: center;
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--gl-line);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--gl-muted);
+  cursor: pointer;
+  transition: color 180ms ease, background 180ms ease;
+}
+body.game-green .gl-sound:hover { color: var(--gl-text); background: rgba(255, 255, 255, 0.07); }
+body.game-green .gl-sound svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+body.game-green .gl-sound .gl-sound__on { display: none; }
+body.game-green .gl-sound[aria-pressed="true"] .gl-sound__on { display: block; }
+body.game-green .gl-sound[aria-pressed="true"] .gl-sound__off { display: none; }
+body.game-green .gl-sound[aria-pressed="true"] { color: var(--gl-violet-soft); }
+
+/* ---------- stage ---------- */
+body.game-green .green-stage.gl-stage {
+  --gl-street-h: 40%;
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  color: #fff;
+  text-align: left;
+  background: #0b0914;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  font-family: var(--gl-body);
+  container-type: size;
+}
+body.game-green .gl-stage .green-stage__sky.gl-sky {
+  position: absolute;
+  inset: 0 0 var(--gl-street-h) 0;
+  background:
+    radial-gradient(55% 60% at 72% 100%, rgba(124, 58, 237, 0.30), transparent 70%),
+    radial-gradient(40% 45% at 18% 100%, rgba(59, 42, 120, 0.35), transparent 70%),
+    linear-gradient(180deg, #07060e 0%, #0f0c1e 45%, #1c1538 80%, #261b48 100%);
+  transition: background 500ms ease;
+}
+body.game-green .gl-sky__glow {
+  position: absolute;
+  left: 50%; bottom: -30%;
+  width: 90%; height: 80%;
+  transform: translateX(-50%);
+  background: radial-gradient(closest-side, rgba(167, 139, 250, 0.18), transparent 70%);
+  pointer-events: none;
+}
+body.game-green .gl-stars {
+  position: absolute; inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, rgba(255,255,255,.8), transparent 60%),
+    radial-gradient(1px 1px at 27% 9%, rgba(255,255,255,.55), transparent 60%),
+    radial-gradient(1.2px 1.2px at 41% 24%, rgba(255,255,255,.7), transparent 60%),
+    radial-gradient(1px 1px at 58% 12%, rgba(255,255,255,.5), transparent 60%),
+    radial-gradient(1px 1px at 66% 30%, rgba(255,255,255,.45), transparent 60%),
+    radial-gradient(1.3px 1.3px at 83% 8%, rgba(255,255,255,.75), transparent 60%),
+    radial-gradient(1px 1px at 91% 26%, rgba(255,255,255,.5), transparent 60%),
+    radial-gradient(1px 1px at 6% 38%, rgba(255,255,255,.4), transparent 60%),
+    radial-gradient(1px 1px at 48% 6%, rgba(255,255,255,.6), transparent 60%),
+    radial-gradient(1px 1px at 35% 40%, rgba(255,255,255,.35), transparent 60%);
+  opacity: 0.9;
+}
+body.game-green .gl-moon {
+  position: absolute;
+  top: 12%;
+  left: 14%;
+  width: clamp(34px, 5.5cqh, 64px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 36%, #fbf9ff, #dcd6f4 58%, #a9a0cf 100%);
+  box-shadow: 0 0 30px 6px rgba(214, 205, 255, 0.18), 0 0 110px 30px rgba(167, 139, 250, 0.10);
+}
+
+/* skyline */
+body.game-green .green-city.gl-city {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: var(--gl-street-h);
+  width: 100%;
+  height: 46%;
+  z-index: 1;
+  overflow: visible;
+}
+body.game-green .gl-city .gl-b { fill: #0e0b1a; }
+body.game-green .gl-city .gl-b-far { fill: #1a1530; opacity: 0.85; }
+body.game-green .gl-city .gl-roof { fill: #0b0915; }
+body.game-green .gl-city .gl-side { fill: #000; opacity: 0.28; }
+body.game-green .gl-city .gl-top { fill: #fff; opacity: 0.05; }
+body.game-green .gl-city .gl-win { fill: #f6c978; opacity: 0.0; }
+body.game-green .gl-city .gl-win.is-lit { opacity: 0.85; }
+body.game-green .gl-city .gl-win.is-dim { opacity: 0.32; fill: #c9b48a; }
+body.game-green .gl-city .gl-win.is-cool.is-lit { fill: #b9d4ff; opacity: 0.7; }
+body.game-green .gl-city .gl-detail { stroke: #2a2342; }
+body.game-green .gl-city .gl-detail-fill { fill: #141024; }
+body.game-green .gl-city .gl-tree { fill: #0a0814; }
+body.game-green .gl-city .gl-accent { fill: var(--green-tint, #a78bfa); opacity: 0.75; }
+body.game-green .gl-city .gl-lamp-glow { fill: #ffd98a; opacity: 0.9; }
+
+body.game-green .green-horizon.gl-horizon {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: var(--gl-street-h);
+  height: 1px;
+  z-index: 2;
+  background: linear-gradient(90deg, transparent, rgba(196, 181, 253, 0.35) 20%, rgba(196, 181, 253, 0.35) 80%, transparent);
+  box-shadow: none;
+}
+
+/* stage heading */
+body.game-green .gl-stage__head {
+  position: absolute;
+  top: 18px; left: 20px;
+  z-index: 4;
+  display: flex;
+  pointer-events: none;
+}
+body.game-green .gl-stage__city { display: grid; gap: 4px; }
+body.game-green .gl-stage__cityk {
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(226, 222, 240, 0.5);
+}
+body.game-green .green-city-name.gl-city-name {
+  position: static;
+  display: block;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-family: var(--gl-display);
+  font-size: clamp(18px, 2.6cqh, 26px);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.92);
+  text-transform: none;
+}
+
+/* signal on stage */
+body.game-green .green-signal.gl-signal {
+  position: absolute;
+  top: 8%;
+  right: 7%;
+  left: auto;
+  width: auto;
+  height: auto;
+  transform: none;
+  z-index: 3;
+}
+body.game-green .gl-stage .gl-signal__box { gap: 8px; padding: 10px 9px; border-radius: 18px; }
+body.game-green .gl-stage .gl-signal .green-lamp {
+  width: clamp(22px, 5.2cqh, 34px);
+  height: clamp(22px, 5.2cqh, 34px);
+}
+body.game-green .gl-signal__beam {
+  position: absolute;
+  left: 50%;
+  top: 78%;
+  width: 260px;
+  height: 380px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(46, 229, 138, 0.32), rgba(46, 229, 138, 0.08) 40%, transparent 70%);
+  transition: opacity 220ms ease;
+  z-index: -1;
+}
+
+/* lamp states */
+body.game-green .gl-stage .gl-signal .green-lamp.is-red,
+body.game-green .gl-stage .gl-signal .green-lamp.is-amber,
+body.game-green .gl-stage .gl-signal .green-lamp.is-go {
+  background: radial-gradient(circle at 50% 40%, #1a1820, #0a090d 75%);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.9), inset 0 -1px 0 rgba(255, 255, 255, 0.06), 0 0 0 2px #050407;
+}
+body.game-green .gl-stage:is(.is-wait, .is-early) .gl-signal .green-lamp.is-red {
+  background: radial-gradient(circle at 50% 42%, #ffd6da 0%, #ff4d60 26%, #d3122c 68%, #6e0918 100%);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.35), 0 0 0 2px #050407, 0 0 24px 5px rgba(255, 59, 79, 0.6), 0 0 80px 22px rgba(255, 59, 79, 0.2);
+}
+body.game-green .gl-stage:is(.is-wait, .is-early) .gl-signal .green-lamp.is-red::after { opacity: 1; }
+body.game-green .gl-stage.is-tease .gl-signal .green-lamp.is-amber {
+  background: radial-gradient(circle at 50% 42%, #fff1cc 0%, #ffbe3d 28%, #e08a00 70%, #7a4a00 100%);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.35), 0 0 0 2px #050407, 0 0 24px 5px rgba(255, 176, 32, 0.6), 0 0 80px 22px rgba(255, 176, 32, 0.18);
+}
+body.game-green .gl-stage.is-tease .gl-signal .green-lamp.is-amber::after { opacity: 1; }
+body.game-green .gl-stage:is(.is-go, .is-hit, .is-done) .gl-signal .green-lamp.is-go {
+  background: radial-gradient(circle at 50% 42%, #dcffe9 0%, #4cf09b 26%, #12b862 68%, #06612f 100%);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.4), 0 0 0 2px #050407, 0 0 28px 6px rgba(46, 229, 138, 0.7), 0 0 110px 30px rgba(46, 229, 138, 0.25);
+}
+body.game-green .gl-stage:is(.is-go, .is-hit, .is-done) .gl-signal .green-lamp.is-go::after { opacity: 1; }
+body.game-green .gl-stage:is(.is-go, .is-hit, .is-done) .gl-signal__beam { opacity: 1; }
+body.game-green .gl-stage:is(.is-go, .is-done) .gl-sky {
+  background:
+    radial-gradient(55% 60% at 72% 100%, rgba(46, 229, 138, 0.16), transparent 70%),
+    radial-gradient(40% 45% at 18% 100%, rgba(59, 42, 120, 0.35), transparent 70%),
+    linear-gradient(180deg, #07060e 0%, #0e0d1c 45%, #17203a 80%, #1d2740 100%);
+}
+
+/* street */
+body.game-green .green-street.gl-street {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  z-index: 2;
+  height: var(--gl-street-h);
+  background:
+    linear-gradient(180deg, rgba(196, 181, 253, 0.10), transparent 14%),
+    linear-gradient(180deg, #1a1724 0%, #12101a 55%, #0c0a12 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition: box-shadow 300ms ease;
+}
+body.game-green .gl-street::before {
+  /* subtle asphalt sheen reflecting the signal */
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(60% 90% at 88% 0%, rgba(255, 59, 79, 0.10), transparent 70%);
+  transition: background 300ms ease;
+  pointer-events: none;
+}
+body.game-green .gl-stage:is(.is-go, .is-hit, .is-done) .gl-street::before {
+  background: radial-gradient(60% 90% at 88% 0%, rgba(46, 229, 138, 0.16), transparent 70%);
+}
+body.game-green .gl-street__cross {
+  position: absolute;
+  left: 24%; right: 24%;
+  top: 10%; bottom: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 7.5%, rgba(232, 228, 244, 0.13) 7.5% 15.5%, transparent 15.5% 23%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.95), rgba(0,0,0,.35));
+  mask-image: linear-gradient(180deg, rgba(0,0,0,.95), rgba(0,0,0,.35));
+}
+body.game-green .gl-street__route {
+  position: absolute;
+  left: 12%; right: 12%;
+  bottom: 9%;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+body.game-green .gl-street__route::after {
+  content: "";
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: calc(var(--gl-route, 0) * 20%);
+  background: linear-gradient(90deg, rgba(167, 139, 250, 0.6), rgba(46, 229, 138, 0.9));
+  box-shadow: 0 0 12px rgba(46, 229, 138, 0.45);
+  transition: width 420ms var(--gl-ease);
+}
+body.game-green .green-curb.gl-curb {
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 22%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+  padding: 12px 6px 8px;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01));
+  z-index: 1;
+}
+body.game-green .gl-curb.green-curb--start { left: 0; border-right: 1px solid rgba(255, 255, 255, 0.06); }
+body.game-green .gl-curb.green-curb--end { right: 0; border-left: 1px solid rgba(255, 255, 255, 0.06); }
+body.game-green .green-curb__tag.gl-curb__tag {
+  position: relative;
+  z-index: 5;
+  order: 1;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-family: var(--gl-body);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: rgba(226, 222, 240, 0.55);
+}
+body.game-green .gl-curb.green-curb--end .gl-curb__tag { color: rgba(167, 243, 208, 0.75); }
+
+/* runner */
+body.game-green .green-runner.gl-runner {
+  --green-step: 0;
+  position: absolute;
+  bottom: 14%;
+  left: calc(5% + (var(--green-step) * 14.2%));
+  width: clamp(58px, 17cqh, 104px);
+  height: clamp(88px, 26cqh, 156px);
+  z-index: 3;
+  transition: left 420ms var(--gl-ease);
+  filter: drop-shadow(0 14px 10px rgba(0, 0, 0, 0.55));
+  animation: glIdle 2.2s ease-in-out infinite;
+}
+body.game-green .gl-runner::after {
+  content: "";
+  position: absolute;
+  left: 12%; right: 12%;
+  bottom: -4%;
+  height: 8%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(0, 0, 0, 0.55), transparent);
+  z-index: -1;
+}
+body.game-green .gl-runner .green-runner__sprite { width: 100%; height: 100%; object-fit: contain; object-position: bottom center; }
+body.game-green .gl-runner.is-dash { animation: glDash 420ms var(--gl-ease); }
+body.game-green .gl-runner.is-caught { animation: none; transform: rotate(-14deg) translateY(4px); filter: drop-shadow(0 14px 10px rgba(0, 0, 0, 0.55)) saturate(0.6); }
+
+@keyframes glIdle { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes glDash {
+  0% { transform: translateY(0) scale(1); }
+  35% { transform: translateY(-10px) scale(1.03, 0.98); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* call */
+body.game-green .gl-call-wrap {
+  position: absolute;
+  left: 0; right: 0;
+  top: 9%;
+  z-index: 4;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+body.game-green .green-call.gl-call {
+  position: static;
+  transform: none;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-family: var(--gl-display);
+  font-size: clamp(34px, 11cqh, 76px);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-indent: 0.18em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.6);
+  transition: color 200ms ease, text-shadow 200ms ease;
+  animation: glCallIn 360ms var(--gl-ease);
+}
+body.game-green .gl-stage.is-wait .gl-call { color: rgba(255, 255, 255, 0.78); letter-spacing: 0.32em; text-indent: 0.32em; font-weight: 500; }
+body.game-green .gl-stage.is-go .gl-call {
+  color: #7dffb8;
+  text-shadow: 0 0 18px rgba(46, 229, 138, 0.75), 0 0 60px rgba(46, 229, 138, 0.35);
+  animation: glGo 420ms var(--gl-ease);
+}
+body.game-green .gl-stage.is-hit .gl-call {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  text-indent: 0.04em;
+  color: #fff;
+  text-transform: none;
+}
+body.game-green .gl-stage.is-early .gl-call {
+  color: #ff7a88;
+  text-shadow: 0 0 22px rgba(255, 59, 79, 0.55);
+}
+body.game-green .gl-stage.is-done .gl-call {
+  color: #7dffb8;
+  text-shadow: 0 0 18px rgba(46, 229, 138, 0.6);
+}
+@keyframes glCallIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes glGo { 0% { opacity: 0; transform: scale(0.92); } 60% { opacity: 1; transform: scale(1.03); } 100% { transform: scale(1); } }
+
+body.game-green .gl-stage__flash {
+  position: absolute; inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(120% 90% at 50% 60%, transparent 40%, rgba(255, 59, 79, 0.35) 100%);
+  box-shadow: inset 0 0 0 2px rgba(255, 59, 79, 0.55);
+}
+body.game-green .gl-stage.is-early .gl-stage__flash { animation: glFlash 700ms ease-out; }
+body.game-green .gl-stage.is-early { animation: glShake 420ms ease-out; }
+@keyframes glFlash { 0% { opacity: 0; } 15% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes glShake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-5px); } 45% { transform: translateX(4px); } 70% { transform: translateX(-2px); } }
+
+body.game-green .gl-stage:active { filter: none; }
+
+/* hint */
+body.game-green .green-hint.gl-hint {
+  margin: 0;
+  padding: 2px 8px 4px;
+  text-align: center;
+  font-family: var(--gl-body);
+  font-size: 13px;
+  letter-spacing: 0.01em;
+  color: var(--gl-muted);
+  min-height: 20px;
+}
+body.game-green .gl-hint kbd {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 5px;
+  border: 1px solid var(--gl-line-strong);
+  background: rgba(255, 255, 255, 0.05);
+  font: 500 11px var(--gl-body);
+  color: var(--gl-text);
+}
+
+/* =========================================================
+   RESULT OVERLAY
+   ========================================================= */
+body.game-green .memoji-win.gl-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  border-radius: inherit;
+  background: rgba(6, 5, 10, 0.55);
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  backdrop-filter: blur(14px) saturate(120%);
+  animation: glFade 320ms ease;
+}
+body.game-green .memoji-win.gl-overlay[hidden] { display: none !important; }
+@keyframes glFade { from { opacity: 0; } to { opacity: 1; } }
+
+body.game-green .memoji-win__card.gl-card {
+  position: relative;
+  width: min(100%, 440px);
+  display: grid;
+  gap: 0;
+  justify-items: center;
+  padding: 30px 30px 26px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(139, 92, 246, 0.18), transparent 60%),
+    linear-gradient(180deg, #181427 0%, #100e1a 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 40px 80px -20px rgba(0, 0, 0, 0.8);
+  text-align: center;
+  overflow: hidden;
+  color: var(--gl-text);
+  animation: glCardIn 460ms var(--gl-ease);
+}
+@keyframes glCardIn { from { opacity: 0; transform: translateY(14px) scale(0.97); } to { opacity: 1; transform: none; } }
+body.game-green .gl-overlay.is-win .gl-card {
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(46, 229, 138, 0.16), transparent 60%),
+    linear-gradient(180deg, #151a22 0%, #0e1016 100%);
+}
+body.game-green .gl-overlay.is-fail .gl-card,
+body.game-green .gl-overlay.is-reset .gl-card {
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(255, 59, 79, 0.14), transparent 60%),
+    linear-gradient(180deg, #1a1320 0%, #100e1a 100%);
+}
+
+body.game-green .memoji-win__eyebrow.gl-card__eye {
+  margin: 0 0 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  font-family: var(--gl-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gl-violet-soft);
+}
+body.game-green .gl-card__eye::before,
+body.game-green .gl-card__eye::after {
+  content: "";
+  width: 18px; height: 1px;
+  background: currentColor;
+  opacity: 0.5;
+}
+body.game-green .gl-overlay.is-win .gl-card__eye { color: #7dffb8; }
+body.game-green .gl-overlay:is(.is-fail, .is-reset) .gl-card__eye { color: #ff8a96; }
+
+body.game-green .memoji-win__title.gl-card__title {
+  margin: 0 0 6px;
+  font-family: var(--gl-display) !important;
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--gl-text) !important;
+}
+
+body.game-green .gl-card__score {
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  margin: 14px 0 6px;
+}
+body.game-green .gl-card__score[hidden] { display: none; }
+body.game-green .gl-card__scorek {
+  font-size: 10.5px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gl-faint);
+}
+body.game-green .gl-card__scorev {
+  font-family: var(--gl-display);
+  font-size: clamp(60px, 8vw, 84px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+}
+body.game-green .gl-card__scorev small {
+  margin-left: 6px;
+  font-size: 0.32em;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--gl-muted);
+}
+
+body.game-green .memoji-win__stars.gl-stars-row {
+  display: flex;
+  gap: 7px;
+  margin: 10px 0 4px;
+}
+body.game-green .gl-stars-row[hidden] { display: none; }
+body.game-green .gl-stars-row svg { width: 18px; height: 18px; }
+body.game-green .gl-stars-row .is-on svg { fill: #f5c76b; filter: drop-shadow(0 0 6px rgba(245, 199, 107, 0.45)); }
+body.game-green .gl-stars-row .is-off svg { fill: rgba(255, 255, 255, 0.12); }
+body.game-green .gl-stars-row span { animation: glStar 420ms var(--gl-ease) both; }
+body.game-green .gl-stars-row span:nth-child(2) { animation-delay: 70ms; }
+body.game-green .gl-stars-row span:nth-child(3) { animation-delay: 140ms; }
+body.game-green .gl-stars-row span:nth-child(4) { animation-delay: 210ms; }
+body.game-green .gl-stars-row span:nth-child(5) { animation-delay: 280ms; }
+@keyframes glStar { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: none; } }
+
+body.game-green .gl-splits {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  width: 100%;
+  margin: 16px 0 4px;
+  padding: 0;
+}
+body.game-green .gl-splits[hidden] { display: none; }
+body.game-green .gl-splits li {
+  display: grid;
+  gap: 4px;
+  padding: 9px 4px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--gl-line);
+}
+body.game-green .gl-splits li span:first-child {
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gl-faint);
+}
+body.game-green .gl-splits li span:last-child {
+  font-family: var(--gl-display);
+  font-size: 15px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--gl-text);
+}
+body.game-green .gl-splits li.is-fast { border-color: rgba(46, 229, 138, 0.4); background: rgba(46, 229, 138, 0.07); }
+body.game-green .gl-splits li.is-miss span:last-child { color: #ff8a96; }
+
+body.game-green .memoji-win__grade.gl-card__text {
+  margin: 14px 0 0;
+  max-width: 32em;
+  font-family: var(--gl-body);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--gl-muted);
+}
+body.game-green .memoji-win__stats.gl-card__stats {
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--gl-faint);
+}
+body.game-green .gl-card__stats:empty { display: none; }
+body.game-green .memoji-win__actions.gl-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  width: 100%;
+}
+body.game-green .gl-card__actions .gl-btn { min-height: 48px; padding: 0 22px; font-size: 15px; }
+body.game-green .gl-card__link {
+  flex-basis: 100%;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--gl-faint);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+body.game-green .gl-card__link:hover { color: var(--gl-text); }
+body.game-green .gl-card__link:focus-visible { outline: 2px solid #c4b5fd; outline-offset: 3px; border-radius: 4px; }
+
+/* =========================================================
+   FOOTER on dark page (keep readable)
+   ========================================================= */
+body.game-green footer,
+body.game-green .lastQuote { position: relative; }
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 960px) {
+  body.game-green .gl-intro__grid { grid-template-columns: 1fr; }
+  body.game-green .gl-poster { margin: 8px auto 0; max-width: 440px; aspect-ratio: 5 / 4.6; }
+  body.game-green .game-hud.gl-hud { grid-template-columns: 1fr auto; }
+  body.game-green .gl-hud__city { display: none; }
+}
+
+@media (max-width: 700px) {
+  body.game-green .gl-wrap, body.game-green .gl-play__wrap { width: calc(100% - 24px); }
+  body.game-green .gl-intro { padding-top: 28px; }
+  body.game-green .gl-title { font-size: clamp(60px, 19vw, 92px); }
+  body.game-green .green-city-grid.gl-city-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  body.game-green .gl-city-grid .green-city-pick { min-height: 104px; padding: 14px; }
+  body.game-green .gl-city-grid .green-city-pick__name { font-size: 16px; }
+  body.game-green .gl-cities__head { flex-direction: column; align-items: flex-start; }
+
+  body.game-green .green-window.gl-window { padding: 8px; gap: 8px; border-radius: 22px; }
+  body.game-green .game-hud.gl-hud {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 6px;
+  }
+  body.game-green .gl-hud__nav { justify-content: space-between; }
+  body.game-green .gl-hud__btn { flex: 1; justify-content: center; min-height: 38px; padding: 0 8px; }
+  body.game-green .gl-hud__metrics {
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 8px 6px;
+    border-top: 1px solid var(--gl-line);
+  }
+  body.game-green .gl-metric { gap: 4px; }
+  body.game-green .gl-metric__v { font-size: 15px; }
+  body.game-green .gl-pips i { width: 13px; }
+  body.game-green .gl-sound { width: 36px; height: 36px; }
+
+  body.game-green .green-stage.gl-stage { --gl-street-h: 36%; border-radius: 16px; }
+  body.game-green .gl-stage__head { top: 14px; left: 14px; }
+  body.game-green .green-signal.gl-signal { right: 5%; top: 7%; }
+  body.game-green .gl-call-wrap { top: 24%; }
+  body.game-green .green-call.gl-call { font-size: clamp(30px, 9cqh, 56px); }
+  body.game-green .gl-moon { left: auto; right: 26%; top: 8%; }
+  body.game-green .green-curb.gl-curb { width: 21%; padding-top: 10px; }
+  body.game-green .green-curb__tag.gl-curb__tag { font-size: 9.5px; letter-spacing: 0.2em; }
+
+  body.game-green .memoji-win__card.gl-card { padding: 24px 18px 20px; border-radius: 20px; }
+  body.game-green .gl-splits li span:last-child { font-size: 13px; }
+}
+
+@media (max-width: 330px) {
+  body.game-green .gl-hud__btn span { font-size: 12.5px; }
+  body.game-green .gl-hud__metrics { gap: 6px; padding-left: 4px; padding-right: 4px; }
+  body.game-green .gl-pips { gap: 3px !important; }
+  body.game-green .gl-pips i { width: 10px; }
+  body.game-green .gl-metric__k { font-size: 9px; letter-spacing: 0.14em; }
+  body.game-green .gl-sound { width: 32px; height: 32px; }
+  body.game-green .gl-city-grid .green-city-pick__state { display: none; }
+  body.game-green .memoji-win.gl-overlay { padding: 8px; }
+  body.game-green .gl-card__actions .gl-btn { padding: 0 16px; }
+}
+
+/* short viewports: overlay must fit */
+@media (max-height: 720px) {
+  body.game-green .memoji-win__card.gl-card { padding-top: 20px; padding-bottom: 18px; }
+  body.game-green .gl-card__scorev { font-size: 56px; }
+  body.game-green .memoji-win__actions.gl-card__actions { margin-top: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.game-green *,
+  body.game-green *::before,
+  body.game-green *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  body.game-green .gl-btn, body.game-green .gl-hud__btn, body.game-green .green-city-pick { border: 1px solid ButtonText; }
+}
+
+/* ---------- overrides of !important / state rules in games.css ---------- */
+body.game-green .gl-stage .green-stage__sky.gl-sky,
+body.game-green .gl-stage.is-wait .green-stage__sky.gl-sky,
+body.game-green .gl-stage.is-tease .green-stage__sky.gl-sky,
+body.game-green .gl-stage.is-go .green-stage__sky.gl-sky,
+body.game-green .gl-stage.is-hit .green-stage__sky.gl-sky,
+body.game-green .gl-stage.is-done .green-stage__sky.gl-sky,
+body.game-green .gl-stage.is-early .green-stage__sky.gl-sky,
+body.game-green .gl-stage[data-look] .green-stage__sky.gl-sky {
+  inset: 0 0 var(--gl-street-h) 0 !important;
+  background:
+    radial-gradient(55% 60% at 72% 100%, rgba(124, 58, 237, 0.30), transparent 70%),
+    radial-gradient(40% 45% at 18% 100%, rgba(59, 42, 120, 0.35), transparent 70%),
+    linear-gradient(180deg, #07060e 0%, #0f0c1e 45%, #1c1538 80%, #261b48 100%) !important;
+  transition: background 500ms ease;
+}
+body.game-green .gl-stage:is(.is-go, .is-done) .green-stage__sky.gl-sky,
+body.game-green .gl-stage:is(.is-go, .is-done)[data-look] .green-stage__sky.gl-sky {
+  background:
+    radial-gradient(55% 60% at 72% 100%, rgba(46, 229, 138, 0.16), transparent 70%),
+    radial-gradient(40% 45% at 18% 100%, rgba(59, 42, 120, 0.35), transparent 70%),
+    linear-gradient(180deg, #07060e 0%, #0e0d1c 45%, #17203a 80%, #1d2740 100%) !important;
+}
+body.game-green .gl-stage .green-call.gl-call,
+body.game-green .gl-stage.is-go .green-call.gl-call,
+body.game-green .gl-stage.is-hit .green-call.gl-call,
+body.game-green .gl-stage.is-early .green-call.gl-call,
+body.game-green .gl-stage.is-done .green-call.gl-call {
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+body.game-green .gl-stage.is-go .green-call.gl-call { animation: glGo 420ms var(--gl-ease); }
+
+/* ---------- polish ---------- */
+body.game-green .gl-city .gl-b-far[fill="#0f172a" i] { fill: #000; opacity: 0.28; }
+body.game-green .gl-city .gl-b-far[fill="#ffffff" i] { fill: #fff; opacity: 0.05; }
+body.game-green .gl-city rect.gl-b[fill="#ffffff" i] { fill: #fff; opacity: 0.10; }
+body.game-green .gl-street__cross {
+  background: repeating-linear-gradient(90deg, transparent 0 7.5%, rgba(226, 222, 244, 0.10) 7.5% 15.5%, transparent 15.5% 23%);
+}
+body.game-green .gl-city-grid .green-city-pick.is-locked .green-city-pick__name { color: rgba(226, 222, 240, 0.56); }
+body.game-green .gl-city-grid .green-city-pick.is-locked .green-city-pick__num { color: rgba(226, 222, 240, 0.42); }
+body.game-green .gl-city-grid .green-city-pick.is-locked .green-city-pick__art { opacity: 0.34; }
+body.game-green .gl-city-grid .green-city-pick.is-locked .green-city-pick__state { color: rgba(226, 222, 240, 0.45); }
+/* dark page: keep the contact footer blending in */
+body.game-green .yc-cf { position: relative; }
+
+/* narrow phones (≤320px): the HUD's min-content width must not push the stage past the window */
+body.game-green .green-window.gl-window > * { min-width: 0; }
+@media (max-width: 320px) {
+  body.game-green .gl-hud__nav { gap: 4px; }
+  body.game-green .gl-hud__btn { min-width: 0; padding: 0 6px; gap: 5px; }
+  body.game-green .gl-hud__btn svg { width: 14px; height: 14px; }
+  body.game-green .gl-hud__metrics { gap: 5px; }
+  body.game-green .gl-pips i { width: 8px; }
+  body.game-green .gl-sound { width: 30px; height: 30px; }
+}
+
+/* result card must fit narrow phones */
+body.game-green .memoji-win__card.gl-card { min-width: 0; max-width: 100%; }
+body.game-green .gl-splits { max-width: 100%; }
+body.game-green .gl-splits li { min-width: 0; }
+@media (max-width: 360px) {
+  body.game-green .memoji-win__card.gl-card { padding-left: 14px; padding-right: 14px; }
+  body.game-green .gl-splits { gap: 4px; }
+  body.game-green .gl-splits li { padding-left: 2px; padding-right: 2px; }
+  body.game-green .gl-splits li span:first-child { font-size: 8.5px; letter-spacing: 0.08em; }
+  body.game-green .gl-splits li span:last-child { font-size: 12px; }
+  body.game-green .memoji-win__title.gl-card__title { font-size: clamp(26px, 9vw, 32px); }
+}

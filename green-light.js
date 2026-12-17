@@ -31,6 +31,17 @@
   const cityArt = document.getElementById('greenCityArt');
   const cityNameEl = document.getElementById('greenCityName');
   const cityHud = document.getElementById('greenCityHud');
+  const soundBtn = document.getElementById('greenSound');
+  const chanceDots = document.getElementById('greenChanceDots');
+  const hudCityName = document.getElementById('greenHudCityName');
+  const routeEl = document.getElementById('greenRoute');
+  const scoreBlock = document.getElementById('greenScoreBlock');
+  const scoreAvg = document.getElementById('greenScoreAvg');
+  const splitsEl = document.getElementById('greenSplits');
+  const introBest = document.getElementById('greenIntroBest');
+  const introProgress = document.getElementById('greenIntroProgress');
+  const overlayCitiesBtn = document.getElementById('greenOverlayCities');
+  const posterCity = document.querySelector('.gl-poster__city');
 
   if (!startScreen || !playScreen || !pad || !startBtn) return;
 
@@ -39,6 +50,10 @@
   const FAIL_KEY = 'yc-green-fails';
   const ROUNDS = 5;
   const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const SOUND_KEY = 'yc-green-sound';
+  const canHover = !(window.matchMedia && window.matchMedia('(hover: none)').matches);
+  let soundOn = false;
+  try { soundOn = window.localStorage.getItem(SOUND_KEY) === '1'; } catch { soundOn = false; }
 
   const CITIES = [
     { name: 'Dusk Alley', look: 'alley', tint: '#c4b5fd' },
@@ -76,6 +91,10 @@
 
   function formatMs(ms) {
     return ms + ' ms';
+  }
+
+  function keyHint() {
+    return canHover ? ' Press Space.' : '';
   }
 
   function average(list) {
@@ -165,6 +184,11 @@
   function updateLives() {
     const left = chancesLeft();
     if (livesHud) livesHud.textContent = String(left);
+    if (chanceDots) {
+      Array.prototype.forEach.call(chanceDots.children, (dot, i) => {
+        dot.classList.toggle('is-lost', i >= left);
+      });
+    }
     if (livesNote) {
       livesNote.textContent = left === 1
         ? '1 chance left — another loss sends you back to city 1.'
@@ -588,9 +612,160 @@
     if (cityNameEl) cityNameEl.textContent = city.name;
     if (cityHud) cityHud.textContent = (index + 1) + ' / 15';
     pad.style.setProperty('--green-tint', city.tint || '#c4b5fd');
+    if (hudCityName) hudCityName.textContent = city.name;
+    gradeNight(cityArt, index + 1);
+  }
+
+
+  /* ---------- Night grade: turn the drawn skyline into a dusk silhouette ---------- */
+  const SVGNS = 'http://www.w3.org/2000/svg';
+
+  function parseColor(c) {
+    if (!c) return null;
+    c = c.trim().toLowerCase();
+    let m = /^#([0-9a-f]{3})$/.exec(c);
+    if (m) return [parseInt(m[1][0] + m[1][0], 16), parseInt(m[1][1] + m[1][1], 16), parseInt(m[1][2] + m[1][2], 16)];
+    m = /^#([0-9a-f]{6})$/.exec(c);
+    if (m) return [parseInt(m[1].slice(0, 2), 16), parseInt(m[1].slice(2, 4), 16), parseInt(m[1].slice(4, 6), 16)];
+    m = /^rgba?\(([^)]+)\)$/.exec(c);
+    if (m) return m[1].split(',').slice(0, 3).map((n) => parseFloat(n));
+    if (c === 'white') return [255, 255, 255];
+    return null;
+  }
+
+  function lum(rgb) {
+    return (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255;
+  }
+
+  function hashNum(n) {
+    const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453;
+    return x - Math.floor(x);
+  }
+
+  function gradeNight(svg, seed) {
+    if (!svg) return;
+    const kids = Array.prototype.slice.call(svg.children);
+    kids.forEach((el, i) => {
+      const tag = el.tagName.toLowerCase();
+      if (tag === 'defs') return;
+      const fill = el.getAttribute('fill');
+      const stroke = el.getAttribute('stroke');
+      const rgb = parseColor(fill);
+      const op = parseFloat(el.getAttribute('opacity') || '1');
+      let x = 0; let y = 0; let w = 0; let h = 0;
+      // Attribute geometry first: getBBox() is empty while the play screen is hidden.
+      const num = (a) => { const v = parseFloat(el.getAttribute(a)); return Number.isFinite(v) ? v : null; };
+      if (tag === 'rect' && num('width') !== null && num('height') !== null) {
+        x = num('x') || 0; y = num('y') || 0; w = num('width'); h = num('height');
+      } else if (tag === 'circle' && num('r') !== null) {
+        w = num('r') * 2; h = w; x = (num('cx') || 0) - num('r'); y = (num('cy') || 0) - num('r');
+      } else if (tag === 'ellipse' && num('rx') !== null) {
+        w = num('rx') * 2; h = (num('ry') || 0) * 2; x = (num('cx') || 0) - num('rx'); y = (num('cy') || 0) - (num('ry') || 0);
+      } else {
+        try { const b = el.getBBox(); x = b.x; y = b.y; w = b.width; h = b.height; } catch { /* ignore */ }
+      }
+      const r = hashNum(i * 7.1 + seed * 3.3 + Math.round(x) * 0.37 + Math.round(y) * 0.11);
+
+      if (tag === 'line' || (fill === 'none' && stroke)) {
+        el.setAttribute('class', 'gl-detail');
+        return;
+      }
+      if (!rgb) return;
+      const L = lum(rgb);
+
+      // low-opacity shapes: far skyline blocks, haze, ground
+      if (op < 0.6 && !(h <= 17 && w <= 40)) {
+        if (y > 150 && h < 50 && w > 200) {
+          el.setAttribute('fill', '#0b0914');
+          el.setAttribute('opacity', '0.6');
+        } else {
+          el.setAttribute('class', 'gl-b-far');
+          el.removeAttribute('opacity');
+        }
+        return;
+      }
+      // windows: small light rectangles
+      if (tag === 'rect' && h <= 17 && w <= 34 && w > 3 && L > 0.62) {
+        el.removeAttribute('opacity');
+        const thin = w <= 3;
+        if (thin) { el.setAttribute('class', 'gl-win is-dim'); return; }
+        el.setAttribute('class', 'gl-win' + (r < 0.52 ? ' is-lit' : r < 0.74 ? ' is-dim' : '') + (r > 0.9 ? ' is-cool' : ''));
+        return;
+      }
+      // small light circles: lamps / bulbs
+      if (tag === 'circle' && w <= 14 && L > 0.7) {
+        el.setAttribute('class', 'gl-lamp-glow');
+        return;
+      }
+      // low translucent shapes: ground, fog, water
+      if (op < 0.6 && y > 150) {
+        el.setAttribute('fill', '#0b0914');
+        el.setAttribute('opacity', '0.6');
+        return;
+      }
+      // white highlight strips on building tops
+      if (fill && fill.toLowerCase() === '#ffffff' && h <= 7) {
+        el.setAttribute('class', 'gl-top');
+        return;
+      }
+      // side shading
+      if (fill && fill.toLowerCase() === '#0f172a') {
+        el.setAttribute('class', 'gl-side');
+        return;
+      }
+      // trees / foliage: greens
+      if (rgb[1] > rgb[0] + 30 && rgb[1] > rgb[2] + 20) {
+        el.setAttribute('class', 'gl-tree');
+        return;
+      }
+      // big background blocks are the far skyline
+      if (op < 0.6) {
+        el.setAttribute('class', 'gl-b-far');
+        el.removeAttribute('opacity');
+        return;
+      }
+      // roofs, awnings and saturated accents keep a hint of the city's colour
+      const sat = (Math.max(rgb[0], rgb[1], rgb[2]) - Math.min(rgb[0], rgb[1], rgb[2])) / 255;
+      if ((tag === 'polygon') && sat > 0.3) {
+        el.setAttribute('class', 'gl-roof');
+        return;
+      }
+      el.setAttribute('class', 'gl-b');
+    });
+
+    // atmospheric haze at the base of the skyline
+    let defs = svg.querySelector('defs');
+    if (!defs) {
+      defs = document.createElementNS(SVGNS, 'defs');
+      svg.insertBefore(defs, svg.firstChild);
+    }
+    const gid = 'glHaze' + seed;
+    if (!defs.querySelector('#' + gid)) {
+      const g = document.createElementNS(SVGNS, 'linearGradient');
+      g.setAttribute('id', gid);
+      g.setAttribute('x1', '0'); g.setAttribute('y1', '0'); g.setAttribute('x2', '0'); g.setAttribute('y2', '1');
+      [['0', '0'], ['0.7', '0.35'], ['1', '0.85']].forEach((s) => {
+        const st = document.createElementNS(SVGNS, 'stop');
+        st.setAttribute('offset', s[0]);
+        st.setAttribute('stop-color', '#1d1636');
+        st.setAttribute('stop-opacity', s[1]);
+        g.appendChild(st);
+      });
+      defs.appendChild(g);
+    }
+    if (!svg.querySelector('.gl-haze')) {
+      const haze = document.createElementNS(SVGNS, 'rect');
+      haze.setAttribute('class', 'gl-haze');
+      haze.setAttribute('x', '0'); haze.setAttribute('y', '110');
+      haze.setAttribute('width', '800'); haze.setAttribute('height', '90');
+      haze.setAttribute('fill', 'url(#' + gid + ')');
+      haze.setAttribute('pointer-events', 'none');
+      svg.appendChild(haze);
+    }
   }
 
   function getAudio() {
+    if (!soundOn) return null;
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return null;
     if (!audioCtx) audioCtx = new AC();
@@ -616,7 +791,8 @@
     try {
       const ctx = getAudio();
       if (!ctx) return;
-      tone(ctx, 880, ctx.currentTime, 0.08, 0.06, 'square');
+      tone(ctx, 1318, ctx.currentTime, 0.16, 0.05, 'sine');
+      tone(ctx, 1976, ctx.currentTime, 0.1, 0.015, 'sine');
     } catch {
       // optional
     }
@@ -638,7 +814,8 @@
     try {
       const ctx = getAudio();
       if (!ctx) return;
-      tone(ctx, 180, ctx.currentTime, 0.22, 0.07, 'sawtooth');
+      tone(ctx, 150, ctx.currentTime, 0.32, 0.07, 'sine');
+      tone(ctx, 112, ctx.currentTime + 0.08, 0.36, 0.05, 'triangle');
     } catch {
       // optional
     }
@@ -687,7 +864,7 @@
       const star = document.createElement('span');
       star.className = i <= count ? 'is-on' : 'is-off';
       star.setAttribute('aria-hidden', 'true');
-      star.textContent = '★';
+      star.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.8 6.1 6.6.7-4.9 4.5 1.4 6.5L12 17l-5.9 3.4 1.4-6.5L2.6 9.4l6.6-.7z"/></svg>';
       starsEl.appendChild(star);
     }
   }
@@ -705,6 +882,7 @@
       el.classList.toggle('is-done', i < round);
       el.classList.toggle('is-now', i === round);
     });
+    if (routeEl) routeEl.style.setProperty('--gl-route', String(round));
     updateLives();
   }
 
@@ -712,9 +890,61 @@
     if (overlay) overlay.hidden = true;
   }
 
+  function renderSplits(list, missAt) {
+    if (!splitsEl) return;
+    splitsEl.textContent = '';
+    const fastest = list.length ? Math.min.apply(null, list) : null;
+    for (let i = 0; i < ROUNDS; i += 1) {
+      const li = document.createElement('li');
+      const k = document.createElement('span');
+      k.textContent = 'Light ' + (i + 1);
+      const v = document.createElement('span');
+      if (i < list.length) {
+        v.textContent = list[i] + ' ms';
+        if (list[i] === fastest) li.classList.add('is-fast');
+      } else if (missAt === i) {
+        v.textContent = 'Early';
+        li.classList.add('is-miss');
+      } else {
+        v.textContent = '—';
+      }
+      li.appendChild(k);
+      li.appendChild(v);
+      splitsEl.appendChild(li);
+    }
+    splitsEl.hidden = false;
+  }
+
+  let countAnim = 0;
+  function countUp(el, target) {
+    if (!el) return;
+    window.cancelAnimationFrame(countAnim);
+    if (reduceMotion) { el.textContent = String(target); return; }
+    const start = performance.now();
+    const dur = 700;
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / dur);
+      const e = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(target * e));
+      if (t < 1) countAnim = window.requestAnimationFrame(tick);
+    };
+    el.textContent = '0';
+    countAnim = window.requestAnimationFrame(tick);
+  }
+
+  function updateIntroStats() {
+    if (introBest) {
+      let n = null;
+      try { n = Number(window.localStorage.getItem(BEST_KEY)); } catch { n = null; }
+      introBest.textContent = n && Number.isFinite(n) && n > 0 ? formatMs(n) : '—';
+    }
+    if (introProgress) introProgress.textContent = loadCity() + ' / 15';
+  }
+
   function showOverlay(early) {
     if (!overlay) return;
     const city = currentCity();
+    overlay.classList.remove('is-win', 'is-fail', 'is-reset');
     if (early) {
       const fails = loadFails() + 1;
       saveFails(fails);
@@ -729,6 +959,7 @@
         if (overlayText) overlayText.textContent = 'Three losses. The tour restarts in Dusk Alley.';
         if (overlayStats) overlayStats.textContent = '';
         if (againBtn) againBtn.textContent = 'Start over';
+        overlay.classList.add('is-reset');
       } else {
         overlayMode = 'fail';
         if (overlayEye) overlayEye.textContent = 'False start';
@@ -743,7 +974,10 @@
           overlayStats.textContent = (times.length ? 'Last good tap ' + formatMs(times[times.length - 1]) + ' · ' : '') + left + (left === 1 ? ' chance left' : ' chances left');
         }
         if (againBtn) againBtn.textContent = 'Retry city';
+        overlay.classList.add('is-fail');
       }
+      if (scoreBlock) scoreBlock.hidden = true;
+      renderSplits(times, times.length);
       renderStars(0);
     } else {
       const avg = average(times);
@@ -762,7 +996,12 @@
           ? 'Fifteen cities. Five greens each. The lion can sit down now.'
           : rating.grade + ' Next stop: ' + CITIES[cityIndex + 1].name + '.';
       }
-      if (overlayStats) overlayStats.textContent = 'Avg ' + formatMs(avg) + ' · fastest ' + formatMs(bestSingle);
+      if (overlayStats) overlayStats.textContent = 'Fastest ' + formatMs(bestSingle) + (isBest ? ' · New best average' : ' · Best average ' + (loadBest() ? formatMs(loadBest()) : '—'));
+      if (scoreBlock) scoreBlock.hidden = false;
+      countUp(scoreAvg, avg);
+      renderSplits(times, -1);
+      overlay.classList.add('is-win');
+      updateIntroStats();
       if (againBtn) againBtn.textContent = lastCity ? 'Play city 1 again' : 'Next city';
       renderStars(rating.stars);
     }
@@ -771,7 +1010,7 @@
   }
 
   function setStage(kind, label) {
-    pad.className = 'green-stage is-' + kind;
+    pad.className = 'green-stage gl-stage is-' + kind;
     if (callEl) callEl.textContent = label;
     pad.setAttribute('aria-label', kind === 'go' ? 'Green. Tap now.' : kind === 'wait' ? 'Wait. Do not tap.' : label);
   }
@@ -791,7 +1030,7 @@
     hideOverlay();
     state = 'wait';
     setStage('wait', 'WAIT');
-    if (hintEl) hintEl.textContent = 'Freeze. Get him from the stoop to the house.';
+    if (hintEl) hintEl.textContent = 'Hold on red. Move the moment it turns green.' + keyHint();
     updateHud();
     say(currentCity().name + '. Light ' + (round + 1) + ' of ' + ROUNDS + '. Wait for green.');
 
@@ -925,6 +1164,32 @@
       btn.appendChild(art);
       btn.appendChild(num);
       btn.appendChild(name);
+      const st = document.createElement('span');
+      st.className = 'green-city-pick__state';
+      st.setAttribute('aria-hidden', 'true');
+      if (cityArt) {
+        const saved = cityArt.cloneNode(true);
+        const savedLook = pad.getAttribute('data-look');
+        const savedTint = pad.style.getPropertyValue('--green-tint');
+        drawCity(i);
+        const mini = cityArt.cloneNode(true);
+        mini.removeAttribute('id');
+        mini.querySelectorAll('[id]').forEach((n) => n.removeAttribute('id'));
+        mini.setAttribute('preserveAspectRatio', 'xMidYMax slice');
+        mini.setAttribute('class', 'gl-city gl-city--mini');
+        art.appendChild(mini);
+        cityArt.replaceChildren.apply(cityArt, Array.prototype.slice.call(saved.childNodes));
+        if (savedLook) pad.setAttribute('data-look', savedLook);
+        pad.style.setProperty('--green-tint', savedTint);
+      }
+      if (i > unlocked) {
+        st.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>';
+      } else if (i < unlocked) {
+        st.textContent = 'Cleared';
+      } else {
+        st.textContent = 'Next';
+      }
+      btn.appendChild(st);
       if (i > unlocked) {
         btn.disabled = true;
         btn.classList.add('is-locked');
@@ -998,6 +1263,80 @@
     });
   }
 
+  function syncSoundBtn() {
+    if (!soundBtn) return;
+    soundBtn.setAttribute('aria-pressed', soundOn ? 'true' : 'false');
+    soundBtn.setAttribute('aria-label', soundOn ? 'Sound on' : 'Sound off');
+  }
+  syncSoundBtn();
+  if (soundBtn) {
+    soundBtn.addEventListener('click', () => {
+      soundOn = !soundOn;
+      try { window.localStorage.setItem(SOUND_KEY, soundOn ? '1' : '0'); } catch { /* ignore */ }
+      syncSoundBtn();
+      if (soundOn) {
+        const ctx = getAudio();
+        if (ctx) tone(ctx, 880, ctx.currentTime, 0.12, 0.04, 'sine');
+      }
+    });
+  }
+
+  if (overlayCitiesBtn) {
+    overlayCitiesBtn.addEventListener('click', () => {
+      getAudio();
+      openCities();
+    });
+  }
+
+  function tapPad() {
+    pad.dispatchEvent(new MouseEvent('click', { bubbles: false, cancelable: true }));
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (playScreen.hidden) return;
+    const key = e.key;
+    if (key !== ' ' && key !== 'Spacebar' && key !== 'Enter') return;
+    const t = e.target;
+    const overlayOpen = overlay && !overlay.hidden;
+    if (overlayOpen) {
+      // Enter/Space on the focused result button should activate it normally.
+      if (t && overlay.contains(t) && (t.tagName === 'BUTTON' || t.tagName === 'A')) return;
+      e.preventDefault();
+      if (e.repeat) return;
+      if (againBtn) againBtn.click();
+      return;
+    }
+    if (t && t !== pad && t !== document.body && (t.tagName === 'BUTTON' || t.tagName === 'A' || t.tagName === 'INPUT' || t.tagName === 'SELECT')) return;
+    e.preventDefault();
+    if (e.repeat) return;
+    tapPad();
+  });
+
+  // Poster skyline on the intro
+  if (posterCity && cityArt) {
+    const savedLook = pad.getAttribute('data-look');
+    drawCity(6);
+    const clone = cityArt.cloneNode(true);
+    clone.removeAttribute('id');
+    clone.querySelectorAll('[id]').forEach((n) => n.removeAttribute('id'));
+    clone.querySelectorAll('[fill^="url(#"]').forEach((n) => {
+      const ref = n.getAttribute('fill').slice(5, -1);
+      const g = clone.querySelector('#' + ref) || cityArt.querySelector('#' + ref);
+      if (g) {
+        let defs = clone.querySelector('defs');
+        if (!defs) { defs = document.createElementNS(SVGNS, 'defs'); clone.insertBefore(defs, clone.firstChild); }
+        const gg = g.cloneNode(true);
+        gg.setAttribute('id', ref + 'p');
+        defs.appendChild(gg);
+        n.setAttribute('fill', 'url(#' + ref + 'p)');
+      }
+    });
+    posterCity.replaceChildren.apply(posterCity, Array.prototype.slice.call(clone.childNodes));
+    if (savedLook) pad.removeAttribute('data-look');
+    cityArt.replaceChildren();
+  }
+
+  updateIntroStats();
   loadBest();
   window.addEventListener('resize', fitGreenStage);
   if (window.visualViewport) window.visualViewport.addEventListener('resize', fitGreenStage);
