@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oct 23 · Aberrations & DOF · Lecture Notes</title>
 <link rel="stylesheet" href="lectures.css">
+<!-- YC research theme --><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;600;700;800&display=swap"><link rel="stylesheet" href="../CSS/research-theme.css">
 </head><body>
 <div class="w">
 <header class="intro">
@@ -62,8 +63,8 @@
 <div class="box"><h3>Bend the grid</h3><label for="dk"><b id="dkv">No distortion</b></label><input type="range" id="dk" min="-4" max="4" value="0" step="1" aria-label="Distortion amount">
 <svg class="v" id="dsvg" viewBox="0 0 300 200" role="img" aria-label="A grid that bulges out (barrel) or pinches in (pincushion)" style="max-width:420px;margin:0 auto"></svg>
 <p class="cap">Left = barrel · middle = none · right = pincushion</p></div>
-<div class="two"><div class="box"><h3>Barrel</h3><ul class="clean"><li>Looks like a <b>barrel</b>: the edges <b>bulge out</b>.</li><li><b>Magnification decreases</b> with distance from the optical axis.</li><li>Seen in <b>fisheye</b> and wide-angle lenses.</li></ul></div>
-<div class="box"><h3>Pincushion</h3><ul class="clean"><li>Named after a sewing <b>pincushion</b>: lines <b>curve in</b>.</li><li>Magnification <b>increases</b> away from the axis.</li><li><b>Negative lenses</b> (glasses for nearsighted people) do this: it can look like a "chunk of the head" is missing.</li></ul></div></div>
+<div class="two"><div class="box"><h3>Barrel</h3><ul class="clean"><li>Looks like a <b>barrel</b>: the edges <b>bulge out</b>.</li><li><b>Magnification decreases</b> with distance from the optical axis.</li><li>Seen in <b>fisheye</b> and wide-angle lenses.</li><li><b>Negative lenses</b> (glasses for nearsighted people) do this: they also shrink the image, so it can look like a "chunk of the head" is missing.</li></ul></div>
+<div class="box"><h3>Pincushion</h3><ul class="clean"><li>Named after a sewing <b>pincushion</b>: lines <b>curve in</b>.</li><li>Magnification <b>increases</b> away from the axis.</li><li><b>Positive lenses</b> (like glasses for farsighted people) do this.</li></ul></div></div>
 <ul class="clean"><li>Fix it in <b>Lightroom → Profile Corrections</b>. Your lens is in the <b>metadata</b>, and Lightroom has the manufacturer's lens models built in.</li><li>Fixing distortion means <b>creating pixels</b>, so you can get artifacts.</li><li><b>Vignetting</b> (dark corners) is easy to correct digitally.</li></ul>
 <div class="check" data-q="a5"></div>
 </section>
@@ -105,7 +106,7 @@
 <p class="cap" id="cfcap"></p></div>
 <div class="pickbox" style="margin-top:0"><span class="rb">★ Key idea</span><div class="pq">What affects your circle of confusion?</div><div class="pa">1. Individual <b>eyesight</b><br>2. <b>Contrast</b> between the circle and the background<br>3. <b>Level of illumination</b><br>4. The viewer's <b>opinion</b> of what is sharp (subjective)</div></div>
 <div class="trick"><span>🔑</span><span><b>"Every Coffee Looks Okay"</b>: Eyesight · Contrast · Light level · Opinion.</span></div>
-<p>Low contrast and dim light make blur harder to see, so things <b>seem</b> sharper. That's why it's easier to read with the light on.</p>
+<p>Low contrast and dim light make blur harder to see, so things <b>seem</b> sharper. Reading is easier with the light on for a different reason: in bright light your <b>pupil gets smaller</b>, and a smaller opening gives <b>more depth of field</b>, so the page stays sharper even if your focus isn't perfect.</p>
 <div class="check" data-q="a8"></div>
 </section>
 
@@ -151,6 +152,6 @@
 <nav class="lnav" aria-label="Lectures"><a href="lecture-oct19.html">← Oct 19</a><a href="lectures.html">All lectures</a><a href="lecture-oct26.html">Oct 26 →</a></nav>
 <p class="note" style="text-align:center">Notes rewritten in my own words from PHPS-106 lectures, for study use.</p>
 </div>
-<script src="lectures.js"></script>
+<script src="lectures.js?v=audit1216"></script>
 <script src="back-bar.js" data-back="lectures.html" data-label="Lecture Notes" defer></script>
 </body></html>

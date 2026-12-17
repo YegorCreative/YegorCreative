@@ -78,16 +78,16 @@ try{
 var CFAS=[
  {n:'Bayer',t:'Standard',p:['RGRGRG','GBGBGB','RGRGRG','GBGBGB','RGRGRG','GBGBGB'],d:'2 × 2 repeat. Every filter throws away about 2/3 of the light.',light:'≈ 1/3 per pixel'},
  {n:'X-Trans',t:'Fujifilm',p:['GBGGRG','RGRBGB','GBGGRG','GRGGBG','BGBRGR','GRGGBG'],d:'6 × 6 repeat with MORE green (about 56%), where we are most sensitive.',light:'≈ 1/3 per pixel'},
- {n:'TrueSense',t:'Kodak',p:['PGPRPG','GPRPGP','PBPGPB','BPGPBP','PGPRPG','GPRPGP'],d:'Half the photosites have NO filter: panchromatic ("pan") pixels catch all the light. Pan pixels build the luminance, and the color pixels give the chrominance. Better in low light and shadows.',light:'pan pixels: all of it'}];
+ {n:'TrueSense',t:'Kodak',rep:['PGPR','GPRP','PBPG','BPGP'],p:['PGPRPG','GPRPGP','PBPGPB','BPGPBP','PGPRPG','GPRPGP'],d:'Half the photosites have NO filter: panchromatic ("pan") pixels catch all the light. Pan pixels build the luminance, and the color pixels give the chrominance. Better in low light and shadows.',light:'pan pixels: all of it'}];
 }catch(e){console.warn("[lec] shared #18:",e.message);}
 try{
 var cf=document.getElementById('cfas');
 }catch(e){console.warn("[lec] shared #19:",e.message);}
 try{
-CFAS.forEach(function(c){var cnt={R:0,G:0,B:0,P:0};var cells=c.p.join('').split('');cells.forEach(function(k){cnt[k]++;});
+CFAS.forEach(function(c){var cnt={R:0,G:0,B:0,P:0};var cells=c.p.join('').split('');var rc=c.rep?c.rep.join('').split(''):cells,nt=rc.length;rc.forEach(function(k){cnt[k]++;});
  var d=document.createElement('div');d.className='box';
  d.innerHTML='<h3>'+c.n+' <span class="tag">'+c.t+'</span></h3><div class="cfa" style="grid-template-columns:repeat(6,1fr)" role="img" aria-label="'+c.n+' filter pattern">'+cells.map(function(k){return '<i style="background:'+COL[k]+(k==='P'?';color:#5E5A6B':'')+'">'+(k==='P'?'P':'')+'</i>';}).join('')+'</div>'
- +'<div class="stat"><span>Green</span><b>'+Math.round(cnt.G/36*100)+'%</b></div>'+(cnt.P?'<div class="stat"><span>Pan (clear)</span><b>'+Math.round(cnt.P/36*100)+'%</b></div>':'')+'<div class="stat"><span>Light kept</span><b>'+c.light+'</b></div><p class="note">'+c.d+'</p>';
+ +'<div class="stat"><span>Green</span><b>'+Math.round(cnt.G/nt*100)+'%</b></div>'+(cnt.P?'<div class="stat"><span>Pan (clear)</span><b>'+Math.round(cnt.P/nt*100)+'%</b></div>':'')+'<div class="stat"><span>Light kept</span><b>'+c.light+'</b></div><p class="note">'+c.d+'</p>';
  cf.appendChild(d);});
 
 }catch(e){console.warn("[lec] shared #20:",e.message);}
@@ -193,8 +193,8 @@ d1:["On the camera it's a photosite. In the file it's a…",["Pixel","Photodiode
 d2:["What turns the photosite's analog voltage into a digital count?",["The A/D (analog-to-digital) converter","The Bayer filter","The microlens","The shutter"],"The A/D converter. The number of possible counts is limited by bit depth."],
 d3:["How many colors can a 24-bit image show?",["About 16.7 million","256","65,536","4,096"],"2²⁴ ≈ 16.7 million (8 bits each for R, G and B)."],
 d4:["The in-camera histogram is based on…",["The JPEG preview","The raw data","The lens","The ISO"],"Even when you shoot raw, the camera's histogram comes from the JPEG."],
-d5:["Which sensor has an A/D converter at every photosite and uses microlenses?",["CMOS","CCD","Foveon X3","Film"],"CMOS: circuitry at each photosite takes space, so microlenses funnel light in."],
-d6:["Who invented the Bayer pattern, and where?",["Bryce Bayer, Kodak (1976)","Bryce Bayer, Canon (1969)","Boyle and Smith, Bell Labs","Frank Wanlass, Fairchild"],"Bryce Bayer at Kodak, patent 1976, Emmy in 2001."],
+d5:["Which sensor has an amplifier at every photosite and uses microlenses?",["CMOS","CCD","Foveon X3","Film"],"CMOS: circuitry at each photosite takes space, so microlenses funnel light in."],
+d6:["Who invented the Bayer pattern, and where?",["Bryce Bayer, Kodak (1976)","Bryce Bayer, Canon (1969)","Boyle and Smith, Bell Labs","Frank Wanlass, Fairchild"],"Bryce Bayer at Kodak, patent 1976."],
 r1:["How many bits are in a byte?",["8","2","10","1,024"],"A byte = 8 bits. A bit is a single 0 or 1."],
 r2:["Which file type keeps a logo sharp at any size?",["Vector (e.g. EPS)","Raster (e.g. JPEG)","RAW","BMP"],"Vectors store shapes as math, so they redraw sharply at any size."],
 r4:["Which setting does NOT change the RAW data?",["Picture style / saturation","Aperture","Shutter speed","Exposure"],"Picture style, saturation, contrast and sharpening only affect the JPEG and the preview."],
@@ -402,7 +402,7 @@ var hf=document.getElementById('hfsvg'),hM='inf',hN=22;
 if(hf){function drawH(){var f=50,c=0.03,H=f*f/(hN*c)+f,Hft=H/304.8,near=hM==='inf'?Hft:Hft/2;
  function X(ft){return 40+Math.min(ft/40,1)*360;}
  var s='<rect width="460" height="170" fill="#fff"/><rect x="'+X(near).toFixed(1)+'" y="60" width="'+(430-X(near)).toFixed(1)+'" height="40" rx="8" fill="#E1F4EE" stroke="#1F8A70"/><line x1="40" y1="80" x2="440" y2="80" stroke="#15131C" stroke-width="2"/>';
- s+='<rect x="14" y="68" width="22" height="24" rx="4" fill="#15131C"/>'+T(25,112,'camera',{s:11});
+ s+='<rect x="14" y="68" width="22" height="24" rx="4" fill="#15131C"/>'+T(25,58,'camera',{s:11});
  for(var ft=0;ft<=40;ft+=10)s+='<line x1="'+X(ft)+'" y1="98" x2="'+X(ft)+'" y2="106" stroke="#5E5A6B"/>'+T(X(ft),122,ft+' ft',{s:10,w:600,c:'#5E5A6B'});
  s+=T(445,85,'∞',{s:20,a:'end'});var fx=hM==='inf'?440:X(Hft);s+='<path d="M'+fx+' 52 l-7 -12 h14z" fill="#E0473C"/>'+T(fx,32,'focus',{s:11,c:'#E0473C'});
  s+=T(X(near),148,'sharp from '+near.toFixed(1)+' ft',{s:12,c:'#1F8A70'});hf.innerHTML=s;
@@ -668,7 +668,7 @@ function seg(id,cb){var g=document.getElementById(id);if(!g)return;g.querySelect
   var g='<line x1="10" y1="110" x2="450" y2="110" stroke="#9A95A8" stroke-dasharray="4 4"/><path d="M70 110 V40" stroke="#6D4AD9" stroke-width="6"/><path d="M60 52 L70 34 L80 52" fill="#6D4AD9"/><text x="70" y="135" text-anchor="middle" font-size="11">object</text>';
   g+='<rect x="236" y="20" width="8" height="'+(90-hole/2)+'" fill="#15131C"/><rect x="236" y="'+(110+hole/2)+'" width="8" height="'+(90-hole/2)+'" fill="#15131C"/><text x="240" y="14" text-anchor="middle" font-size="11">pinhole</text>';
   g+='<path d="M70 40 L410 180 M70 110 L410 110" stroke="#E0A21E" stroke-width="'+(1+hole/3)+'" stroke-opacity=".55"/>';
-  g+='<rect x="404" y="20" width="6" height="180" fill="#C9C3DA"/><g opacity="'+bright.toFixed(2)+'"><path d="M394 110 V176" stroke="#6D4AD9" stroke-width="'+(6+blur)+'" stroke-opacity="'+(1-k*0.12).toFixed(2)+'"/><path d="M384 166 L394 184 L404 166" fill="#6D4AD9"/></g><text x="454" y="197" text-anchor="end" font-size="11">upside-down image on the back</text>';
+  g+='<rect x="404" y="20" width="6" height="180" fill="#C9C3DA"/><g opacity="'+bright.toFixed(2)+'"><path d="M394 110 V168" stroke="#6D4AD9" stroke-width="'+(6+blur)+'" stroke-opacity="'+(1-k*0.12).toFixed(2)+'"/><path d="M385 161 L394 177 L403 161" fill="#6D4AD9"/></g><text x="454" y="14" text-anchor="end" font-size="11">upside-down image on the back</text>';
   g+='<path d="M70 150 H236" stroke="#15131C"/><text x="153" y="166" text-anchor="middle" font-size="11">object distance</text><path d="M244 195 H404" stroke="#15131C"/><text x="324" y="190" text-anchor="middle" font-size="11">image distance</text>';
   svg.innerHTML=g;document.getElementById('phcap').innerHTML=k<=2?'Small hole: <b>sharper but dim</b>, so you need a very long exposure.':(k===3?'Medium hole: a balance between sharpness and brightness.':'Big hole: <b>brighter but blurry</b>, because each point spreads into a big spot.')+' Either way, the image is <b>upside down</b>, and there’s only one sharp image distance for each hole size.';}
  s.addEventListener('input',draw);draw();})();

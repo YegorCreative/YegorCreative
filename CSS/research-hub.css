@@ -52,3 +52,57 @@
   font-family:Inter,sans-serif !important;
   color:#fff !important;
 }
+
+/* ===== Art direction 2026: calm, brand-purple study library ===== */
+.rhub-group{margin-bottom:clamp(56px,7vw,88px)}
+.rhub-gh{justify-items:center;text-align:center;max-width:40rem;margin:0 auto 10px}
+.rhub-gk{justify-self:center;background:none;padding:0;border-radius:0;color:var(--rh-accent);font-family:Outfit,Inter,sans-serif;font-size:13px;font-weight:700;letter-spacing:.14em}
+.rhub-gt{font-size:clamp(1.75rem,3vw,2.35rem);font-weight:800}
+.rhub-gd{font-size:16px;line-height:1.6}
+.rhub-grid{gap:22px}
+@media(max-width:560px){.rhub-grid{gap:12px}}
+.rhub-tile{border-radius:24px;border-color:rgba(124,58,237,.12);box-shadow:0 1px 2px rgba(30,20,60,.04),0 10px 30px rgba(40,20,90,.06)}
+.rhub-tile:hover{border-color:rgba(124,58,237,.32);box-shadow:0 22px 52px rgba(124,58,237,.16)}
+.rhub-art{
+  height:150px;
+  background:
+    radial-gradient(120% 120% at 100% 0%,rgba(168,85,247,.16),rgba(168,85,247,0) 60%),
+    radial-gradient(1.1px 1.1px at 1px 1px,rgba(91,33,182,.16) 1px,transparent 1.6px) 0 0/16px 16px,
+    linear-gradient(180deg,#FBFAFF 0%,#F1ECFD 100%);
+  border-bottom:1px solid rgba(124,58,237,.10);
+}
+.rhub-feature .rhub-art{height:150px}
+.rhub-art::after{background:linear-gradient(180deg,rgba(255,255,255,0) 60%,rgba(255,255,255,.35))}
+.rhub-tag{color:#5B21B6;background:rgba(255,255,255,.9);border:1px solid rgba(124,58,237,.18);box-shadow:0 4px 12px rgba(40,20,90,.06);backdrop-filter:none;-webkit-backdrop-filter:none;letter-spacing:.12em}
+.rhub-title{font-family:Outfit,Inter,sans-serif;font-weight:700;font-size:19px;letter-spacing:-.015em}
+.rhub-body{padding:16px 18px 18px}
+.rhub-go{background:#F3EEFF;font-weight:700}
+.rhub-tile:hover .rhub-go{background:linear-gradient(135deg,#7C3AED,#A855F7);color:#fff}
+@media(max-width:560px){.rhub-art,.rhub-feature .rhub-art{height:104px}.rhub-title{font-size:15.5px}}
+/* expanded panel: clean white header in place of the loud gradient */
+.rhub-panel{border-radius:24px;border-color:rgba(124,58,237,.18);box-shadow:0 24px 60px rgba(40,20,90,.12)}
+.rhub-ph{background:#fff;color:#111827;border-bottom:1px solid rgba(124,58,237,.12);padding:12px 12px 12px 22px}
+.rhub-ph h3{font-family:Outfit,Inter,sans-serif !important;color:#111827 !important;font-weight:700;font-size:18px}
+.rhub-x{border:1px solid rgba(124,58,237,.22);background:#F3EEFF;color:#5B21B6}
+.rhub-x:hover{background:linear-gradient(135deg,#7C3AED,#A855F7);color:#fff;border-color:transparent}
+.rhub-x:focus-visible{outline:3px solid #7C3AED}
+.rhub-frame{background:#fff}
+
+/* single-tile groups (Lecture Notes, Flashcards, Photo Journals): one wide feature card */
+.rhub-grid:has(> .rhub-tile:only-child){grid-template-columns:minmax(0,1fr)}
+.rhub-grid > .rhub-tile:only-child{flex-direction:row;min-height:220px}
+.rhub-grid > .rhub-tile:only-child .rhub-art{flex:0 0 54%;height:auto;border-bottom:0;border-right:1px solid rgba(124,58,237,.10)}
+.rhub-grid > .rhub-tile:only-child .rhub-art svg{inset:auto 0;top:50%;height:auto;transform:translateY(-50%)}
+.rhub-grid > .rhub-tile:only-child .rhub-body{justify-content:center;gap:12px;padding:28px 32px}
+.rhub-grid > .rhub-tile:only-child .rhub-title{font-size:clamp(22px,2.2vw,28px);min-height:0;-webkit-line-clamp:3;line-clamp:3}
+.rhub-grid > .rhub-tile:only-child .rhub-desc{font-size:15.5px;min-height:0;-webkit-line-clamp:4;line-clamp:4}
+@media(max-width:700px){
+ .rhub-grid > .rhub-tile:only-child{flex-direction:column;min-height:0}
+ .rhub-grid > .rhub-tile:only-child .rhub-art{flex:none;height:132px;border-right:0;border-bottom:1px solid rgba(124,58,237,.10)}
+ .rhub-grid > .rhub-tile:only-child .rhub-art svg{inset:0;top:0;height:100%;transform:none}
+ .rhub-grid > .rhub-tile:only-child .rhub-body{padding:16px 18px 18px;gap:8px}
+ .rhub .rhub-grid > .rhub-tile:only-child .rhub-go{display:grid}
+}
+/* equation flashcards block sits on the same white card surface */
+.rhub-group .eqf{background:#fff !important;border:1px solid rgba(124,58,237,.12);border-radius:24px;box-shadow:0 1px 2px rgba(30,20,60,.04),0 10px 30px rgba(40,20,90,.06)}
+.rhub-group .eqf-title{font-family:Outfit,Inter,sans-serif !important}

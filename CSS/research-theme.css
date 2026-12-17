@@ -1,0 +1,223 @@
+/* =========================================================
+   Photographic Research: shared theme for research/*.html
+   Brings the lecture, lab, tool and journal pages into the
+   YegorCreative design system (Outfit + Inter, brand purple,
+   centered gradient headline, soft white cards).
+   Loaded last in <head>, so it overrides each page's inline
+   tokens without touching any of the page logic.
+   ========================================================= */
+
+:root{
+  --yc-accent:#7C3AED;
+  --yc-accent-2:#A855F7;
+  --yc-accent-ink:#5B21B6;
+  --yc-grad:linear-gradient(135deg,#7C3AED 0%,#A855F7 100%);
+  --yc-ink:#111827;
+  --yc-muted:#4B5563;
+  --yc-line:rgba(124,58,237,.14);
+  --yc-card-shadow:0 1px 2px rgba(30,20,60,.04),0 10px 30px rgba(40,20,90,.06);
+
+  /* page tokens used by the lecture and lab pages */
+  --bg:#F7F6FB;
+  --card:#FFFFFF;
+  --ink:#111827;
+  --muted:#4B5563;
+  --line:#E9E4F5;
+  --accent:#7C3AED;
+  --soft:#F3EEFF;
+}
+
+html{background:#F7F6FB}
+body{
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--yc-ink);
+  background:
+    radial-gradient(1100px 520px at 50% -180px,rgba(168,85,247,.13),rgba(168,85,247,0) 70%),
+    radial-gradient(700px 400px at 100% 0,rgba(124,58,237,.06),rgba(124,58,237,0) 70%),
+    #F7F6FB;
+  background-repeat:no-repeat;
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4,.num{font-family:Outfit,Inter,sans-serif}
+h2,h3,h4{color:var(--yc-ink);letter-spacing:-.02em}
+
+/* ---------- Narrow screens: never let a grid child push the page wider ---------- */
+.w{grid-template-columns:minmax(0,1fr)}
+.w *{min-width:0}
+@media (max-width:340px){.w table:not(.tw table){display:block;max-width:100%;overflow-x:auto}.w button,.w b,.w small,.w li,.w .q{overflow-wrap:anywhere}}
+table caption{white-space:normal;overflow-wrap:anywhere}
+
+/* ---------- Page hero: eyebrow + gradient headline + subline ---------- */
+header.intro,
+.w > h1:first-child,
+.w > div:first-child:has(> h1:only-child){
+  text-align:center;
+}
+header.intro{
+  justify-items:center;
+  gap:12px;
+  padding:clamp(20px,4vw,44px) 0 clamp(6px,1.5vw,14px);
+}
+.eyebrow,
+header.intro .eyebrow{
+  font-family:Outfit,Inter,sans-serif;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--yc-accent);
+}
+header.intro h1,
+.w > h1:first-child,
+.w > div:first-child > h1:only-child,
+html .eqf h1.eqf-title{
+  font-family:Outfit,Inter,sans-serif;
+  font-weight:800;
+  font-size:clamp(32px,5.2vw,56px);
+  line-height:1.06;
+  letter-spacing:-.025em;
+  background:var(--yc-grad);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  color:#7C3AED;
+  padding-bottom:.06em;
+  text-wrap:balance;
+}
+.w > h1:first-child,
+.w > div:first-child > h1:only-child{display:block;margin:clamp(20px,4vw,40px) 0 4px}
+header.intro p{
+  max-width:640px;
+  margin:0 auto;
+  color:var(--yc-muted);
+  font-size:clamp(16px,1.6vw,18px);
+  line-height:1.6;
+}
+header.intro p b,header.intro p strong{color:var(--yc-ink)}
+
+/* ---------- Jump chips and lecture prev / next ---------- */
+.toc{justify-content:center}
+.toc a,
+.lnav a{
+  background:rgba(255,255,255,.82);
+  border:1px solid rgba(124,58,237,.28);
+  color:var(--yc-accent-ink);
+  border-radius:999px;
+  box-shadow:0 6px 16px rgba(124,58,237,.06);
+  transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.toc a:hover,
+.lnav a:hover{
+  background:var(--yc-grad);
+  border-color:transparent;
+  color:#fff;
+  transform:translateY(-1px);
+  box-shadow:0 12px 26px rgba(124,58,237,.22);
+}
+.toc a.pk{background:#FFF8E6;border-color:#F3D48A;color:#7A4B00}
+.toc a.pk:hover{background:var(--yc-grad);color:#fff;border-color:transparent}
+
+/* ---------- Cards ---------- */
+.topic,
+.card{
+  background:#fff;
+  border:1px solid var(--yc-line);
+  border-radius:22px;
+  box-shadow:var(--yc-card-shadow);
+}
+.box{border-color:#ECE7F7;border-radius:16px}
+.num{-webkit-text-stroke-color:var(--yc-accent);font-weight:800}
+.formula{border-color:rgba(124,58,237,.55);background:#F7F2FF}
+.trick{border-left-color:var(--yc-accent)}
+.trick b{color:var(--yc-accent-ink)}
+
+/* ---------- Controls ---------- */
+input[type=range],
+input[type=checkbox],
+input[type=radio],
+progress{accent-color:var(--yc-accent)}
+select{
+  border:1px solid rgba(124,58,237,.3);
+  border-radius:10px;
+  background-color:#fff;
+}
+.seg button[aria-pressed="true"],
+.seg button.on,
+.seg button.active{
+  background:var(--yc-grad) !important;
+  border-color:transparent !important;
+  color:#fff !important;
+}
+.btn,
+button.primary,
+.btn-primary{
+  border-radius:999px;
+}
+.tag{background:var(--soft);color:var(--yc-accent-ink)}
+a{color:var(--yc-accent-ink)}
+:focus-visible{outline-color:var(--yc-accent)}
+
+/* ---------- Equation flashcard pages ---------- */
+.eqf{--eqf-bg:transparent;--eqf-accent:#7C3AED;--eqf-c1:#7C3AED;--eqf-c1s:#F3EEFF;--eqf-soft:#F3EEFF;--eqf-line:#E9E4F5;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.eqf-top{flex-direction:column;align-items:center;text-align:center;gap:14px;margin-bottom:28px}
+html .eqf .eqf-intro{margin:0 auto;max-width:56ch;font-size:clamp(15px,1.5vw,17px)}
+.eqf-legend{justify-content:center}
+
+/* ---------- Inside the hub panel (iframe): tighter hero ---------- */
+html.yc-framed body{background:#fff}
+html.yc-framed header.intro{padding-top:8px}
+html.yc-framed header.intro h1,
+html.yc-framed .w > h1:first-child,
+html.yc-framed .w > div:first-child > h1:only-child,
+html.yc-framed .eqf h1.eqf-title{font-size:clamp(26px,3.6vw,40px)}
+
+/* =========================================================
+   Standalone chrome (added by research/back-bar.js)
+   ========================================================= */
+.ycr-bar{
+  position:sticky;top:0;z-index:60;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  box-sizing:border-box;width:100%;min-height:64px;margin:0;
+  padding:8px max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left));
+  background:rgba(255,255,255,.82);
+  -webkit-backdrop-filter:saturate(1.4) blur(18px);backdrop-filter:saturate(1.4) blur(18px);
+  border-bottom:1px solid rgba(124,58,237,.12);
+  font:500 14px/1.2 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+.ycr-bar *{box-sizing:border-box}
+.ycr-left{display:flex;align-items:center;gap:12px;min-width:0}
+.ycr-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--yc-ink);flex:none}
+.ycr-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--yc-grad);box-shadow:0 8px 18px rgba(124,58,237,.28)}
+.ycr-mark img{width:28px;height:28px;display:block}
+.ycr-name{font:700 17px/1 Outfit,Inter,sans-serif;letter-spacing:-.01em}
+.ycr-sep{width:1px;height:22px;background:rgba(17,24,39,.12);flex:none}
+.ycr-back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;color:var(--yc-accent-ink);text-decoration:none;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.ycr-back svg{flex:none;width:18px;height:18px}
+.ycr-back:hover{color:var(--yc-accent)}
+.ycr-cta{
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+  min-height:44px;padding:0 20px;border-radius:999px;
+  background:var(--yc-grad);color:#fff;text-decoration:none;
+  font:600 14px/1 Outfit,Inter,sans-serif;letter-spacing:.01em;
+  box-shadow:0 12px 28px rgba(124,58,237,.24);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.ycr-cta:hover{transform:translateY(-1px);box-shadow:0 16px 34px rgba(124,58,237,.32);color:#fff}
+.ycr-short{display:none}
+.ycr-bar a:focus-visible{outline:3px solid var(--yc-accent);outline-offset:3px;border-radius:12px}
+@media (max-width:640px){
+  .ycr-name,.ycr-sep{display:none}
+  .ycr-long{display:none}
+  .ycr-short{display:inline}
+  .ycr-cta{padding:0 14px;font-size:13px}
+}
+@media (max-width:340px){
+  .ycr-cta{display:none}
+}
+
+/* contact footer injected on standalone pages */
+footer.yc-cf.ycr-foot{margin-top:56px}
+.ycr-foot .yc-cf__social a{display:inline-grid;place-items:center;text-decoration:none}
+.ycr-foot .yc-cf__social .socialMI{display:block}
+.ycr-foot a{text-decoration:none}

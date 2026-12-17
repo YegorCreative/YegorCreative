@@ -73,7 +73,8 @@ button{font:inherit}
 .opt.wrong{border-color:var(--bad);background:var(--badb);color:var(--bad)}
 .fb{font-weight:700;min-height:1.3em;font-size:14px}.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
 @media(prefers-reduced-motion:reduce){.bar div,.cr .t div{transition:none}}
-</style></head><body>
+</style><!-- YC research theme --><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;600;700;800&display=swap"><link rel="stylesheet" href="../CSS/research-theme.css">
+</head><body>
 <div class="w">
 <header class="intro">
 <div class="eyebrow">Photographic Research</div>
@@ -128,7 +129,7 @@ function g(l,c,w){return Math.exp(-Math.pow((l-c)/w,2));}
 var SRC=[
  {id:'tung',n:'Tungsten',s:'3200K · incandescent',dot:'#FFB870',hi:6000,f:function(l){return planck(l,3200);},
   say:'A smooth curve that keeps rising past red. Its peak is far into the infrared, so most of its energy is invisible heat. Only a small slice lands where your eyes are sensitive.'},
- {id:'day',n:'Daylight',s:'about 6500K · sky + sun',dot:'#F2F6FF',hi:1100,f:function(l){return planck(l,6500)*(l<380?Math.max(0,(l-300)/80):1)*(1-0.12*g(l,760,8)-0.1*g(l,687,5)-0.15*g(l,940,25));},
+ {id:'day',n:'Daylight',s:'about 6500K · sky + sun',dot:'#F2F6FF',hi:5000,f:function(l){return planck(l,6500)*(l<380?Math.max(0,(l-300)/80):1)*(1-0.12*g(l,760,8)-0.1*g(l,687,5)-0.15*g(l,940,25));},
   say:'Full and fairly even across the whole visible range, a little stronger in blue. It covers every color, which is why daylight renders colors so well.'},
  {id:'fluor',n:'Fluorescent',s:'about 4000K · cool white',dot:'#E6FFE0',hi:1100,f:function(l){return 0.12*g(l,610,60)+0.08*g(l,480,45)+0.06*g(l,540,50)+0.45*g(l,405,3)+0.9*g(l,436,3)+g(l,546,3)+0.35*g(l,578,3.5)+0.6*g(l,611,4);},
   say:'Tall narrow spikes from mercury gas and phosphors, not heat. The big spike at 546 nm sits right next to the eye’s peak, so it looks bright and wastes little energy, but the gaps between spikes hurt its CRI.'},

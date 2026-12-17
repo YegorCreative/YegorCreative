@@ -23,6 +23,9 @@ var TOOLS=[
   g:'radial-gradient(90% 140% at 0% 100%,#FF7AB6 0%,transparent 55%),radial-gradient(80% 120% at 100% 0%,#8B5CF6 0%,transparent 60%),linear-gradient(120deg,#3B1E7A,#7A2E8E 60%,#C2417A)',
   art:'<svg viewBox="0 0 640 132" preserveAspectRatio="xMidYMid slice"><g opacity=".95"><rect x="150" y="26" width="520" height="80" rx="6" fill="#1B1426" fill-opacity=".55"/>'+(function(){var s='';for(var i=0;i<26;i++)s+='<rect x="'+(158+i*20)+'" y="31" width="10" height="7" rx="2" fill="#fff" fill-opacity=".85"/><rect x="'+(158+i*20)+'" y="94" width="10" height="7" rx="2" fill="#fff" fill-opacity=".85"/>';return s;})()+
   '<rect x="170" y="44" width="92" height="44" rx="4" fill="#FFB86B" fill-opacity=".9"/><rect x="272" y="44" width="92" height="44" rx="4" fill="#7FD1E8" fill-opacity=".9"/><rect x="374" y="44" width="92" height="44" rx="4" fill="#FF7AB6" fill-opacity=".9"/><rect x="476" y="44" width="92" height="44" rx="4" fill="#B9A6FF" fill-opacity=".9"/><rect x="578" y="44" width="92" height="44" rx="4" fill="#F6C453" fill-opacity=".9"/></g></svg>'},
+ {id:'eqx',group:'labs',title:'Equivalent Exposure Meter',desc:'A camera meter simulation: set the scene brightness, lock aperture, shutter or ISO, and watch the camera compensate. Every equivalent exposure, with the depth of field, motion blur and noise trade-offs.',src:'research/equivalent-exposure.html',tag:'Interactive',
+  g:'radial-gradient(80% 140% at 100% 100%,#FDE047 0%,transparent 55%),radial-gradient(70% 120% at 0% 0%,#A78BFA 0%,transparent 55%),linear-gradient(120deg,#0F172A,#3B1E7A 55%,#6D4AD9)',
+  art:'<svg viewBox="0 0 320 132" preserveAspectRatio="xMaxYMid meet"><g transform="translate(120 30)"><line x1="0" y1="40" x2="180" y2="40" stroke="#FFF" stroke-width="2"/>'+(function(){var s='';for(var t=-9;t<=9;t++){var x=90+t*10,m=t%3===0;s+='<line x1="'+x+'" y1="'+(m?26:32)+'" x2="'+x+'" y2="40" stroke="#FFF" stroke-width="'+(m?2.2:1.2)+'"/>';}return s;})()+'<text x="0" y="66" text-anchor="middle" fill="#FFF" style="font:700 12px Inter,sans-serif">−3</text><text x="90" y="66" text-anchor="middle" fill="#FFF" style="font:800 12px Inter,sans-serif">0</text><text x="180" y="66" text-anchor="middle" fill="#FFF" style="font:700 12px Inter,sans-serif">+3</text><path d="M90 44 l-8 13 h16z" fill="#FDE047"/><text x="90" y="8" text-anchor="middle" fill="#FFF" style="font:800 15px Inter,sans-serif">f/16 · 1/125 · ISO 100</text></g></svg>'},
  {id:'sim',group:'labs',title:'Exposure Simulator',desc:'Adjust aperture, shutter speed and ISO and see exposure, depth of field, motion blur and noise change.',src:'research/exposure-simulator.html',tag:'Interactive',
   g:'radial-gradient(80% 120% at 100% 100%,#22D3EE 0%,transparent 55%),linear-gradient(135deg,#1E1B4B,#4338CA 55%,#6D4AD9)',
   art:'<svg viewBox="0 0 320 132" preserveAspectRatio="xMaxYMid meet"><g transform="translate(240 66)"><circle r="46" '+W+' stroke-opacity=".9"/><g '+W+'><path d="M9 -45 L28 -3"/><path d="M40 -22 L4 16"/><path d="M36 30 L-8 28"/><path d="M-12 44 L-26 3"/><path d="M-44 14 L-6 -18"/><path d="M-30 -35 L14 -28"/></g><circle r="14" fill="#fff" fill-opacity=".25"/></g><g '+W+' stroke-opacity=".5"><circle cx="110" cy="66" r="18"/><circle cx="110" cy="66" r="6"/></g></svg>'},
@@ -56,8 +59,45 @@ TOOLS.push(
   g:'radial-gradient(80% 140% at 100% 100%,#A3E635 0%,transparent 55%),radial-gradient(70% 120% at 0% 0%,#38BDF8 0%,transparent 55%),linear-gradient(120deg,#0C4A6E,#0369A1 55%,#6D4AD9)',
   art:'<svg viewBox="0 0 320 132" preserveAspectRatio="xMaxYMid meet"><rect x="230" y="70" width="10" height="44" fill="#7A5230"/><ellipse cx="235" cy="56" rx="34" ry="40" fill="#4ADE80"/><circle cx="178" cy="54" r="14" fill="#fff"/><path d="M156 116 Q156 76 178 74 Q200 76 200 116Z" fill="#fff"/><text x="40" y="84" fill="#fff" style="font:900 30px Inter,sans-serif">f ÷ d</text></svg>'}
 );
-(function(){var O=['lectures','sim','imagelab','lenslab','persp','noise','lab','checker','calc','meter','meter2','density','lum','quality','data','eq2','journals'];
+(function(){var O=['lectures','sim','eqx','imagelab','lenslab','persp','noise','lab','checker','calc','meter','meter2','density','lum','quality','data','eq2','journals'];
  TOOLS.sort(function(a,b){return O.indexOf(a.id)-O.indexOf(b.id);});})();
+/* Art direction 2026: redraw every tile diagram in one brand-purple ink set on a light
+   lab-notebook card (see research-hub.css). Colors that carry meaning stay real:
+   the ColorChecker patches and the light spectra. */
+(function(){
+ var INK='#3B1A78',MAIN='#7C3AED',MID='#A78BFA',SOFT='#C4B5FD',PALE='#E9DFFF';
+ var MAP={
+  '#FFF':INK,'#FFFFFF':INK,
+  '#FDE047':MAIN,'#FFE066':MAIN,'#F6C453':MAIN,'#FDBA74':MAIN,'#FFB86B':MAIN,'#FFB870':MAIN,'#F97316':MAIN,'#5EEAD4':MAIN,
+  '#22D3EE':MID,'#60A5FA':MID,'#38BDF8':MID,'#7FD1E8':SOFT,'#818CF8':MID,'#67E8F9':MID,'#FDE68A':MID,
+  '#F472B6':'#C084FC','#FF7AB6':'#C084FC','#F87171':'#D946EF','#B9A6FF':SOFT,
+  '#34D399':MID,'#4ADE80':SOFT,'#A3E635':SOFT,'#7A5230':'#6D28D9',
+  '#E0473C':SOFT,'#3FA34D':'#8B5CF6','#3F6CC9':'#5B21B6',
+  '#1E3A8A':INK,'#3B1E7A':INK,'#15131C':'#2E1065','#1B1426':'#2E1065','#CBD5E1':PALE
+ };
+ var CHECKER=/^#(735244|C29682|627A9D|576C43|8580B1|67BDAA|D67E2C|505BA6|C15A63|5E3C6C|9DBC40|E0A32E|383D96|469449|AF363C|E7C71F|BB5695|0885A1|F3F3F2|C8C8C8|A0A0A0|7A7A79|555555|343434|1A1A1C)$/i;
+ var SPECTRAL={lab:1,quality:1};
+ function swap(c,id){
+  var u=c.toUpperCase(); if(CHECKER.test(c)) return null;
+  if(SPECTRAL[id]&&u!=='#FFF'&&u!=='#FFFFFF'&&u!=='#FFB870') return null;
+  return MAP[u]||null;
+ }
+ TOOLS.forEach(function(t){
+  if(!t.art) return;
+  var s=t.art;
+  /* solid white rectangles are paper (cards, frames, screens): keep them white with a fine lavender edge */
+  s=s.replace(/<rect\b([^>]*?)fill="#fff"([^>]*?)(\/?)>/gi,function(m,p1,p2,cl){
+   var rest=p1+p2,op=/fill-opacity="([.\d]+)"/.exec(rest);
+   if((op&&parseFloat(op[1])<.85)||/\bopacity="/.test(rest.replace(/fill-opacity/g,''))) return m;
+   return '<rect'+p1+'fill="ycpaper"'+p2+(/stroke=/.test(rest)?'':' stroke="#C9B8F5" stroke-width="1.5"')+cl+'>';});
+  s=s.replace(/(fill|stroke|stop-color)="(#[0-9A-Fa-f]{3,6})"/g,function(m,a,c){
+   var n=swap(c,t.id); return n?a+'="'+n+'"':m;});
+  s=s.replace(/fill="ycpaper"/g,'fill="#FFFFFF"');
+  if(t.id==='calc') s=s.replace(/(<text[^>]*?)fill="#7C3AED"([^>]*>227<)/,'$1fill="#E9DFFF"$2');
+  if(t.id==='lab') s=s.replace('fill="url(#rhubSpec)" fill-opacity=".9"','fill="url(#rhubSpec)" fill-opacity=".38"');
+  t.art=s;
+ });
+})();
 var grids={
  notes:document.getElementById('rhub-grid-notes'),
  labs:document.getElementById('rhub-grid-labs'),

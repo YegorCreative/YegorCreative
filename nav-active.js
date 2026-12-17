@@ -13,7 +13,8 @@
     'pricing.html': true,
     'contact.html': true,
     'photographic-research.html': true,
-    'christmas.html': true
+    'christmas.html': true,
+    'about.html': true
   };
 
   const fileFromPath = (pathname) => {

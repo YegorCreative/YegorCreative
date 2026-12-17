@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oct 19 · Lens types · Lecture Notes</title>
 <link rel="stylesheet" href="lectures.css">
+<!-- YC research theme --><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;600;700;800&display=swap"><link rel="stylesheet" href="../CSS/research-theme.css">
 </head><body>
 <div class="w">
 <header class="intro">
@@ -20,7 +21,7 @@
 <div class="three"><label>Sensor width (mm)<input type="number" id="cw" value="17.3" step="any" min="1" class="inp"></label><label>Sensor height (mm)<input type="number" id="ch" value="13" step="any" min="1" class="inp"></label><label>Lens focal length (mm)<input type="number" id="cf" value="50" step="any" min="1" class="inp"></label></div>
 <ol class="steps" id="csteps"></ol>
 <div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn" data-s="36,24">Full frame</button><button type="button" class="btn" data-s="23.5,15.6">APS-C (Nikon/Sony)</button><button type="button" class="btn" data-s="22.3,14.9">APS-C (Canon)</button><button type="button" class="btn" data-s="17.3,13">Four Thirds</button></div></div>
-<div class="tw"><table><thead><tr><th>Full frame</th><th>Same view on 1.6×</th><th>Same view on 2× (MFT)</th><th>Angle</th></tr></thead><tbody><tr><td>20 mm</td><td>13 mm</td><td>10 mm</td><td>94°</td></tr><tr><td>50 mm</td><td>31 mm</td><td>25 mm</td><td>47°</td></tr><tr><td>100 mm</td><td>62 mm</td><td>50 mm</td><td>24°</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>Full frame</th><th>Same view on 1.6×</th><th>Same view on 2× (MFT)</th><th>Angle</th></tr></thead><tbody><tr><td>20 mm</td><td>13 mm</td><td>10 mm</td><td>94°</td></tr><tr><td>50 mm</td><td>31 mm</td><td>25 mm</td><td>47°</td></tr><tr><td>100 mm</td><td>62.5 mm</td><td>50 mm</td><td>24°</td></tr></tbody></table></div>
 <div class="check" data-q="n1"></div>
 </section>
 
@@ -28,11 +29,11 @@
 <div class="th"><span class="num">02</span><div><h2 id="nh2">Full-frame lens vs crop lens</h2><p>Will the image circle cover the sensor?</p></div></div>
 <svg class="v" viewBox="0 0 440 200" role="img" aria-label="Four cases of lens image circles on full-frame and crop sensors">
 <g font-size="11" text-anchor="middle" fill="#15131C">
-<g transform="translate(60 60)"><circle r="52" fill="#6D4AD9" fill-opacity=".12" stroke="#6D4AD9" stroke-width="2"/><rect x="-43" y="-29" width="86" height="58" fill="#D9822B" fill-opacity=".8"/><text y="74">FF lens · FF sensor ✅</text></g>
-<g transform="translate(170 60)"><circle r="52" fill="#6D4AD9" fill-opacity=".12" stroke="#6D4AD9" stroke-width="2"/><rect x="-28" y="-19" width="56" height="38" fill="#D9822B" fill-opacity=".8"/><text y="74">FF lens · crop sensor ✅</text></g>
-<g transform="translate(280 60)"><rect x="-43" y="-29" width="86" height="58" fill="#D9822B" fill-opacity=".8"/><circle r="34" fill="none" stroke="#C0392B" stroke-width="2.5"/><text y="74" fill="#C0392B" font-weight="800">crop lens · FF sensor ❌</text></g>
-<g transform="translate(385 60)"><circle r="34" fill="#6D4AD9" fill-opacity=".12" stroke="#6D4AD9" stroke-width="2"/><rect x="-28" y="-19" width="56" height="38" fill="#D9822B" fill-opacity=".8"/><text y="74">crop lens · crop ✅</text></g></g>
-<text x="220" y="170" text-anchor="middle" font-size="12" fill="#5E5A6B">circle = what the lens projects · orange = sensor</text></svg>
+<g transform="translate(60 60)"><circle r="52" fill="#6D4AD9" fill-opacity=".12" stroke="#6D4AD9" stroke-width="2"/><rect x="-43" y="-29" width="86" height="58" fill="#D9822B" fill-opacity=".8"/><text y="72">FF lens<tspan x="0" dy="14">FF sensor ✅</tspan></text></g>
+<g transform="translate(170 60)"><circle r="52" fill="#6D4AD9" fill-opacity=".12" stroke="#6D4AD9" stroke-width="2"/><rect x="-28" y="-19" width="56" height="38" fill="#D9822B" fill-opacity=".8"/><text y="72">FF lens<tspan x="0" dy="14">crop sensor ✅</tspan></text></g>
+<g transform="translate(280 60)"><rect x="-43" y="-29" width="86" height="58" fill="#D9822B" fill-opacity=".8"/><circle r="34" fill="none" stroke="#C0392B" stroke-width="2.5"/><text y="72" fill="#C0392B" font-weight="800">crop lens<tspan x="0" dy="14">FF sensor ❌</tspan></text></g>
+<g transform="translate(385 60)"><circle r="34" fill="#6D4AD9" fill-opacity=".12" stroke="#6D4AD9" stroke-width="2"/><rect x="-28" y="-19" width="56" height="38" fill="#D9822B" fill-opacity=".8"/><text y="72">crop lens<tspan x="0" dy="14">crop sensor ✅</tspan></text></g></g>
+<text x="220" y="184" text-anchor="middle" font-size="12" fill="#5E5A6B">circle = what the lens projects · orange = sensor</text></svg>
 <ul class="clean"><li>A <b>full-frame lens works on a crop body</b> (same mount or with an adapter), and it acts longer: a 50 mm on a 2× body looks like <b>100 mm</b>.</li><li>A <b>crop lens on a full-frame body ❌</b>: its image circle is too small, so the corners go dark. Upgrade to full frame later and you have to <b>rebuy your lenses</b>.</li><li>Her advice: <i>"If you buy cheap, you buy twice."</i> Borrow good gear from the cage.</li></ul>
 <div class="check" data-q="n2"></div>
 </section>
@@ -119,7 +120,7 @@
 <div class="three" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
 <div class="box"><h3>Tilt-shift (perspective control)</h3><p>Shifts up and down or side to side to <b>prevent converging lines</b> (tall buildings leaning in). It's like a small piece of a 4×5 camera's movements, great for <b>architecture and real estate</b>. It can also fake "miniature" scenes in camera.</p></div>
 <div class="box"><h3>Catadioptric (mirror, folded optics)</h3><p>Curved <b>mirrors</b> plus glass fold the light path, so you get a <b>long focal length in a short, light lens</b> (like telescopes). Drawbacks: usually <b>one fixed f-stop</b> (no depth-of-field control), the f-number ignores the light lost to the center mirror, so metering can be off, and you may need ND filters.</p></div>
-<div class="box"><h3>Soft focus (portrait)</h3><p>Made by <b>under-correcting spherical aberration</b>. The softness is only around the <b>edges</b>; the <b>center stays sharp</b>. The effect shrinks as you <b>stop down</b>. It's <b>not</b> the same as defocusing (that's just blur).</p></div>
+<div class="box"><h3>Soft focus (portrait)</h3><p>Made by <b>under-correcting spherical aberration</b>. The softness is a glow around the <b>edges of bright details</b>; the <b>sharp core of each detail stays</b>. The effect shrinks as you <b>stop down</b>. It's <b>not</b> the same as defocusing (that's just blur).</p></div>
 </div>
 <div class="trick"><span>👁️</span><span>Portraits: <b>the eyes must be sharp.</b> The rest can fall off.</span></div>
 <div class="box"><h3>Tilt-shift: fix converging lines</h3>

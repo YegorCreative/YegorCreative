@@ -40,14 +40,14 @@ var CARDS=[
  steps:["0.9 ND ÷ 0.3","= 3 stops lost"],given:"You have a 0.9 ND filter",
  trick:"Why 0.3? 1 stop = half the light → opacity 2 → log(2) = <b>0.3</b>. An ND filter REMOVES light.",
  q:"You lost 4 stops. What ND filter was used?",a:"4 × 0.3 = 1.2 ND"},
-{g:"l",ic:"inv",name:"Inverse Square Law",formula:"E = I / d²",
+{g:"l",ic:"inv",name:"Inverse Square Law",formula:"E = I / d²\nE₂ = E₁ × (d₁ / d₂)²",
  what:"Light gets dimmer FAST as you move away: it drops by the distance squared. Only works with a POINT source (bare bulb, flash), not a broad source (softbox, window).",
  parts:["<b>E</b> = illuminance, the light reaching the subject (lux)","<b>I</b> = intensity of the source","<b>d</b> = distance (count how many times farther: 2×, 3×)"],
  table:[["Distance","Light you get"],["1×","all of it"],["2×","1/4"],["3×","1/9"],["4×","1/16"]],
- steps:["E = I / d²","E = 85 lux / 2²","E = 85 lux / 4 = 21.25 lux"],given:"85 lux at 15 ft. What about 30 ft? (2× farther)",
- note:"45 ft is 3× farther: E = 85 lux / 3² = 85 / 9 ≈ 9.44 lux. Always include units.",
+ steps:["E₂ = E₁ × (d₁ / d₂)²","E₂ = 85 lux × (15 ft / 30 ft)² = 85 lux × (1/2)²","E₂ = 85 lux / 4 = 21.25 lux"],given:"85 lux at 15 ft. What about 30 ft? (2× farther)",
+ note:"45 ft is 3× farther: E₂ = 85 lux × (15 ft / 45 ft)² = 85 / 3² = 85 / 9 ≈ 9.44 lux. Always include units.",
  trick:"Double the distance = <b>one quarter</b> of the light. \"Point to the law\": point source only.",
- q:"100 lux at 10 ft. What about 30 ft?",a:"3× farther → 100 / 3² = 100 / 9 ≈ 11.11 lux"},
+ q:"100 lux at 10 ft. What about 30 ft?",a:"3× farther → 100 lux × (1/3)² = 100 / 9 ≈ 11.11 lux"},
 {g:"l",ic:"mired",name:"Mired Scale",formula:"(1 / color temperature) × 10⁶",
  what:"Another way to write color temperature, used to pick color-correction gels. 10⁶ = 1,000,000, so it's really 1,000,000 ÷ Kelvin.",
  parts:["Divide first, then multiply by a million","Higher Kelvin → LOWER mired"],
@@ -62,12 +62,12 @@ var CARDS=[
  note:"Full stops: f/1.4, 2, 2.8, 4, 5.6, 8, 11, 16, 22, 32",
  trick:"\"<b>Lens ÷ hole.</b>\" f/1.4 = more light, shallow · f/32 = less light, deep.",
  q:"50 mm lens, 25 mm aperture. What's the f-number?",a:"50 / 25 = f/2"},
-{g:"c",ic:"lum",name:"Luminance Ratio",formula:"highlight EV − shadow EV",
+{g:"c",ic:"lum",name:"Luminance Ratio",formula:"ratio = 2^(highlight EV − shadow EV) : 1\n(stops = highlight EV − shadow EV)",
  what:"The stop range of a scene: how many stops brighter the highlights are than the shadows. Just subtract the two meter readings.",
  parts:["<b>EV</b> = exposure value, a meter reading","Highlights = brightest part, shadows = darkest part"],
- steps:["Stop range = 8 − 4","= 4 stops"],given:"Highlights EV 8, shadows EV 4",
+ steps:["Stop range = 8 − 4 = 4 stops","Ratio = 2⁴ : 1","= 16 : 1"],given:"Highlights EV 8, shadows EV 4",
  trick:"<b>Bright minus dark</b> = stops.",
- q:"Highlights EV 11, shadows EV 6. What's the stop range?",a:"11 − 6 = 5 stops"}
+ q:"Highlights EV 11, shadows EV 6. What's the luminance ratio?",a:"11 − 6 = 5 stops → 2⁵ : 1 = 32 : 1"}
 ];
 
 var LT='#F6C453';

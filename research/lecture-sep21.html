@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sep 21 · Digital sensors · Lecture Notes</title>
 <link rel="stylesheet" href="lectures.css">
+<!-- YC research theme --><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;600;700;800&display=swap"><link rel="stylesheet" href="../CSS/research-theme.css">
 </head><body>
 <div class="w">
 <header class="intro">
@@ -67,7 +68,7 @@
 <div class="th"><span class="num">05</span><div><h2 id="dh5">CCD vs CMOS</h2><p>Two ways to build a sensor (plus Foveon X3)</p></div></div>
 <div class="tw"><table class="cmp"><thead><tr><th></th><th>CCD<br><span class="note">Charge-Coupled Device</span></th><th>CMOS<br><span class="note">Complementary Metal-Oxide Semiconductor</span></th></tr></thead><tbody>
 <tr><td>Invented</td><td><b>1969</b>, Willard Boyle &amp; George Smith, AT&amp;T Bell Labs (Nobel Prize 2009)</td><td><b>1963</b>, Frank Wanlass, Fairchild (patented 1967), before CCD</td></tr>
-<tr><td>Readout</td><td><b>Shift register</b>: rows shift down and are read one pixel at a time, like a conveyor belt → <b>slow</b></td><td><b>A/D converter at every photosite</b> → instant readout</td></tr>
+<tr><td>Readout</td><td><b>Shift register</b>: rows shift down and are read one pixel at a time, like a conveyor belt → <b>slow</b></td><td><b>Amplifier at every photosite</b>, with the A/D converters usually shared one per column → fast readout</td></tr>
 <tr><td>Power</td><td>High</td><td>Low (up to <b>100× less</b>) → better battery life</td></tr>
 <tr><td>Cost</td><td>Higher</td><td>Lower</td></tr>
 <tr><td>Quality</td><td>High uniformity, low fixed-pattern noise, excellent dynamic range (~10⁵ electrons/pixel), linear (scientific)</td><td>Early versions had <b>large fixed-pattern noise</b>; now matches CCD. Needs more calibration</td></tr>
@@ -76,17 +77,17 @@
 <tr><td>Used in</td><td>Early low-end point-and-shoots, high-end digital backs (<b>Phase One, Leaf, Hasselblad</b>), astronomy</td><td>Almost every camera today, including pro DSLRs and mirrorless</td></tr>
 </tbody></table></div>
 <div class="box"><h3>Quantum efficiency: how much light becomes signal</h3><div class="qe" id="qe"></div><p class="note">That's why <b>astronomers</b> adopted CCDs so fast.</p></div>
-<p class="note">Fun facts: 1970 = the first digital image (the photoelectric effect). 1974: Fairchild's first 2-D device was only 100 × 100 pixels. Sensors are made on silicon <b>wafers</b> in clean rooms; one piece of lint ruins one.</p>
+<p class="note">Fun facts: <b>1957</b> = the first digital image, a scan of a baby photo made by <b>Russell Kirsch</b> at NBS (now NIST). Don't mix it up with the <b>photoelectric effect</b>, seen by Hertz in <b>1887</b> and explained by Einstein in <b>1905</b>. <b>1969</b> = the CCD, invented by Boyle and Smith. 1974: Fairchild's first 2-D device was only 100 × 100 pixels. Sensors are made on silicon <b>wafers</b> in clean rooms; one piece of lint ruins one.</p>
 <div class="box"><h3>Readout race: CCD conveyor belt vs CMOS</h3>
 <div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn" id="rdccd">▶ Read out CCD</button><button type="button" class="btn" id="rdcmos">▶ Read out CMOS</button><button type="button" class="btn" id="rdreset">Reset</button></div>
 <canvas id="readout" width="560" height="250" aria-label="Animated readout: CCD shifts rows down and reads one pixel at a time; CMOS reads every photosite at once"></canvas>
 <p class="cap" id="rdcap">Each square is one photosite's charge. Press a button.</p></div>
 <div class="box"><h3>Why CMOS needs microlenses</h3>
-<svg class="v" viewBox="0 0 440 200" role="img" aria-label="Without a microlens, light hitting the circuitry is lost; with a microlens, it is bent into the light-sensitive area">
+<svg class="v" viewBox="0 0 440 212" role="img" aria-label="Without a microlens, light hitting the circuitry is lost; with a microlens, it is bent into the light-sensitive area">
 <g font-size="12" text-anchor="middle">
 <g transform="translate(0 0)"><text x="110" y="16" font-weight="800">Without microlens</text>
 <rect x="40" y="130" width="140" height="40" fill="#E2DEEE"/><rect x="40" y="130" width="40" height="40" fill="#9A95A8"/><rect x="140" y="130" width="40" height="40" fill="#9A95A8"/><rect x="80" y="130" width="60" height="40" fill="#F6C453"/>
-<text x="60" y="190" font-size="10">circuitry</text><text x="110" y="190" font-size="10">light-sensitive</text>
+<text x="60" y="186" font-size="10">circuitry</text><text x="160" y="186" font-size="10">circuitry</text><text x="110" y="202" font-size="10">light-sensitive</text>
 <g stroke="#E0A21E" stroke-width="2.5"><path d="M55 30 V128"/><path d="M85 30 V128"/><path d="M110 30 V128"/><path d="M135 30 V128"/><path d="M165 30 V128"/></g>
 <g fill="#C0392B" font-size="16" font-weight="900"><text x="55" y="124">✕</text><text x="165" y="124">✕</text></g></g>
 <g transform="translate(220 0)"><text x="110" y="16" font-weight="800">With microlens</text>
@@ -94,13 +95,13 @@
 <path d="M40 100 Q110 50 180 100 Z" fill="#6D4AD9" fill-opacity=".25" stroke="#6D4AD9" stroke-width="2"/>
 <g stroke="#E0A21E" stroke-width="2.5" fill="none"><path d="M55 30 V88 L95 128"/><path d="M85 30 V76 L102 128"/><path d="M110 30 V128"/><path d="M135 30 V76 L118 128"/><path d="M165 30 V88 L125 128"/></g>
 <text x="110" y="190" font-size="10" fill="#1F8A70" font-weight="800">all light collected ✓</text></g></g></svg>
-<p class="cap">CMOS puts an A/D converter at each photosite, and that circuitry takes up space. A tiny lens on top funnels the light into the sensitive part.</p></div>
+<p class="cap">CMOS puts an amplifier at each photosite (and usually shares A/D converters one per column), and that circuitry takes up space. A tiny lens on top funnels the light into the sensitive part.</p></div>
 <div class="check" data-q="d5"></div>
 </section>
 
 <section class="topic" id="d6" aria-labelledby="dh6">
 <div class="th"><span class="num">06</span><div><h2 id="dh6">The Bayer pattern: where it came from</h2><p>Kodak, 1976</p></div></div>
-<ul class="clean"><li>Invented by <b>Bryce Bayer</b> of <b>Kodak</b> (patent <b>1976</b>). Say "BUY-er", not "bear".</li><li>A <b>color filter array (CFA)</b> of red, green and blue filters over the photosites, with <b>twice as many green</b> to match the eye's sensitivity.</li><li>Won an <b>Emmy</b> in <b>2001</b> (National Academy of Television Arts and Sciences).</li><li>Each filter throws away about 2/3 of the light, so <b>2/3 of every color image is made-up data</b> → demosaicing (see the Sep 28 tab).</li></ul>
+<ul class="clean"><li>Invented by <b>Bryce Bayer</b> of <b>Kodak</b> (patent <b>1976</b>). Say "BUY-er", not "bear".</li><li>A <b>color filter array (CFA)</b> of red, green and blue filters over the photosites, with <b>twice as many green</b> to match the eye's sensitivity.</li><li>Bayer later received the Royal Photographic Society's <b>Progress Medal</b> (<b>2009</b>) and the first SMPTE Camera Origination and Imaging Medal (<b>2012</b>).</li><li>Each filter throws away about 2/3 of the light, so <b>2/3 of every color image is made-up data</b> → demosaicing (see the Sep 28 tab).</li></ul>
 <div class="beyond"><b>Kodak story</b>Kodak led early digital imaging but held onto film (about 800% markup). Its sensor division even made Leica's sensors.</div>
 <div class="check" data-q="d6"></div>
 </section>
@@ -110,6 +111,6 @@
 <nav class="lnav" aria-label="Lectures"><a href="lecture-sep18.html">← Sep 18</a><a href="lectures.html">All lectures</a><a href="lecture-sep28.html">Sep 28 →</a></nav>
 <p class="note" style="text-align:center">Notes rewritten in my own words from PHPS-106 lectures, for study use.</p>
 </div>
-<script src="lectures.js"></script>
+<script src="lectures.js?v=audit1216"></script>
 <script src="back-bar.js" data-back="lectures.html" data-label="Lecture Notes" defer></script>
 </body></html>
