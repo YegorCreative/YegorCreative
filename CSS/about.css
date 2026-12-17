@@ -266,3 +266,7 @@ body .ab-idea .ab-idea__title em{background:none;-webkit-text-fill-color:current
 .about-page .ab-idea .ab-idea__btn.ab-btn--primary{background:linear-gradient(135deg,#7c3aed,#6d28d9);color:#fff !important;box-shadow:0 10px 24px -12px rgba(109,40,217,.7)}
 .about-page .ab-idea .ab-idea__btn.ab-btn--primary:hover{box-shadow:0 14px 28px -12px rgba(109,40,217,.8)}
 .about-page .ab-idea .ab-idea__btn:focus-visible{outline:3px solid #a78bfa;outline-offset:3px}
+
+/* Drop cap: only the I is enlarged (the ::first-letter rule also grabbed the apostrophe). */
+.ab-story__first::first-letter{float:none;margin:0;font:inherit;color:inherit}
+.ab-dropcap{float:left;margin:.08em .12em 0 0;font-family:'Outfit',sans-serif;font-weight:700;font-size:3.6em;line-height:.82;color:#7c3aed}
