@@ -1,0 +1,95 @@
+{
+  "slug": "care-a-lot-pet-grooming",
+  "name": "Care A Lot Pet Grooming",
+  "logoText": "Care A Lot Pet Grooming",
+  "category": "Pet Groomer",
+  "schemaType": "LocalBusiness",
+  "preset": "pet-care",
+  "heroStyle": "split",
+  "palette": {
+    "primary": "#0F5C6E",
+    "accent": "#E08E45",
+    "heroBg": "#0D3B46"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "67 Stonewood Ave, Rochester, NY 14612",
+  "addressParts": {
+    "street": "67 Stonewood Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14612"
+  },
+  "mapQuery": "67 Stonewood Ave, Rochester, NY 14612",
+  "phone": "(585) 865-3425",
+  "phoneHref": "tel:+15858653425",
+  "socialLink": "https://www.facebook.com/Care-A-Lot-Pet-Grooming-116198998441935/",
+  "socialLabel": "Facebook Page",
+  "rating": "4.8",
+  "reviewCount": 240,
+  "hoursVerified": false,
+  "bookingLabel": "Request Grooming",
+  "formHeading": "Request a Grooming Appointment",
+  "tagline": "Gentle, attentive pet grooming that Rochester families trust.",
+  "heroSubtitle": "Rated 4.8 stars across 240 Google reviews, Care A Lot Pet Grooming on Stonewood Ave keeps your dogs clean, comfortable, and looking their best.",
+  "servicesHeading": "Grooming Services",
+  "servicesIntro": "Thoughtful, patient grooming care tailored to your pet's coat, breed, and comfort level.",
+  "services": [
+    {
+      "title": "Full-Service Grooming",
+      "desc": "Bath, blow-dry, breed-appropriate haircut, nail trim, and ear cleaning."
+    },
+    {
+      "title": "Bath & Brush Refresh",
+      "desc": "Gentle shampoo, conditioning rinse, thorough brush-out, and tidy trim."
+    },
+    {
+      "title": "Puppy's First Groom",
+      "desc": "Calm, positive introduction to bathing, drying, and trimming for young pups."
+    },
+    {
+      "title": "Nail Trimming & Paw Care",
+      "desc": "Careful nail trims and paw pad tidying to keep walks comfortable."
+    },
+    {
+      "title": "De-Shedding Treatments",
+      "desc": "Undercoat care to reduce shedding and keep coats soft and healthy."
+    },
+    {
+      "title": "Sanitary & Face Tidy",
+      "desc": "Quick touch-ups around the eyes, face, and sanitary areas between full grooms."
+    }
+  ],
+  "aboutHeading": "Kind Hands & Clean Coats in Greece & Rochester",
+  "aboutParagraphs": [
+    "Located at 67 Stonewood Ave in Rochester, Care A Lot Pet Grooming focuses on patient, loving care so every dog leaves happy, fresh, and well-groomed.",
+    "Pet owners across Greece, Irondequoit, and Rochester recommend us to friends and family — reflected in our 4.8-star Google rating from 240 reviews."
+  ],
+  "highlights": [
+    "4.8 ★ rating across 240 local Google reviews",
+    "Patient, gentle handling for nervous and senior pets",
+    "Convenient Stonewood Ave location serving Greece & Irondequoit",
+    "Call (585) 865-3425 to check appointment openings"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Wonderful With Dogs",
+      "summary": "Pet parents praise the groomers for being gentle and excellent with their dogs."
+    },
+    {
+      "title": "Strong Local Referrals",
+      "summary": "Longtime customers across Greece and Irondequoit regularly recommend the shop to neighbors."
+    },
+    {
+      "title": "Consistent Results",
+      "summary": "240 Google reviews at 4.8 stars reflect dependable care visit after visit."
+    }
+  ],
+  "photos": {
+    "hero": "pet-1",
+    "secondary": "pet-2",
+    "altHero": "Pet groomer gently washing a dog",
+    "altSecondary": "Close-up of a dog enjoying a warm bath"
+  },
+  "metaDescription": "Care A Lot Pet Grooming at 67 Stonewood Ave, Rochester, NY. 4.8-star dog grooming trusted across Greece & Irondequoit. Call (585) 865-3425."
+}

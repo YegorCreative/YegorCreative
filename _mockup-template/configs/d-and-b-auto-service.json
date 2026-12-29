@@ -1,0 +1,128 @@
+{
+  "slug": "d-and-b-auto-service",
+  "name": "D & B Auto Service",
+  "logoText": "D & B Auto Service",
+  "category": "Auto Repair",
+  "schemaType": "AutoRepair",
+  "preset": "auto-shop",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#0F2942",
+    "accent": "#D95D24",
+    "heroBg": "#0A1929"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "90 Mt Hope Ave, Rochester, NY 14620",
+  "addressParts": {
+    "street": "90 Mt Hope Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14620"
+  },
+  "mapQuery": "90 Mt Hope Ave, Rochester, NY 14620",
+  "phone": "(585) 454-0570",
+  "phoneHref": "tel:+15854540570",
+  "rating": "4.9",
+  "reviewCount": 177,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Fri 8 AM – 5:30 PM",
+  "hoursSummary": "Mon–Fri 8:00 AM – 5:30 PM · Closed Sat & Sun",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "8:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "8:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "8:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "8:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "8:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "Closed"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Fr 08:00-17:30"
+  ],
+  "bookingLabel": "Schedule Service",
+  "formHeading": "Request a Repair Estimate",
+  "tagline": "Honest, reliable auto repair on Mt Hope Avenue.",
+  "heroSubtitle": "Rated 4.9 stars across 177 Google reviews, D & B Auto Service keeps Rochester drivers safely on the road with straightforward diagnostics and fair pricing.",
+  "servicesHeading": "Auto Repair & Maintenance",
+  "servicesIntro": "From routine oil changes to full mechanical repairs, we explain what your vehicle needs and never push unnecessary work.",
+  "services": [
+    {
+      "title": "Oil Changes & Preventive Maintenance",
+      "desc": "Routine oil, filter, and fluid service to extend engine life."
+    },
+    {
+      "title": "Tune-Ups & Engine Diagnostics",
+      "desc": "Accurate check-engine diagnostics and performance tune-ups."
+    },
+    {
+      "title": "Brake Service & Repair",
+      "desc": "Pads, rotors, calipers, and brake line inspections for safe stopping."
+    },
+    {
+      "title": "Suspension & Steering",
+      "desc": "Shocks, struts, ball joints, and alignment-related repairs."
+    },
+    {
+      "title": "Battery, Starter & Alternator",
+      "desc": "Electrical testing and replacement so your car starts reliably in Rochester winters."
+    },
+    {
+      "title": "General Mechanical Repairs",
+      "desc": "Belts, hoses, cooling systems, exhaust, and everyday wear-and-tear repairs."
+    }
+  ],
+  "aboutHeading": "Built on Integrity & Expertise",
+  "aboutParagraphs": [
+    "Located at 90 Mt Hope Ave near Comfort Street, D & B Auto Service is a neighborhood auto shop known for honest advice and skilled workmanship.",
+    "Drivers across the South Wedge and Greater Rochester trust us with their everyday vehicles — earning a 4.9-star Google rating from 177 reviews."
+  ],
+  "highlights": [
+    "4.9 ★ Google rating from 177 local drivers",
+    "Straightforward, honest repair recommendations",
+    "Convenient Mt Hope Ave location near South Wedge",
+    "Open Mon–Fri 8:00 AM – 5:30 PM"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Honest & Fair",
+      "summary": "Customers praise Bruce and Dave for integrity and never letting drivers spend money on repairs they don't need."
+    },
+    {
+      "title": "Dependable Expertise",
+      "summary": "Reviewers highlight knowledgeable diagnostics and repairs done right the first time."
+    },
+    {
+      "title": "Friendly Customer Care",
+      "summary": "Drivers appreciate clear communication and fair local pricing."
+    }
+  ],
+  "photos": {
+    "hero": "auto-1",
+    "secondary": "auto-2",
+    "altHero": "Experienced auto mechanic working on a vehicle",
+    "altSecondary": "Mechanic performing careful engine service"
+  },
+  "metaDescription": "D & B Auto Service at 90 Mt Hope Ave, Rochester, NY. 4.9-star honest auto repair for oil changes, tune-ups, brakes & maintenance. Call (585) 454-0570."
+}

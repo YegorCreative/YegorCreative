@@ -1,0 +1,117 @@
+{
+  "slug": "ty-ty-nails",
+  "name": "Ty Ty Nails",
+  "logoText": "Ty Ty Nails",
+  "category": "Nail & Beauty Salon",
+  "schemaType": "NailSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#6D2E46",
+    "accent": "#D4A373",
+    "heroBg": "#29111B"
+  },
+  "area": "Henrietta",
+  "isResidential": false,
+  "address": "2545 E Henrietta Rd, Rochester, NY 14623",
+  "addressParts": {
+    "street": "2545 E Henrietta Rd",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14623"
+  },
+  "mapQuery": "2545 E Henrietta Rd, Rochester, NY 14623",
+  "phone": "(585) 359-1890",
+  "phoneHref": "tel:+15853591890",
+  "socialLink": "https://www.facebook.com/tytynails0/",
+  "socialLabel": "Facebook (@tytynails0)",
+  "rating": "4.3",
+  "reviewCount": 150,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Sat 9:30 AM – 7 PM",
+  "hoursSummary": "Mon–Sat 9:30 AM – 7:00 PM · Closed Sunday",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "9:30 AM – 7:00 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "9:30 AM – 7:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "9:30 AM – 7:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "9:30 AM – 7:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "9:30 AM – 7:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "9:30 AM – 7:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Sa 09:30-19:00"
+  ],
+  "bookingLabel": "Request Appointment",
+  "formHeading": "Book Nails or Waxing",
+  "tagline": "Nails, pedicures, beauty, and waxing on East Henrietta Road.",
+  "heroSubtitle": "Open six days a week in Henrietta, Ty Ty Nails offers full nail care, relaxing pedicures, and waxing services backed by 150 Google reviews.",
+  "servicesHeading": "Nail, Beauty & Waxing Services",
+  "servicesIntro": "Everything you need for polished hands, feet, and quick beauty upkeep in one stop.",
+  "services": [
+    {
+      "title": "Manicures & Gel Polish",
+      "desc": "Classic and gel manicures with neat cuticle care and glossy color."
+    },
+    {
+      "title": "Spa Pedicures",
+      "desc": "Refreshing foot soak, callus care, massage, and lasting polish."
+    },
+    {
+      "title": "Acrylic & Dip Powder Sets",
+      "desc": "Durable full sets, fills, and custom nail lengths."
+    },
+    {
+      "title": "Eyebrow & Facial Waxing",
+      "desc": "Gentle, precise brow shaping and facial waxing services."
+    },
+    {
+      "title": "Body Waxing",
+      "desc": "Clean, efficient waxing care in a private setting."
+    },
+    {
+      "title": "Nail Repairs & Designs",
+      "desc": "Quick fixes, French tips, and seasonal accent designs."
+    }
+  ],
+  "aboutHeading": "Full-Service Nail & Beauty Care in Henrietta",
+  "aboutParagraphs": [
+    "Located at 2545 E Henrietta Rd, Ty Ty Nails serves Henrietta and Rochester guests with manicures, pedicures, nail enhancements, and waxing six days a week.",
+    "With 150 Google reviews and convenient Monday–Saturday hours from 9:30 AM to 7:00 PM, it's easy to fit self-care into your week."
+  ],
+  "highlights": [
+    "150 Google reviews in Henrietta (4.3 ★ rating)",
+    "Nail care, spa pedicures, and waxing all in one salon",
+    "Open Mon–Sat 9:30 AM – 7:00 PM",
+    "Easy parking on East Henrietta Road"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "nails-3",
+    "secondary": "nails-4",
+    "altHero": "Woman enjoying professional nail care at a beauty salon",
+    "altSecondary": "Close-up of manicure detailing"
+  },
+  "metaDescription": "Ty Ty Nails at 2545 E Henrietta Rd, Rochester (Henrietta), NY. Nail salon, pedicures & waxing open Mon–Sat 9:30 AM–7 PM. Call (585) 359-1890."
+}

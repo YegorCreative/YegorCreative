@@ -1,0 +1,80 @@
+{
+  "slug": "fast-finish",
+  "name": "Fast Finish",
+  "logoText": "Fast Finish",
+  "category": "Contractor & Handyman",
+  "schemaType": "HomeAndConstructionBusiness",
+  "preset": "home-contractor",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#263238",
+    "accent": "#D97706",
+    "heroBg": "#141C20"
+  },
+  "area": "Henrietta",
+  "isResidential": false,
+  "address": "337 Middle Rd, Henrietta, NY 14467",
+  "addressParts": {
+    "street": "337 Middle Rd",
+    "city": "Henrietta",
+    "state": "NY",
+    "zip": "14467"
+  },
+  "mapQuery": "337 Middle Rd, Henrietta, NY 14467",
+  "phone": "(585) 417-0508",
+  "phoneHref": "tel:+15854170508",
+  "rating": "5.0",
+  "reviewCount": 22,
+  "hoursVerified": false,
+  "bookingLabel": "Request a Quote",
+  "formHeading": "Tell Us About Your Project",
+  "tagline": "5.0-star drywall, flooring, painting, remodeling, and home repairs in Henrietta.",
+  "heroSubtitle": "Fast Finish handles the projects on your home to-do list with clean craftsmanship — earning a perfect 5.0-star rating across 22 Google reviews.",
+  "servicesHeading": "Remodeling & Handyman Services",
+  "servicesIntro": "Reliable residential work from quick repairs to full room refreshes across Henrietta and Greater Rochester.",
+  "services": [
+    {
+      "title": "Drywall Installation & Repair",
+      "desc": "Seamless patching, taping, mudding, and smooth wall finishes."
+    },
+    {
+      "title": "Flooring Installation",
+      "desc": "LVP, laminate, hardwood, and trim work installed with precision."
+    },
+    {
+      "title": "Interior Painting",
+      "desc": "Clean prep and crisp paint finishes for refreshed rooms."
+    },
+    {
+      "title": "Room Remodeling",
+      "desc": "Kitchen, bath, basement, and living-space updates done right."
+    },
+    {
+      "title": "General Handyman Repairs",
+      "desc": "Doors, trim, hardware, fixtures, and everyday home maintenance."
+    },
+    {
+      "title": "Punch-List & Pre-Sale Updates",
+      "desc": "Knock out multiple small repairs in one organized visit."
+    }
+  ],
+  "aboutHeading": "Quality Home Improvements Without the Hassle",
+  "aboutParagraphs": [
+    "Based on Middle Road in Henrietta, Fast Finish helps homeowners tackle drywall, flooring, painting, remodeling, and repairs with dependable scheduling and tidy work.",
+    "Our 5.0-star Google rating from 22 reviews comes from showing up on time, communicating clearly, and leaving every room looking great."
+  ],
+  "highlights": [
+    "Perfect 5.0 ★ Google rating across 22 reviews",
+    "Drywall, flooring, painting, remodeling, and repairs",
+    "Based in Henrietta serving Greater Rochester homeowners",
+    "Call (585) 417-0508 for a straightforward project quote"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "handy-1",
+    "secondary": "handy-2",
+    "altHero": "Craftsman working on interior carpentry and home renovation",
+    "altSecondary": "Home improvement wall repair and remodeling work"
+  },
+  "metaDescription": "Fast Finish in Henrietta, NY. 5.0-star contractor & handyman for drywall, flooring, painting, remodeling & home repairs. Call (585) 417-0508."
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "inamagic-african-hair-braiding",
+  "name": "Inamagic Professional African Hair Braiding",
+  "logoText": "Inamagic Hair Braiding",
+  "category": "Hair Braiding Salon",
+  "schemaType": "HairSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "split",
+  "palette": {
+    "primary": "#4A1D4B",
+    "accent": "#C98A3A",
+    "heroBg": "#270F28"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "1097 Culver Rd, Rochester, NY 14609",
+  "addressParts": {
+    "street": "1097 Culver Rd",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14609"
+  },
+  "mapQuery": "1097 Culver Rd, Rochester, NY 14609",
+  "phone": "(585) 957-2060",
+  "phoneHref": "tel:+15859572060",
+  "rating": "4.6",
+  "reviewCount": 184,
+  "hoursVerified": false,
+  "bookingLabel": "Request Appointment",
+  "formHeading": "Book Your Braiding Session",
+  "tagline": "Knotless box braids, twists, and protective styles crafted with care.",
+  "heroSubtitle": "Located on Culver Rd in Rochester, Inamagic Professional African Hair Braiding delivers neat, long-lasting protective styles backed by 184 Google reviews.",
+  "servicesHeading": "Braiding & Protective Styles",
+  "servicesIntro": "Neat parting, comfortable tension, and lasting styles tailored to your hair and length preference.",
+  "services": [
+    {
+      "title": "Knotless Box Braids",
+      "desc": "Lightweight, natural-looking knotless braids in small, medium, or jumbo sizes."
+    },
+    {
+      "title": "Traditional Box Braids",
+      "desc": "Classic, durable box braids styled to your desired length and color."
+    },
+    {
+      "title": "Cornrows & Stitch Braids",
+      "desc": "Clean, symmetrical feed-in cornrows and stitch braid designs."
+    },
+    {
+      "title": "Senegalese & Passion Twists",
+      "desc": "Soft, versatile twists for an effortless protective style."
+    },
+    {
+      "title": "Boho & Goddess Braids",
+      "desc": "Braids accented with soft curls for added volume and movement."
+    },
+    {
+      "title": "Kids' Braiding Styles",
+      "desc": "Gentle, neat protective styles for children and teens."
+    }
+  ],
+  "aboutHeading": "Skilled African Hair Braiding on Culver Road",
+  "aboutParagraphs": [
+    "At Inamagic Professional African Hair Braiding, every style starts with clean parting, gentle care, and pride in traditional and modern braiding techniques.",
+    "Conveniently located at 1097 Culver Rd in Rochester, we have earned a 4.6-star rating across 184 Google reviews."
+  ],
+  "highlights": [
+    "Specialists in knotless box braids, twists, and cornrows",
+    "4.6 ★ Google rating from 184 local clients",
+    "Welcoming salon on Culver Rd in Rochester",
+    "Call (585) 957-2060 to discuss styles and availability"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Talented Braiders",
+      "summary": "Clients praise the team's skill, neatness, and speed across knotless and traditional braid styles."
+    },
+    {
+      "title": "Friendly Atmosphere",
+      "summary": "Reviewers highlight warm, welcoming service during every appointment."
+    },
+    {
+      "title": "Long-Lasting Results",
+      "summary": "184 local reviews reflect styles that look sharp and hold up well."
+    }
+  ],
+  "photos": {
+    "hero": "braids-1",
+    "secondary": "braids-2",
+    "altHero": "Woman wearing an elegant braided hairstyle",
+    "altSecondary": "Close-up of neat protective hair braids"
+  },
+  "metaDescription": "Inamagic Professional African Hair Braiding at 1097 Culver Rd, Rochester, NY. Knotless box braids, twists & cornrows. Call (585) 957-2060."
+}

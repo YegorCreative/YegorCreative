@@ -1,0 +1,120 @@
+{
+  "slug": "pastrymancer",
+  "name": "Pastrymancer",
+  "logoText": "Pastrymancer",
+  "category": "Artisan Pastry Shop",
+  "schemaType": "Bakery",
+  "preset": "food-bakery",
+  "heroStyle": "framed",
+  "palette": {
+    "primary": "#3F2A56",
+    "accent": "#D97706",
+    "heroBg": "#21152E"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "184 Monroe Ave, Rochester, NY 14607",
+  "addressParts": {
+    "street": "184 Monroe Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14607"
+  },
+  "mapQuery": "184 Monroe Ave, Rochester, NY 14607",
+  "locationNote": "Entrance faces Savannah Street. Free on-street parking is available on Monroe Ave and Savannah St.",
+  "phone": "(585) 472-1846",
+  "phoneHref": "tel:+15854721846",
+  "socialLink": "https://www.facebook.com/p/Pastrymancer-61565870734444/",
+  "socialLabel": "Facebook Page",
+  "rating": "5.0",
+  "reviewCount": 111,
+  "hoursVerified": true,
+  "hoursShort": "Wed–Fri 8–4 · Sat–Sun 8–1",
+  "hoursSummary": "Wed–Fri 8:00 AM – 4:00 PM · Sat–Sun 8:00 AM – 1:00 PM · Closed Mon–Tue",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "Closed"
+    },
+    {
+      "day": "Tuesday",
+      "time": "Closed"
+    },
+    {
+      "day": "Wednesday",
+      "time": "8:00 AM – 4:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "8:00 AM – 4:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "8:00 AM – 4:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "8:00 AM – 1:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "8:00 AM – 1:00 PM"
+    }
+  ],
+  "openingHoursSchema": [
+    "We-Fr 08:00-16:00",
+    "Sa-Su 08:00-13:00"
+  ],
+  "servicesNavLabel": "Menu",
+  "servicesHeading": "Rotating Sweet & Savory Pastries",
+  "servicesIntro": "Our pastry case rotates every two weeks with creative sweet and savory bakes — always including vegan and gluten-free choices.",
+  "bookingLabel": "Ask About Today's Menu",
+  "formHeading": "Pastry Inquiry & Pre-Orders",
+  "tagline": "Rotating sweet and savory pastries in Downtown Rochester.",
+  "heroSubtitle": "Rated a perfect 5.0 stars across 111 Google reviews, Pastrymancer pairs imaginative flaky pastries with coffee — plus vegan and gluten-free options every day.",
+  "services": [
+    {
+      "title": "Savory Hand Pies & Puff Pastries",
+      "desc": "Flaky, bold savory bakes like spanakopita puff pastry hand pies and seasonal creations."
+    },
+    {
+      "title": "Sweet Jam & Fruit Pastries",
+      "desc": "Creative small-batch fillings, spiced fruit jams, and laminated morning pastries."
+    },
+    {
+      "title": "Bi-Weekly Rotating Specials",
+      "desc": "A fresh lineup every two weeks so there's always something new to discover."
+    },
+    {
+      "title": "Vegan & Gluten-Free Options",
+      "desc": "Thoughtfully crafted vegan and gluten-free pastries available every day we're open."
+    },
+    {
+      "title": "Morning Coffee & Pairings",
+      "desc": "Grab a cup of coffee and a warm pastry for your morning or midday break."
+    },
+    {
+      "title": "Small-Batch Catering Inquiries",
+      "desc": "Call ahead to ask about pastry boxes for meetings and gatherings."
+    }
+  ],
+  "aboutHeading": "Small-Batch Pastry Craft on Monroe & Savannah",
+  "aboutParagraphs": [
+    "Tucked at 184 Monroe Ave with our entrance facing Savannah Street, Pastrymancer is a downtown Rochester pastry shop dedicated to creative flavor combinations and crisp, buttery pastry craft.",
+    "With a 5.0-star Google rating from 111 reviewers, we refresh our menu every two weeks and always keep vegan and gluten-free options in the case."
+  ],
+  "highlights": [
+    "Perfect 5.0 ★ Google rating from 111 reviews",
+    "Menu rotates every two weeks with sweet & savory bakes",
+    "Vegan and gluten-free options always available",
+    "Savannah Street entrance with free on-street parking nearby"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "bakery-3",
+    "secondary": "bakery-1",
+    "altHero": "Freshly baked sweet and savory pastries in a display case",
+    "altSecondary": "Artisan pastries ready for morning coffee"
+  },
+  "metaDescription": "Pastrymancer at 184 Monroe Ave (Savannah St entrance), Rochester, NY. 5.0-star rotating sweet & savory pastries, vegan & GF options. Call (585) 472-1846."
+}

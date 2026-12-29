@@ -1,0 +1,97 @@
+{
+  "slug": "special-t-cakes-and-desserts",
+  "name": "Special T Cakes & Desserts Inc",
+  "logoText": "Special T Cakes & Desserts",
+  "category": "Cakes & Desserts",
+  "schemaType": "Bakery",
+  "preset": "food-bakery",
+  "heroStyle": "split",
+  "palette": {
+    "primary": "#7A2E4D",
+    "accent": "#D48A3B",
+    "heroBg": "#2B111C"
+  },
+  "area": "Greece",
+  "isResidential": false,
+  "address": "870 Long Pond Rd, Rochester, NY 14612",
+  "addressParts": {
+    "street": "870 Long Pond Rd",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14612"
+  },
+  "mapQuery": "870 Long Pond Rd, Rochester, NY 14612",
+  "locationNote": "Conveniently located inside the Rockcastle Florist building on Long Pond Road.",
+  "phone": "(585) 621-1515",
+  "phoneHref": "tel:+15856211515",
+  "socialLink": "https://www.facebook.com/SpecialTDesserts",
+  "socialLabel": "Facebook (@SpecialTDesserts)",
+  "rating": "4.6",
+  "reviewCount": 132,
+  "hoursVerified": false,
+  "servicesNavLabel": "Desserts",
+  "servicesHeading": "Custom Cakes & Fresh Desserts",
+  "servicesIntro": "Handcrafted celebration cakes, cupcakes, cookies, and pies baked fresh in Greece, NY.",
+  "bookingLabel": "Inquire About a Custom Cake",
+  "formHeading": "Custom Cake & Dessert Order Inquiry",
+  "tagline": "Custom celebration cakes and handcrafted desserts in Greece, NY.",
+  "heroSubtitle": "Located inside the Rockcastle Florist building on Long Pond Rd, Special T Cakes & Desserts creates memorable cakes, cupcakes, cookies, and pies for every milestone.",
+  "services": [
+    {
+      "title": "Custom Birthday & Event Cakes",
+      "desc": "Personalized flavors and designs for birthdays, showers, and anniversaries."
+    },
+    {
+      "title": "Freshly Frosted Cupcakes",
+      "desc": "Rich, moist cupcakes in classic and seasonal flavors for parties or gifts."
+    },
+    {
+      "title": "Decorated & Classic Cookies",
+      "desc": "Soft-baked cookies and custom cookie trays for gatherings."
+    },
+    {
+      "title": "Homemade Pies",
+      "desc": "Flaky-crust fruit and cream pies perfect for family dinners and holidays."
+    },
+    {
+      "title": "Dessert Trays & Assortments",
+      "desc": "Curated sweet platters for offices, showers, and celebrations."
+    },
+    {
+      "title": "Walk-In Bakery Case",
+      "desc": "Stop in on Long Pond Rd to pick up ready-to-enjoy treats."
+    }
+  ],
+  "aboutHeading": "Sweet Celebrations Inside Rockcastle Florist",
+  "aboutParagraphs": [
+    "Special T Cakes & Desserts Inc has been delighting Greece and Rochester families with custom-baked cakes, cupcakes, cookies, and pies from our shop inside the Rockcastle Florist building at 870 Long Pond Rd.",
+    "With 132 Google reviews and a 4.6-star rating, customers count on us for both last-minute dessert pickups and custom celebration centerpieces."
+  ],
+  "highlights": [
+    "Located inside the Rockcastle Florist building at 870 Long Pond Rd",
+    "Custom cakes, cupcakes, cookies, and pies made fresh",
+    "4.6 ★ rating across 132 Google reviews",
+    "Call (585) 621-1515 to plan your custom order"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Memorable Custom Cakes",
+      "summary": "Families highlight custom birthday cakes that look wonderful and taste even better."
+    },
+    {
+      "title": "Friendly Service",
+      "summary": "Reviewers note helpful, responsive service when planning special-occasion orders."
+    },
+    {
+      "title": "Local Dessert Favorite",
+      "summary": "4.6 stars across 132 reviews in Greece and Greater Rochester."
+    }
+  ],
+  "photos": {
+    "hero": "bakery-2",
+    "secondary": "bakery-3",
+    "altHero": "Assorted frosted cupcakes displayed in a bakery case",
+    "altSecondary": "Variety of handcrafted desserts and cakes"
+  },
+  "metaDescription": "Special T Cakes & Desserts at 870 Long Pond Rd, Rochester (Greece), NY. Custom cakes, cupcakes, cookies & pies. Call (585) 621-1515."
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "l-and-t-auto-repair",
+  "name": "L&t Auto Repair",
+  "logoText": "L&T Auto Repair",
+  "category": "Auto Repair",
+  "schemaType": "AutoRepair",
+  "preset": "auto-shop",
+  "heroStyle": "framed",
+  "palette": {
+    "primary": "#7F1D1D",
+    "accent": "#D97706",
+    "heroBg": "#260B0B"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "475 Chili Ave, Rochester, NY 14611",
+  "addressParts": {
+    "street": "475 Chili Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14611"
+  },
+  "mapQuery": "475 Chili Ave, Rochester, NY 14611",
+  "phone": "(585) 235-7320",
+  "phoneHref": "tel:+15852357320",
+  "rating": "4.8",
+  "reviewCount": 100,
+  "hoursVerified": false,
+  "bookingLabel": "Request Service",
+  "formHeading": "Schedule an Auto Repair",
+  "tagline": "Tires, brakes, exhaust, and suspension service on Chili Avenue.",
+  "heroSubtitle": "Rated 4.8 stars by 100 Rochester drivers, L&t Auto Repair delivers dependable mechanical work at fair neighborhood prices.",
+  "servicesHeading": "Repair & Tire Services",
+  "servicesIntro": "Practical, reliable service to keep your car safe, quiet, and road-ready year-round.",
+  "services": [
+    {
+      "title": "New Tires & Tire Service",
+      "desc": "Tire replacement, mounting, balancing, and flat repairs."
+    },
+    {
+      "title": "Brake Repair & Replacement",
+      "desc": "Brake pads, rotors, calipers, and safety inspections."
+    },
+    {
+      "title": "Exhaust & Muffler Work",
+      "desc": "Exhaust leak repairs, mufflers, pipes, and hangers."
+    },
+    {
+      "title": "Suspension & Steering",
+      "desc": "Struts, shocks, control arms, and smooth-ride repairs."
+    },
+    {
+      "title": "Oil Changes & Tune-Ups",
+      "desc": "Routine maintenance to keep your engine running strong."
+    },
+    {
+      "title": "Diagnostics & General Repairs",
+      "desc": "Troubleshooting everyday warning lights and mechanical issues."
+    }
+  ],
+  "aboutHeading": "Dependable Neighborhood Mechanics on Chili Ave",
+  "aboutParagraphs": [
+    "L&t Auto Repair at 475 Chili Ave is known across Rochester for straightforward auto care — especially tires, brakes, exhaust, and suspension work.",
+    "With 100 Google reviews and a 4.8-star rating, local drivers count on honest service and quick turnaround."
+  ],
+  "highlights": [
+    "4.8 ★ Google rating from 100 local drivers",
+    "Specializing in tires, brakes, exhaust, and suspension",
+    "Convenient Chili Avenue location in Rochester",
+    "Call (585) 235-7320 for hours and estimates"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "auto-3",
+    "secondary": "auto-4",
+    "altHero": "Mechanic installing a car wheel and tire in the shop",
+    "altSecondary": "Technician inspecting a tire and brake assembly"
+  },
+  "metaDescription": "L&t Auto Repair at 475 Chili Ave, Rochester, NY. 4.8-star auto shop for tires, brakes, exhaust & suspension. Call (585) 235-7320."
+}

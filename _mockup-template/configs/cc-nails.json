@@ -1,0 +1,93 @@
+{
+  "slug": "cc-nails",
+  "name": "CC Nails",
+  "logoText": "CC Nails",
+  "category": "Nail Salon",
+  "schemaType": "NailSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "split",
+  "palette": {
+    "primary": "#5B2C48",
+    "accent": "#C97C63",
+    "heroBg": "#26121E"
+  },
+  "area": "Henrietta",
+  "isResidential": false,
+  "address": "100 Marketplace Dr Ste 360, Rochester, NY 14623",
+  "addressParts": {
+    "street": "100 Marketplace Dr Ste 360",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14623"
+  },
+  "mapQuery": "100 Marketplace Dr Ste 360, Rochester, NY 14623",
+  "phone": "(585) 355-4120",
+  "phoneHref": "tel:+15853554120",
+  "rating": "4.6",
+  "reviewCount": 93,
+  "hoursVerified": false,
+  "bookingLabel": "Request Appointment",
+  "formHeading": "Book Your Visit at CC Nails",
+  "tagline": "Top-notch manicures, pedicures, and color selection on Marketplace Drive.",
+  "heroSubtitle": "Conveniently located in Henrietta at 100 Marketplace Dr Ste 360, CC Nails offers clean, relaxing nail care backed by 93 Google reviews.",
+  "servicesHeading": "Manicure & Pedicure Services",
+  "servicesIntro": "Relaxing pedicures, long-lasting gel and dip color, and attentive staff in Henrietta.",
+  "services": [
+    {
+      "title": "Spa Pedicures",
+      "desc": "Soothing soak, exfoliation, massage, and clean polish finish."
+    },
+    {
+      "title": "Gel Manicures",
+      "desc": "Wide selection of vibrant and neutral gel shades built to last."
+    },
+    {
+      "title": "Dip Powder Nails",
+      "desc": "Strong, lightweight dip color with smooth, natural shaping."
+    },
+    {
+      "title": "Acrylic & Full Sets",
+      "desc": "Custom nail extensions, fills, and careful shaping."
+    },
+    {
+      "title": "Classic Manicures",
+      "desc": "Cuticle care, shaping, hand massage, and classic polish."
+    },
+    {
+      "title": "Nail Art & French Tips",
+      "desc": "Clean French manicures and seasonal nail designs."
+    }
+  ],
+  "aboutHeading": "Polished Nail Care in the Heart of Henrietta",
+  "aboutParagraphs": [
+    "CC Nails at 100 Marketplace Dr Ste 360 makes it easy to unwind with a fresh manicure or pedicure right in Henrietta.",
+    "With a 4.6-star rating across 93 Google reviews, clients appreciate our welcoming staff, wide color choices, and clean, comfortable atmosphere."
+  ],
+  "highlights": [
+    "4.6 ★ Google rating from 93 local clients",
+    "Convenient Marketplace Drive location in Henrietta",
+    "Extensive polish and gel color selection",
+    "Call (585) 355-4120 for hours and appointments"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Attentive Staff",
+      "summary": "Reviewers praise the friendly, skilled salon team and welcoming service."
+    },
+    {
+      "title": "Top-Notch Pedicures",
+      "summary": "Clients highlight relaxing pedicures and consistently neat nail work."
+    },
+    {
+      "title": "Great Color & Atmosphere",
+      "summary": "Customers appreciate the wide color selection, clean setup, and modern equipment."
+    }
+  ],
+  "photos": {
+    "hero": "nails-2",
+    "secondary": "nails-3",
+    "altHero": "Nail technician performing a clean manicure in a salon",
+    "altSecondary": "Freshly polished nails at a beauty salon"
+  },
+  "metaDescription": "CC Nails at 100 Marketplace Dr Ste 360, Rochester (Henrietta), NY. 4.6-star nail salon for manicures & pedicures. Call (585) 355-4120."
+}

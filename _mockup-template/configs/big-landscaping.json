@@ -1,0 +1,75 @@
+{
+  "slug": "big-landscaping",
+  "name": "BIG Landscaping",
+  "logoText": "BIG Landscaping",
+  "category": "Landscaping & Lawn Care",
+  "schemaType": "HomeAndConstructionBusiness",
+  "preset": "home-contractor",
+  "heroStyle": "framed",
+  "palette": {
+    "primary": "#1B4332",
+    "accent": "#B87A28",
+    "heroBg": "#0F291E"
+  },
+  "area": "Irondequoit",
+  "isResidential": true,
+  "address": null,
+  "serviceArea": "Irondequoit & Greater Rochester, NY",
+  "mapQuery": "Irondequoit, NY",
+  "phone": "(585) 216-5497",
+  "phoneHref": "tel:+15852165497",
+  "rating": "4.7",
+  "reviewCount": 12,
+  "hoursVerified": false,
+  "bookingLabel": "Request a Free Quote",
+  "formHeading": "Request a Lawn or Snow Quote",
+  "tagline": "Reliable lawn care, mulching, and snow plowing in Irondequoit.",
+  "heroSubtitle": "From crisp weekly mowing and fresh mulch beds in summer to dependable snow plowing in winter, BIG Landscaping keeps Irondequoit properties looking sharp all four seasons.",
+  "servicesHeading": "Four-Season Property Care",
+  "servicesIntro": "Dependable residential lawn maintenance, landscaping, and winter snow clearing.",
+  "services": [
+    {
+      "title": "Weekly Lawn Mowing",
+      "desc": "Even mowing, string trimming, and clean edging for a neat curb appeal."
+    },
+    {
+      "title": "Mulching & Bed Refresh",
+      "desc": "Fresh mulch installation, weeding, and clean garden bed borders."
+    },
+    {
+      "title": "Spring & Fall Cleanups",
+      "desc": "Leaf removal, branch clearing, and seasonal yard preparation."
+    },
+    {
+      "title": "Shrub & Hedge Trimming",
+      "desc": "Neat shaping to keep walkways, beds, and foundations tidy."
+    },
+    {
+      "title": "Winter Snow Plowing",
+      "desc": "Dependable driveway snow clearing through Rochester winters."
+    },
+    {
+      "title": "Seasonal Property Upkeep",
+      "desc": "Flexible one-time or recurring service plans tailored to your yard."
+    }
+  ],
+  "aboutHeading": "Year-Round Yard & Snow Care for Irondequoit",
+  "aboutParagraphs": [
+    "BIG Landscaping serves Irondequoit and surrounding Rochester neighborhoods with straightforward, dependable outdoor maintenance all year long.",
+    "With a 4.7-star Google rating, homeowners count on us for clean mowing lines in July and cleared driveways in January."
+  ],
+  "highlights": [
+    "4.7 ★ Google rating in Irondequoit, NY",
+    "Lawn mowing, mulching, cleanups, and winter snow plowing",
+    "Serving Irondequoit and Greater Rochester properties",
+    "Call (585) 216-5497 for a free seasonal quote"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "land-1",
+    "secondary": "land-2",
+    "altHero": "Landscaper mowing a lush green residential lawn",
+    "altSecondary": "Lawn care equipment on a neatly trimmed backyard"
+  },
+  "metaDescription": "BIG Landscaping serving Irondequoit & Greater Rochester, NY. Lawn mowing, mulching, cleanups & snow plowing. Call (585) 216-5497."
+}

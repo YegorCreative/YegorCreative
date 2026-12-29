@@ -1,0 +1,96 @@
+{
+  "slug": "mr-beenz-diner",
+  "name": "Mr. Beenz Diner",
+  "logoText": "Mr. Beenz Diner",
+  "category": "Family Diner",
+  "schemaType": "Restaurant",
+  "preset": "food-bakery",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#8F251B",
+    "accent": "#D48C28",
+    "heroBg": "#24130E"
+  },
+  "area": "Gates",
+  "isResidential": false,
+  "address": "1941 Buffalo Rd, Rochester, NY 14624",
+  "addressParts": {
+    "street": "1941 Buffalo Rd",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14624"
+  },
+  "mapQuery": "1941 Buffalo Rd, Rochester, NY 14624",
+  "phone": "(585) 340-6120",
+  "phoneHref": "tel:+15853406120",
+  "socialLink": "https://www.facebook.com/mrbeenzdiner/",
+  "socialLabel": "Facebook Page",
+  "rating": "4.7",
+  "reviewCount": 837,
+  "hoursVerified": false,
+  "servicesNavLabel": "Menu",
+  "servicesHeading": "Breakfast, Lunch & Diner Classics",
+  "servicesIntro": "Hearty, made-to-order diner favorites served with hot coffee and warm family hospitality in Gates.",
+  "bookingLabel": "Call for Takeout",
+  "formHeading": "Questions or Group Table Inquiry",
+  "tagline": "Gates' favorite family diner for hearty breakfasts and classic comfort food.",
+  "heroSubtitle": "With 837 Google reviews and a 4.7-star rating, Mr. Beenz Diner on Buffalo Rd serves up hot coffee, fluffy omelets, burgers, and homestyle meals.",
+  "services": [
+    {
+      "title": "All-Day Breakfast Plates",
+      "desc": "Eggs cooked to order, home fries, toast, bacon, sausage, and classic combos."
+    },
+    {
+      "title": "Pancakes, Waffles & French Toast",
+      "desc": "Golden griddle favorites served hot off the flat top."
+    },
+    {
+      "title": "Three-Egg Omelets",
+      "desc": "Loaded with fresh vegetables, melted cheese, and savory breakfast meats."
+    },
+    {
+      "title": "Burgers & Hot Sandwiches",
+      "desc": "Juicy diner burgers, melts, clubs, and grilled favorites."
+    },
+    {
+      "title": "Homestyle Lunch & Dinner",
+      "desc": "Comforting diner plates, soups, salads, and daily specials."
+    },
+    {
+      "title": "Fresh Coffee & Takeout",
+      "desc": "Hot coffee poured fresh — dine in with family or call ahead for pickup."
+    }
+  ],
+  "aboutHeading": "Family-Owned Comfort on Buffalo Road",
+  "aboutParagraphs": [
+    "Mr. Beenz Diner is a family-owned neighborhood favorite at 1941 Buffalo Rd in Gates. Whether you're stopping in for early morning coffee or bringing the whole family for comfort food, you're always greeted like a regular.",
+    "With 837 Google reviews and a 4.7-star rating, locals come back week after week for generous portions and friendly service."
+  ],
+  "highlights": [
+    "Family-owned Gates diner with 837 Google reviews (4.7 ★)",
+    "Breakfast, lunch, and classic comfort food made to order",
+    "Convenient Buffalo Road location with easy parking",
+    "Call (585) 340-6120 for hours and takeout orders"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Tasty Breakfast & Hot Coffee",
+      "summary": "Diners praise the fresh breakfast plates and consistently hot, great-tasting coffee."
+    },
+    {
+      "title": "Attentive Service",
+      "summary": "Reviewers highlight fast, friendly staff who make every table feel welcome."
+    },
+    {
+      "title": "Consistent Quality",
+      "summary": "High marks across food, service, and atmosphere from more than 800 local reviewers."
+    }
+  ],
+  "photos": {
+    "hero": "diner-1",
+    "secondary": "diner-2",
+    "altHero": "Warm diner breakfast setting with fresh plates and coffee",
+    "altSecondary": "Classic comfort food plate served fresh"
+  },
+  "metaDescription": "Mr. Beenz Diner at 1941 Buffalo Rd, Rochester (Gates), NY. 4.7-star family-owned diner with 837 reviews. Call (585) 340-6120."
+}

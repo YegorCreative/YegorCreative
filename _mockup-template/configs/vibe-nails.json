@@ -1,0 +1,116 @@
+{
+  "slug": "vibe-nails",
+  "name": "Vibe Nails",
+  "logoText": "Vibe Nails",
+  "category": "Nail Salon",
+  "schemaType": "NailSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "framed",
+  "palette": {
+    "primary": "#3D2C4E",
+    "accent": "#C97A8E",
+    "heroBg": "#1F1529"
+  },
+  "area": "Henrietta",
+  "isResidential": false,
+  "address": "2761 E Henrietta Rd, Henrietta, NY 14467",
+  "addressParts": {
+    "street": "2761 E Henrietta Rd",
+    "city": "Henrietta",
+    "state": "NY",
+    "zip": "14467"
+  },
+  "mapQuery": "2761 E Henrietta Rd, Henrietta, NY 14467",
+  "phone": "(585) 334-8470",
+  "phoneHref": "tel:+15853348470",
+  "rating": "4.6",
+  "reviewCount": 31,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Fri 10–6:30 · Sat 10–4",
+  "hoursSummary": "Mon–Fri 10:00 AM – 6:30 PM · Sat 10:00 AM – 4:00 PM · Closed Sun",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "10:00 AM – 6:30 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "10:00 AM – 6:30 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "10:00 AM – 6:30 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "10:00 AM – 6:30 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "10:00 AM – 6:30 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "10:00 AM – 4:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Fr 10:00-18:30",
+    "Sa 10:00-16:00"
+  ],
+  "bookingLabel": "Request Appointment",
+  "formHeading": "Book Your Visit at Vibe Nails",
+  "tagline": "Modern manicures, pedicures, and nail artistry in Henrietta.",
+  "heroSubtitle": "Located at 2761 E Henrietta Rd, Vibe Nails delivers clean, stylish nail care in a relaxing Henrietta salon — open Monday through Saturday.",
+  "servicesHeading": "Nail & Pedicure Services",
+  "servicesIntro": "Fresh color, clean prep, and relaxing pedicures tailored to your style.",
+  "services": [
+    {
+      "title": "Gel Manicures",
+      "desc": "High-shine gel polish with neat shaping and cuticle care."
+    },
+    {
+      "title": "Relaxing Spa Pedicures",
+      "desc": "Warm soak, exfoliation, massage, and clean finish."
+    },
+    {
+      "title": "Dip Powder & Acrylics",
+      "desc": "Long-wearing dip powder and custom-shaped enhancements."
+    },
+    {
+      "title": "Nail Art & Trend Finishes",
+      "desc": "Chrome, French tips, and subtle custom accents."
+    },
+    {
+      "title": "Classic Manicures",
+      "desc": "Clean natural nail care and classic lacquer."
+    },
+    {
+      "title": "Soak-Off & Nail Repairs",
+      "desc": "Gentle removal and quick repairs between visits."
+    }
+  ],
+  "aboutHeading": "Relaxed, Modern Nail Care on East Henrietta Road",
+  "aboutParagraphs": [
+    "Vibe Nails at 2761 E Henrietta Rd in Henrietta is a clean, welcoming neighborhood nail salon focused on careful shaping, lasting polish, and a calm experience.",
+    "Rated 4.6 stars on Google and open Monday through Saturday, we make it easy to book your next manicure or pedicure."
+  ],
+  "highlights": [
+    "4.6 ★ Google rating in Henrietta, NY",
+    "Open Mon–Fri 10 AM–6:30 PM and Sat 10 AM–4 PM",
+    "Manicures, spa pedicures, gel, dip, and nail art",
+    "Call (585) 334-8470 to book your appointment"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "nails-4",
+    "secondary": "nails-1",
+    "altHero": "Nail technician creating a clean polished manicure",
+    "altSecondary": "Relaxing manicure session at a nail salon"
+  },
+  "metaDescription": "Vibe Nails at 2761 E Henrietta Rd, Henrietta, NY. 4.6-star nail salon open Mon–Sat for manicures, gel, dip & pedicures. Call (585) 334-8470."
+}

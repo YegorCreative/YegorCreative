@@ -1,0 +1,80 @@
+{
+  "slug": "tydings-automotive",
+  "name": "Tydings Automotive Services Station",
+  "logoText": "Tydings Automotive",
+  "category": "Auto Repair",
+  "schemaType": "AutoRepair",
+  "preset": "auto-shop",
+  "heroStyle": "framed",
+  "palette": {
+    "primary": "#1B3B36",
+    "accent": "#D97706",
+    "heroBg": "#102421"
+  },
+  "area": "Irondequoit",
+  "isResidential": false,
+  "address": "1968 East Ridge Road, Rochester, NY 14622",
+  "addressParts": {
+    "street": "1968 East Ridge Road",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14622"
+  },
+  "mapQuery": "1968 East Ridge Road, Rochester, NY 14622",
+  "phone": "(585) 467-2240",
+  "phoneHref": "tel:+15854672240",
+  "rating": "4.8",
+  "reviewCount": 64,
+  "hoursVerified": false,
+  "bookingLabel": "Schedule Repair",
+  "formHeading": "Request Service at Tydings Automotive",
+  "tagline": "Reliable Irondequoit auto repair on East Ridge Road.",
+  "heroSubtitle": "Previously featured by the Irondequoit Chamber and rated 4.8 stars across 64 Google reviews, Tydings Automotive Services Station keeps local families driving safely.",
+  "servicesHeading": "Automotive Repair Services",
+  "servicesIntro": "Straightforward diagnostics, maintenance, and repairs from a trusted Irondequoit shop.",
+  "services": [
+    {
+      "title": "Scheduled Maintenance",
+      "desc": "Oil changes, filters, fluids, belts, and preventive checkups."
+    },
+    {
+      "title": "Brake & Rotor Service",
+      "desc": "Complete brake inspections, pad replacement, and hydraulic repairs."
+    },
+    {
+      "title": "Engine Diagnostics",
+      "desc": "Modern diagnostic scanning to pinpoint issues accurately."
+    },
+    {
+      "title": "Steering & Suspension",
+      "desc": "Smooth, safe handling over Rochester potholes and winter roads."
+    },
+    {
+      "title": "Battery & Electrical",
+      "desc": "Charging system checks, starters, alternators, and battery replacements."
+    },
+    {
+      "title": "General Auto Repairs",
+      "desc": "Dependable mechanical service for domestic and import vehicles."
+    }
+  ],
+  "aboutHeading": "An Irondequoit Institution on East Ridge Road",
+  "aboutParagraphs": [
+    "Tydings Automotive Services Station at 1968 East Ridge Road is a long-trusted Irondequoit repair shop previously highlighted by the Irondequoit Chamber.",
+    "With a 4.8-star Google rating from 64 reviews, neighbors rely on us for honest estimates and quality repairs."
+  ],
+  "highlights": [
+    "4.8 ★ Google rating from 64 Irondequoit & Rochester drivers",
+    "Previously featured by the Irondequoit Chamber",
+    "Convenient East Ridge Road location",
+    "Call (585) 467-2240 for hours and service appointments"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "auto-1",
+    "secondary": "auto-3",
+    "altHero": "Local auto mechanic working on a customer's car",
+    "altSecondary": "Technician servicing wheels and brakes"
+  },
+  "metaDescription": "Tydings Automotive Services Station at 1968 East Ridge Rd, Irondequoit, NY. 4.8-star local auto repair shop. Call (585) 467-2240."
+}

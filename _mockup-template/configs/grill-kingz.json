@@ -1,0 +1,83 @@
+{
+  "slug": "grill-kingz",
+  "name": "Grill Kingz Restaurant",
+  "logoText": "Grill Kingz",
+  "category": "Southern & Seafood Restaurant",
+  "schemaType": "Restaurant",
+  "preset": "food-bakery",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#9A1F18",
+    "accent": "#E09F3E",
+    "heroBg": "#1F0D0B"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "447 North St, Rochester, NY 14605",
+  "addressParts": {
+    "street": "447 North St",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14605"
+  },
+  "mapQuery": "447 North St, Rochester, NY 14605",
+  "phone": "(585) 281-3593",
+  "phoneHref": "tel:+15852813593",
+  "socialLink": "https://www.instagram.com/grillkingz/",
+  "socialLabel": "Instagram (@grillkingz)",
+  "rating": "4.6",
+  "reviewCount": 80,
+  "hoursVerified": false,
+  "servicesNavLabel": "Menu",
+  "servicesHeading": "Southern & Seafood Favorites",
+  "servicesIntro": "Bold Southern flavor cooked fresh to order — call (585) 281-3593 for today's hours and takeout orders.",
+  "bookingLabel": "Order Takeout",
+  "formHeading": "Takeout & Catering Inquiry",
+  "tagline": "Bold Southern flavor — fried lobster, seafood, wings, and crispy chicken.",
+  "heroSubtitle": "Rated 4.6 stars across 80 Google reviews, Grill Kingz Restaurant on North Street brings crispy fried lobster, seasoned wings, seafood plates, and loaded chicken sandwiches to Rochester.",
+  "services": [
+    {
+      "title": "Fried Lobster Specials",
+      "desc": "Golden, crispy fried lobster seasoned with signature Southern spices."
+    },
+    {
+      "title": "Fresh Seafood Plates",
+      "desc": "Fried shrimp, fish dinners, and hearty seafood combos."
+    },
+    {
+      "title": "Seasoned Wings",
+      "desc": "Crispy wings tossed in bold sauces or dry rubs, cooked hot to order."
+    },
+    {
+      "title": "Crispy Chicken Sandwiches",
+      "desc": "Juicy, crunchy chicken sandwiches piled high on toasted buns."
+    },
+    {
+      "title": "Southern Sides",
+      "desc": "Savory comfort sides that round out any dinner or takeout box."
+    },
+    {
+      "title": "Fast Takeout & Group Orders",
+      "desc": "Call ahead to pick up hot meals for family dinner or game night."
+    }
+  ],
+  "aboutHeading": "Big Flavor on North Street",
+  "aboutParagraphs": [
+    "Grill Kingz Restaurant at 447 North St is Rochester's spot for indulgent Southern comfort food and crispy seafood — highlighted by our signature fried lobster, wings, and chicken sandwiches.",
+    "With a 4.6-star Google rating from 80 reviews, food lovers stop in for generous portions and bold seasoning."
+  ],
+  "highlights": [
+    "4.6 ★ Google rating from 80 Rochester diners",
+    "Known for fried lobster, seafood, wings, and chicken sandwiches",
+    "Convenient North Street takeout location",
+    "Call (585) 281-3593 for current hours and takeout orders"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "food-1",
+    "secondary": "food-2",
+    "altHero": "Crispy Southern fried chicken plate served hot",
+    "altSecondary": "Golden fried comfort food ready for takeout"
+  },
+  "metaDescription": "Grill Kingz Restaurant at 447 North St, Rochester, NY. 4.6-star Southern restaurant serving fried lobster, seafood, wings & chicken sandwiches. Call (585) 281-3593."
+}

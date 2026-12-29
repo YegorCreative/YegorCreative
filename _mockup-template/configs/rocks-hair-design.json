@@ -1,0 +1,119 @@
+{
+  "slug": "rocks-hair-design",
+  "name": "Rock's Hair Design",
+  "logoText": "Rock's Hair Design",
+  "category": "Hair Salon",
+  "schemaType": "HairSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "split",
+  "palette": {
+    "primary": "#2D2A32",
+    "accent": "#B87352",
+    "heroBg": "#1A181D"
+  },
+  "area": "Greece",
+  "isResidential": false,
+  "address": "2680 W Ridge Rd Suite 105, Rochester, NY 14626",
+  "addressParts": {
+    "street": "2680 W Ridge Rd Suite 105",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14626"
+  },
+  "mapQuery": "2680 W Ridge Rd Suite 105, Rochester, NY 14626",
+  "phone": "(585) 225-1080",
+  "phoneHref": "tel:+15852251080",
+  "rating": "4.7",
+  "reviewCount": 26,
+  "hoursVerified": true,
+  "hoursShort": "Tue–Sat (Closed Sun & Mon)",
+  "hoursSummary": "Tue & Fri 9–6 · Wed 9–4 · Thu 9–7 · Sat 8–4 · Closed Sun & Mon",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "Closed"
+    },
+    {
+      "day": "Tuesday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "9:00 AM – 4:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "9:00 AM – 7:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "8:00 AM – 4:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Tu 09:00-18:00",
+    "We 09:00-16:00",
+    "Th 09:00-19:00",
+    "Fr 09:00-18:00",
+    "Sa 08:00-16:00"
+  ],
+  "bookingLabel": "Request Appointment",
+  "formHeading": "Book Your Salon Visit",
+  "tagline": "Personalized haircuts, color, and styling on West Ridge Road.",
+  "heroSubtitle": "Located in Greece at 2680 W Ridge Rd Suite 105, Rock's Hair Design combines attentive styling with a relaxed neighborhood salon feel.",
+  "servicesHeading": "Haircut, Color & Styling Services",
+  "servicesIntro": "Thoughtful consultations and tailored cuts for everyday confidence or special occasions.",
+  "services": [
+    {
+      "title": "Women's & Men's Haircuts",
+      "desc": "Customized precision cuts shaped for easy everyday styling."
+    },
+    {
+      "title": "Hair Color & Root Touch-Ups",
+      "desc": "Rich, natural-looking single-process color and gray coverage."
+    },
+    {
+      "title": "Highlights & Dimensional Color",
+      "desc": "Soft foils and blended dimension tailored to your tone."
+    },
+    {
+      "title": "Blowouts & Styling",
+      "desc": "Smooth, polished blow-dries and event styling."
+    },
+    {
+      "title": "Conditioning Treatments",
+      "desc": "Nourishing salon treatments to restore shine and softness."
+    },
+    {
+      "title": "Special Occasion Styling",
+      "desc": "Polished looks for weddings, family photos, and celebrations."
+    }
+  ],
+  "aboutHeading": "Welcoming Salon Care in Greece, NY",
+  "aboutParagraphs": [
+    "Rock's Hair Design at 2680 W Ridge Rd Suite 105 is a friendly Greece salon where stylists listen closely and craft cuts and color that fit your lifestyle.",
+    "Open Tuesday through Saturday with evening hours on Thursday, we hold a 4.7-star Google rating from local clients."
+  ],
+  "highlights": [
+    "4.7 ★ Google rating from 26 Greece & Rochester clients",
+    "Convenient West Ridge Road Suite 105 location",
+    "Open Tuesday–Saturday, including Thursday evenings until 7 PM",
+    "Call (585) 225-1080 to schedule your next cut or color"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "salon-1",
+    "secondary": "salon-2",
+    "altHero": "Hair stylist cutting and shaping a client's hair in a salon",
+    "altSecondary": "Client receiving a smooth salon blow-dry"
+  },
+  "metaDescription": "Rock's Hair Design at 2680 W Ridge Rd Suite 105, Rochester (Greece), NY. 4.7-star hair salon open Tue–Sat. Call (585) 225-1080."
+}

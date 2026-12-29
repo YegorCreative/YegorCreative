@@ -1,0 +1,77 @@
+{
+  "slug": "ff-painting-and-solutions",
+  "name": "F&F Painting&Solutions LLC",
+  "logoText": "F&F Painting & Solutions",
+  "category": "Painting Contractor",
+  "schemaType": "HousePainter",
+  "preset": "home-contractor",
+  "heroStyle": "framed",
+  "palette": {
+    "primary": "#1D3557",
+    "accent": "#D97706",
+    "heroBg": "#102036"
+  },
+  "area": "Henrietta",
+  "isResidential": true,
+  "address": null,
+  "serviceArea": "Henrietta & Greater Rochester, NY",
+  "mapQuery": "Henrietta, NY",
+  "phone": "(585) 512-5965",
+  "phoneHref": "tel:+15855125965",
+  "socialLink": "https://www.facebook.com/people/FF-PaintingSolutions-LLC/61572187498865/",
+  "socialLabel": "Facebook Page",
+  "rating": "5.0",
+  "reviewCount": 30,
+  "hoursVerified": false,
+  "bookingLabel": "Request a Free Quote",
+  "formHeading": "Request a Painting Estimate",
+  "tagline": "5.0-star family-owned interior and exterior painting in Henrietta & Rochester.",
+  "heroSubtitle": "With a perfect 5.0 rating across 30 Google reviews, F&F Painting&Solutions LLC delivers crisp lines, clean prep work, and lasting finishes for local homes.",
+  "servicesHeading": "Interior & Exterior Painting Services",
+  "servicesIntro": "Careful surface preparation, quality paints, and tidy job sites from start to final walkthrough.",
+  "services": [
+    {
+      "title": "Interior Room Painting",
+      "desc": "Walls, ceilings, trim, doors, and accent walls with crisp cut lines."
+    },
+    {
+      "title": "Exterior House Painting",
+      "desc": "Weather-ready exterior prep, priming, and painting built for NY seasons."
+    },
+    {
+      "title": "Drywall Patching & Surface Prep",
+      "desc": "Nail holes, cracks, sanding, and priming so every coat looks smooth."
+    },
+    {
+      "title": "Trim, Baseboards & Doors",
+      "desc": "Durable, smooth enamel finishes on woodwork and interior doors."
+    },
+    {
+      "title": "Cabinet & Refresh Projects",
+      "desc": "Brighten kitchens, baths, and living spaces without a full tear-out."
+    },
+    {
+      "title": "Residential Touch-Ups & Move-In Prep",
+      "desc": "Fast, clean refreshes before listing a home or moving in."
+    }
+  ],
+  "aboutHeading": "Family-Owned Craftsmanship You Can Trust in Your Home",
+  "aboutParagraphs": [
+    "F&F Painting&Solutions LLC is a family-owned painting contractor serving Henrietta and Greater Rochester homeowners with dependable interior and exterior painting.",
+    "Every one of our 30 Google reviews has earned us a 5.0-star rating — built on thorough preparation, respectful protection of your furniture and floors, and clean, lasting results."
+  ],
+  "highlights": [
+    "Perfect 5.0 ★ Google rating across 30 reviews",
+    "Family-owned interior and exterior painting contractor",
+    "Serving Henrietta and the Greater Rochester area",
+    "Call (585) 512-5965 for a free project estimate"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "paint-1",
+    "secondary": "paint-2",
+    "altHero": "Painter rolling a smooth fresh coat of paint onto an interior wall",
+    "altSecondary": "Fresh interior wall painting project in progress"
+  },
+  "metaDescription": "F&F Painting&Solutions LLC serving Henrietta & Greater Rochester, NY. 5.0-star family-owned interior & exterior painting contractor. Call (585) 512-5965."
+}

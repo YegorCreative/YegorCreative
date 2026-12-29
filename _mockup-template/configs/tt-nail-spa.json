@@ -1,0 +1,118 @@
+{
+  "slug": "tt-nail-spa",
+  "name": "TT Nail Spa",
+  "logoText": "TT Nail Spa",
+  "category": "Nail Salon",
+  "schemaType": "NailSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "framed",
+  "palette": {
+    "primary": "#7D3C54",
+    "accent": "#C48A6A",
+    "heroBg": "#2E1720"
+  },
+  "area": "Brighton",
+  "isResidential": false,
+  "address": "1697 Monroe Ave, Rochester, NY 14618",
+  "addressParts": {
+    "street": "1697 Monroe Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14618"
+  },
+  "mapQuery": "1697 Monroe Ave, Rochester, NY 14618",
+  "phone": "(585) 271-3333",
+  "phoneHref": "tel:+15852713333",
+  "socialLink": "https://www.instagram.com/tt_nails_spa/",
+  "socialLabel": "Instagram (@tt_nails_spa)",
+  "rating": "4.8",
+  "reviewCount": 132,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Fri 10–7 · Sat 10–6",
+  "hoursSummary": "Mon–Fri 10:00 AM – 7:00 PM · Sat 10:00 AM – 6:00 PM · Closed Sun",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "10:00 AM – 7:00 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "10:00 AM – 7:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "10:00 AM – 7:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "10:00 AM – 7:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "10:00 AM – 7:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "10:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Fr 10:00-19:00",
+    "Sa 10:00-18:00"
+  ],
+  "bookingLabel": "Request Appointment",
+  "formHeading": "Book Your Nail Appointment",
+  "tagline": "Relaxing pedicures and polished nail care in Brighton.",
+  "heroSubtitle": "Known for relaxing spa pedicures and attentive nail technicians, TT Nail Spa on Monroe Ave holds a 4.8-star rating across 132 Google reviews.",
+  "servicesHeading": "Nail & Spa Pedicure Services",
+  "servicesIntro": "Clean tools, careful shaping, and a calm Brighton salon experience.",
+  "services": [
+    {
+      "title": "Signature Spa Pedicures",
+      "desc": "Warm soak, exfoliation, cuticle care, massage, and lasting polish."
+    },
+    {
+      "title": "Gel Manicures",
+      "desc": "High-gloss, chip-resistant gel color with careful cuticle prep."
+    },
+    {
+      "title": "Dip Powder & Enhancements",
+      "desc": "Durable, lightweight dip powder and sculpted nail sets."
+    },
+    {
+      "title": "Classic Manicures",
+      "desc": "Nail shaping, hand care, and your choice of classic polish."
+    },
+    {
+      "title": "French & Custom Nail Art",
+      "desc": "Clean French tips, seasonal colors, and subtle custom accents."
+    },
+    {
+      "title": "Polish Change & Repairs",
+      "desc": "Quick refreshes and single-nail repairs between full visits."
+    }
+  ],
+  "aboutHeading": "Your Neighborhood Nail Spa on Monroe Ave",
+  "aboutParagraphs": [
+    "TT Nail Spa is a welcoming Brighton nail salon at 1697 Monroe Ave, especially loved by regulars for unhurried, relaxing pedicures and clean, lasting manicures.",
+    "Open Monday through Saturday, we welcome appointments and inquiries by phone at (585) 271-3333."
+  ],
+  "highlights": [
+    "4.8 ★ Google rating from 132 Brighton & Rochester clients",
+    "Known locally for relaxing, thorough pedicures",
+    "Convenient Monroe Avenue location in Brighton",
+    "Open Mon–Fri 10 AM–7 PM and Sat 10 AM–6 PM"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "nails-1",
+    "secondary": "nails-2",
+    "altHero": "Professional manicure service at a bright nail salon",
+    "altSecondary": "Careful nail care and polish application"
+  },
+  "metaDescription": "TT Nail Spa at 1697 Monroe Ave, Rochester (Brighton), NY. 4.8-star nail salon known for pedicures & gel manicures. Call (585) 271-3333."
+}

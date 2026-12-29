@@ -1,0 +1,83 @@
+{
+  "slug": "alpha-european-grocery-and-deli",
+  "name": "Alpha European Grocery & Deli",
+  "logoText": "Alpha European Grocery & Deli",
+  "category": "European Grocery & Deli",
+  "schemaType": "GroceryStore",
+  "preset": "food-bakery",
+  "heroStyle": "split",
+  "palette": {
+    "primary": "#1D4E4F",
+    "accent": "#C87D28",
+    "heroBg": "#112D2E"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "305 East Ridge Road, Rochester, NY 14621",
+  "addressParts": {
+    "street": "305 East Ridge Road",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14621"
+  },
+  "mapQuery": "305 East Ridge Road, Rochester, NY 14621",
+  "phone": "(585) 342-3888",
+  "phoneHref": "tel:+15853423888",
+  "socialLink": "https://www.facebook.com/alphaeuropean",
+  "socialLabel": "Facebook (@alphaeuropean)",
+  "rating": "4.6",
+  "reviewCount": 88,
+  "hoursVerified": false,
+  "servicesNavLabel": "Selection",
+  "servicesHeading": "Deli Counter & European Market",
+  "servicesIntro": "Authentic smoked sausages, imported cheeses, fresh deli cuts, and hard-to-find European pantry staples on East Ridge Road.",
+  "bookingLabel": "Ask About Weekly Specials",
+  "formHeading": "Product & Deli Inquiry",
+  "tagline": "Authentic European smoked sausages, cheeses, and deli staples in Rochester.",
+  "heroSubtitle": "Rated 4.6 stars across 88 Google reviews, Alpha European Grocery & Deli brings traditional European flavors and specialty imports to East Ridge Road.",
+  "services": [
+    {
+      "title": "Smoked Sausages & Kielbasa",
+      "desc": "Traditional smoked sausages, cured meats, and deli favorites sliced to order."
+    },
+    {
+      "title": "European Cheeses",
+      "desc": "Rich imported cheeses from across Europe for sandwiches, platters, and cooking."
+    },
+    {
+      "title": "Fresh Deli Counter",
+      "desc": "Custom-sliced cold cuts, salads, and ready-to-serve specialties."
+    },
+    {
+      "title": "Imported Pantry Staples",
+      "desc": "Teas, pickles, preserves, grains, spices, and authentic European groceries."
+    },
+    {
+      "title": "European Sweets & Baked Goods",
+      "desc": "Chocolates, wafers, biscuits, and nostalgic treats."
+    },
+    {
+      "title": "Weekly Specials",
+      "desc": "Stop in or call (585) 342-3888 to hear what's fresh and on special this week."
+    }
+  ],
+  "aboutHeading": "A Taste of Europe on East Ridge Road",
+  "aboutParagraphs": [
+    "Alpha European Grocery & Deli at 305 East Ridge Road is a neighborhood specialty market stocking traditional smoked sausages, imported cheeses, and everyday European groceries.",
+    "With 88 Google reviews and a 4.6-star rating, shoppers visit from all over Rochester for authentic ingredients you won't find in standard supermarkets."
+  ],
+  "highlights": [
+    "4.6 ★ Google rating from 88 Rochester shoppers",
+    "Specialty smoked sausages, European cheeses, and deli counter",
+    "Hard-to-find imported pantry items and sweets",
+    "Conveniently located at 305 East Ridge Road"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "deli-1",
+    "secondary": "deli-2",
+    "altHero": "European deli counter stocked with meats and cheeses",
+    "altSecondary": "Curated cheese display at a specialty grocery"
+  },
+  "metaDescription": "Alpha European Grocery & Deli at 305 East Ridge Rd, Rochester, NY. Smoked sausages, European cheeses & specialty groceries. Call (585) 342-3888."
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "zool-barbershop",
+  "name": "Zool Barbershop Rochester",
+  "logoText": "Zool Barbershop",
+  "category": "Barber Shop",
+  "schemaType": "BarberShop",
+  "preset": "grooming-barber",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#18181B",
+    "accent": "#D97706",
+    "heroBg": "#09090B"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "800 S Clinton Ave, Rochester, NY 14620",
+  "addressParts": {
+    "street": "800 S Clinton Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14620"
+  },
+  "mapQuery": "800 S Clinton Ave, Rochester, NY 14620",
+  "phone": "(585) 415-5264",
+  "phoneHref": "tel:+15854155264",
+  "socialLink": "https://www.instagram.com/zool_barber/",
+  "socialLabel": "Instagram (@zool_barber)",
+  "bookingUrl": "https://booksy.com/en-us/1623742_zool-barbershop-rochester_barber-shop_29985_rochester",
+  "bookingLabel": "Book on Booksy",
+  "formHeading": "Questions or Walk-In Inquiry",
+  "rating": "4.9",
+  "reviewCount": 93,
+  "hoursVerified": false,
+  "tagline": "Sharp fades, hot towel shaves, and modern grooming on South Clinton.",
+  "heroSubtitle": "Rated 4.9 stars across 93 Google reviews, Zool Barbershop Rochester blends precision fades, beard trims, and facials — book online via Booksy or stop by for weekend walk-ins.",
+  "servicesHeading": "Services & Popular Cuts",
+  "servicesIntro": "Book your chair directly on Booksy or call (585) 415-5264.",
+  "services": [
+    {
+      "title": "Male Haircut",
+      "price": "$30",
+      "desc": "30-minute precision fade, taper, or scissor cut tailored to your look."
+    },
+    {
+      "title": "Haircut & Beard",
+      "price": "$40",
+      "desc": "45-minute full haircut paired with detailed beard shaping and razor finish."
+    },
+    {
+      "title": "Line Up / Edge Up",
+      "price": "$20",
+      "desc": "15-minute crisp hairline and neckline refresh between cuts."
+    },
+    {
+      "title": "Hot Towel Shaves",
+      "desc": "Relaxing hot towel preparation and smooth straight-razor shave."
+    },
+    {
+      "title": "Facials & Grooming Care",
+      "desc": "Refreshing barbershop facial treatment to leave skin clean and energized."
+    },
+    {
+      "title": "Kids Haircuts & Weekend Walk-Ins",
+      "desc": "Clean cuts for kids plus weekend walk-in availability."
+    }
+  ],
+  "aboutHeading": "Modern Barbering in the South Wedge",
+  "aboutParagraphs": [
+    "Located at 800 S Clinton Ave in Rochester, Zool Barbershop combines crisp modern fades with classic grooming rituals like hot towel shaves and facials.",
+    "With a 4.9-star Google rating from 93 reviews and seamless online booking on Booksy, getting a great cut is effortless."
+  ],
+  "highlights": [
+    "4.9 ★ Google rating from 93 Rochester clients",
+    "Instant online booking through Booksy",
+    "Fades, beard trims, hot towel shaves, and facials",
+    "South Clinton Ave location with weekend walk-ins"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "barber-3",
+    "secondary": "barber-1",
+    "altHero": "Client receiving a sharp modern fade at a barbershop",
+    "altSecondary": "Barber crafting a clean haircut in a stylish shop"
+  },
+  "metaDescription": "Zool Barbershop Rochester at 800 S Clinton Ave, Rochester, NY. 4.9-star fades, beard trims, hot towel shaves & facials. Book on Booksy or call (585) 415-5264."
+}

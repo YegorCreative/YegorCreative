@@ -1,0 +1,80 @@
+{
+  "slug": "visions-barbershop",
+  "name": "Visions Barbershop",
+  "logoText": "Visions Barbershop",
+  "category": "Barber Shop",
+  "schemaType": "BarberShop",
+  "preset": "grooming-barber",
+  "heroStyle": "split",
+  "palette": {
+    "primary": "#1E3A5F",
+    "accent": "#C97B2E",
+    "heroBg": "#122238"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "511 Thurston Rd, Rochester, NY 14619",
+  "addressParts": {
+    "street": "511 Thurston Rd",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14619"
+  },
+  "mapQuery": "511 Thurston Rd, Rochester, NY 14619",
+  "phone": "(585) 491-6308",
+  "phoneHref": "tel:+15854916308",
+  "rating": "4.6",
+  "reviewCount": 106,
+  "hoursVerified": false,
+  "bookingLabel": "Call for an Appointment",
+  "formHeading": "Appointment & Walk-In Inquiry",
+  "tagline": "A trusted 19th Ward neighborhood barbershop on Thurston Road.",
+  "heroSubtitle": "Serving Rochester's 19th Ward for years, Visions Barbershop delivers sharp cuts, clean beard trims, and classic neighborhood camaraderie.",
+  "servicesHeading": "Haircut & Beard Services",
+  "servicesIntro": "Dependable cuts and grooming from experienced neighborhood barbers.",
+  "services": [
+    {
+      "title": "Classic Haircuts & Fades",
+      "desc": "Bald fades, mid fades, tapers, and classic cuts tailored to your style."
+    },
+    {
+      "title": "Beard Trim & Razor Line-Up",
+      "desc": "Clean beard shaping and razor-sharp cheek and neck lines."
+    },
+    {
+      "title": "Full Cut & Beard Service",
+      "desc": "Complete grooming session from hairline to beard finish."
+    },
+    {
+      "title": "Kids & Student Cuts",
+      "desc": "Clean, sharp cuts for school days, pictures, and special occasions."
+    },
+    {
+      "title": "Shape-Ups & Edge-Ups",
+      "desc": "Quick touch-ups to keep your cut looking fresh all week."
+    },
+    {
+      "title": "Hot Towel Finish",
+      "desc": "Classic barbershop comfort to wrap up your visit."
+    }
+  ],
+  "aboutHeading": "Proudly Serving Rochester's 19th Ward",
+  "aboutParagraphs": [
+    "Visions Barbershop at 511 Thurston Rd is a long-running staple of Rochester's 19th Ward. Generations of neighbors stop in for consistent cuts and real community conversation.",
+    "Backed by 106 Google reviews and a 4.6-star rating, our barbers take pride in making every client look and feel their sharpest."
+  ],
+  "highlights": [
+    "Long-running neighborhood barbershop in the 19th Ward",
+    "4.6 ★ rating across 106 Google reviews",
+    "Haircuts, fades, line-ups, and beard grooming",
+    "Call (585) 491-6308 for current hours and chair availability"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "barber-2",
+    "secondary": "barber-3",
+    "altHero": "Close-up of a crisp haircut at a neighborhood barbershop",
+    "altSecondary": "Client getting a clean fade haircut"
+  },
+  "metaDescription": "Visions Barbershop at 511 Thurston Rd in Rochester's 19th Ward. Neighborhood haircuts, fades & beard trims. Call (585) 491-6308."
+}

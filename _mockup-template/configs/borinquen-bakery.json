@@ -1,0 +1,131 @@
+{
+  "slug": "borinquen-bakery",
+  "name": "Borinquen Bakery",
+  "logoText": "Borinquen Bakery",
+  "category": "Puerto Rican Bakery & Restaurant",
+  "schemaType": "Bakery",
+  "preset": "food-bakery",
+  "heroStyle": "split",
+  "palette": {
+    "primary": "#9B2226",
+    "accent": "#CA6702",
+    "heroBg": "#2B1410"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "1195 N Clinton Ave, Rochester, NY 14621",
+  "addressParts": {
+    "street": "1195 N Clinton Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14621"
+  },
+  "mapQuery": "1195 N Clinton Ave, Rochester, NY 14621",
+  "phone": "(585) 544-7455",
+  "phoneHref": "tel:+15855447455",
+  "socialLink": "https://facebook.com/BorinquenBakery585",
+  "socialLabel": "Facebook (@BorinquenBakery585)",
+  "rating": "4.5",
+  "reviewCount": 1088,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Sat 7 AM – 5:30 PM",
+  "hoursSummary": "Mon–Sat 7:00 AM – 5:30 PM · Closed Sunday",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "7:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "7:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "7:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "7:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "7:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "7:00 AM – 5:30 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Sa 07:00-17:30"
+  ],
+  "servicesNavLabel": "Menu",
+  "servicesHeading": "Fresh Bakery & Hot Kitchen",
+  "servicesIntro": "Stop in on North Clinton Avenue for fresh-baked Puerto Rican bread, pastries, donuts, and hot homestyle meals.",
+  "bookingLabel": "Order or Inquire",
+  "formHeading": "Bakery Order & Catering Inquiry",
+  "tagline": "Authentic Puerto Rican bread, pastries, and hot meals in Rochester.",
+  "heroSubtitle": "Loved by over 1,000 Google reviewers, Borinquen Bakery brings warm fresh-baked bread, handmade pastries, and classic Puerto Rican comfort food to North Clinton Ave.",
+  "services": [
+    {
+      "title": "Fresh Pan Sobao & Bread",
+      "desc": "Warm, soft Puerto Rican loaves baked fresh daily."
+    },
+    {
+      "title": "Pastries & Quesitos",
+      "desc": "Flaky guava pastries, quesitos, and sweet bakery favorites."
+    },
+    {
+      "title": "Freshly Fried Donuts",
+      "desc": "Classic bakery donuts fried fresh for morning coffee or family boxes."
+    },
+    {
+      "title": "Hot Puerto Rican Plates",
+      "desc": "Hearty rice, beans, roasted meats, and traditional daily specials."
+    },
+    {
+      "title": "Empanadas & Savory Bites",
+      "desc": "Crisp savory turnovers and grab-and-go counter favorites."
+    },
+    {
+      "title": "Custom Cakes & Party Orders",
+      "desc": "Call ahead for celebration cakes and group pastry trays."
+    }
+  ],
+  "aboutHeading": "A North Clinton Avenue Staple",
+  "aboutParagraphs": [
+    "Borinquen Bakery has earned more than 1,088 Google reviews as one of Rochester's go-to spots for Puerto Rican baked goods and hot counter food.",
+    "Open Monday through Saturday starting at 7:00 AM, we welcome morning regulars, lunch crowds, and families picking up fresh bread and pastries."
+  ],
+  "highlights": [
+    "Over 1,088 Google reviews (4.5 ★ rating)",
+    "Fresh bread, pastries, and hot kitchen plates under one roof",
+    "Open early Mon–Sat at 7:00 AM on N Clinton Ave",
+    "Call (585) 544-7455 for daily specials and large orders"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Phenomenal Fresh Bread",
+      "summary": "Customers consistently rave about the warm, soft loaves fresh from the bakery."
+    },
+    {
+      "title": "Hot Made-to-Order Donuts",
+      "summary": "Reviewers highlight staff frying fresh batches of donuts right for their order."
+    },
+    {
+      "title": "Neighborhood Favorite",
+      "summary": "Over a thousand local reviews make Borinquen Bakery a staple on North Clinton Ave."
+    }
+  ],
+  "photos": {
+    "hero": "bakery-1",
+    "secondary": "bakery-4",
+    "altHero": "Assorted fresh pastries in a warm bakery display",
+    "altSecondary": "Baker preparing fresh baked treats"
+  },
+  "metaDescription": "Borinquen Bakery at 1195 N Clinton Ave, Rochester, NY. Puerto Rican bakery & restaurant open Mon–Sat 7 AM–5:30 PM. Call (585) 544-7455."
+}

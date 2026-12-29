@@ -1,0 +1,80 @@
+{
+  "slug": "sams-tires",
+  "name": "Sams Tires",
+  "logoText": "Sam's Tires",
+  "category": "Tire Shop & Auto Service",
+  "schemaType": "AutoRepair",
+  "preset": "auto-shop",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#18181B",
+    "accent": "#DC2626",
+    "heroBg": "#0D0D0F"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "855 St Paul St, Rochester, NY 14605",
+  "addressParts": {
+    "street": "855 St Paul St",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14605"
+  },
+  "mapQuery": "855 St Paul St, Rochester, NY 14605",
+  "phone": "(585) 790-7124",
+  "phoneHref": "tel:+15857907124",
+  "rating": "4.9",
+  "reviewCount": 64,
+  "hoursVerified": false,
+  "bookingLabel": "Check Same-Day Availability",
+  "formHeading": "Tire Size & Service Inquiry",
+  "tagline": "New & used tires, fast flat repairs, and brakes on St Paul Street.",
+  "heroSubtitle": "Rated 4.9 stars across 64 Google reviews, Sams Tires gets Rochester drivers back on the road quickly with quality new and used tires, balancing, oil changes, and brakes.",
+  "servicesHeading": "Tires & Quick Auto Service",
+  "servicesIntro": "Call (585) 790-7124 to check same-day tire sizes and walk-in availability.",
+  "services": [
+    {
+      "title": "New & Quality Used Tires",
+      "desc": "Affordable new and inspected used tires for sedans, SUVs, and trucks."
+    },
+    {
+      "title": "Flat Tire Repairs",
+      "desc": "Quick patches, plugs, and valve stem replacements to get you rolling."
+    },
+    {
+      "title": "Mounting & Wheel Balancing",
+      "desc": "Smooth, vibration-free tire installation and balancing."
+    },
+    {
+      "title": "Seasonal Tire Changeovers",
+      "desc": "Swap winter and all-season tires quickly as Rochester weather shifts."
+    },
+    {
+      "title": "Brake Service",
+      "desc": "Pad and rotor replacements while your wheels are already off."
+    },
+    {
+      "title": "Oil Changes & General Repair",
+      "desc": "Convenient routine oil changes and everyday mechanical fixes."
+    }
+  ],
+  "aboutHeading": "Fast, Honest Tire Service in Upper Falls",
+  "aboutParagraphs": [
+    "Located at 855 St Paul St in Rochester, Sams Tires specializes in quality new and used tires, fast tire repairs, wheel balancing, brakes, and oil changes.",
+    "With a 4.9-star rating from 64 Google reviews, drivers count on us for fair prices and same-day help when a flat strikes."
+  ],
+  "highlights": [
+    "4.9 ★ Google rating across 64 Rochester reviews",
+    "New & inspected used tires for most vehicle sizes",
+    "Fast flat repairs, balancing, brakes, and oil changes",
+    "Call (585) 790-7124 for same-day availability"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "auto-4",
+    "secondary": "auto-3",
+    "altHero": "Tire technician servicing a vehicle wheel in the garage",
+    "altSecondary": "Mechanic mounting a car tire"
+  },
+  "metaDescription": "Sams Tires at 855 St Paul St, Rochester, NY. 4.9-star tire shop for new & used tires, flat repairs, balancing, brakes & oil changes. Call (585) 790-7124."
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "leons-quality-cuts",
+  "name": "Leon's Quality Cuts LLC",
+  "logoText": "Leon's Quality Cuts",
+  "category": "Barber Shop",
+  "schemaType": "BarberShop",
+  "preset": "grooming-barber",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#1C1917",
+    "accent": "#C58F3B",
+    "heroBg": "#141210"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "411 Chili Ave, Rochester, NY 14611",
+  "addressParts": {
+    "street": "411 Chili Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14611"
+  },
+  "mapQuery": "411 Chili Ave, Rochester, NY 14611",
+  "phone": "(585) 295-3357",
+  "phoneHref": "tel:+15852953357",
+  "rating": "4.9",
+  "reviewCount": 371,
+  "hoursVerified": true,
+  "hoursShort": "Mon, Wed–Sat 9:30 AM – 6 PM",
+  "hoursSummary": "Mon & Wed–Sat 9:30 AM – 6:00 PM · Closed Tue & Sun",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "9:30 AM – 6:00 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "Closed"
+    },
+    {
+      "day": "Wednesday",
+      "time": "9:30 AM – 6:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "9:30 AM – 6:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "9:30 AM – 6:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "9:30 AM – 6:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo 09:30-18:00",
+    "We-Sa 09:30-18:00"
+  ],
+  "bookingLabel": "Request a Cut",
+  "formHeading": "Book or Ask About Availability",
+  "tagline": "Precision cuts for every age and hair texture on Chili Ave.",
+  "heroSubtitle": "A Black-owned Rochester barbershop trusted by hundreds of regulars for sharp fades, clean beard trims, and dependable neighborhood service.",
+  "servicesHeading": "Barber Services",
+  "servicesIntro": "Classic cuts, modern fades, and detailed beard work tailored to all hair textures and ages.",
+  "services": [
+    {
+      "title": "Signature Haircut & Fade",
+      "desc": "Tailored fades, tapers, and classic cuts finished with a crisp razor line-up."
+    },
+    {
+      "title": "Beard Trim & Shaping",
+      "desc": "Detailed beard sculpting, cheek and neck line-ups, and clean finishing."
+    },
+    {
+      "title": "Haircut & Beard Combo",
+      "desc": "Full haircut paired with beard shaping for a sharp, cohesive look."
+    },
+    {
+      "title": "Kids & Youth Cuts",
+      "desc": "Patient, welcoming cuts for kids and teens of all hair textures."
+    },
+    {
+      "title": "Line-Up & Edge-Up",
+      "desc": "Quick maintenance between full cuts to keep your hairline and neckline sharp."
+    },
+    {
+      "title": "Senior Cuts",
+      "desc": "Comfortable, classic cuts with unhurried attention to detail."
+    }
+  ],
+  "aboutHeading": "Craftsmanship & Community on Chili Avenue",
+  "aboutParagraphs": [
+    "Leon's Quality Cuts LLC is a Black-owned barbershop proudly serving Rochester from 411 Chili Ave. Clients of all ages and hair textures count on consistent, detailed work in a welcoming neighborhood shop.",
+    "With a 4.9-star Google rating across 371 reviews, our reputation is built on taking care of every person who sits in the chair."
+  ],
+  "highlights": [
+    "Black-owned neighborhood barbershop on Chili Avenue",
+    "Experienced with all ages and hair textures",
+    "4.9 ★ rating from 371 Rochester Google reviews",
+    "Easy tap-to-call scheduling at (585) 295-3357"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Accommodating Service",
+      "summary": "Reviewers note that Leon goes above and beyond and even fits in last-minute calls when possible."
+    },
+    {
+      "title": "Sharp Beard Trims",
+      "summary": "Customers consistently praise the clean beard work and attention to detail on every cut."
+    },
+    {
+      "title": "Fair Local Pricing",
+      "summary": "Regulars highlight reasonable prices paired with top-tier quality."
+    }
+  ],
+  "photos": {
+    "hero": "barber-1",
+    "secondary": "barber-4",
+    "altHero": "Barber giving a precision haircut in a modern barbershop",
+    "altSecondary": "Close-up of barber scissor work"
+  },
+  "metaDescription": "Leon's Quality Cuts LLC at 411 Chili Ave, Rochester, NY. 4.9-star Black-owned barbershop serving all ages and hair textures. Call (585) 295-3357."
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "webster-auto-clinic",
+  "name": "Webster Auto Clinic",
+  "logoText": "Webster Auto Clinic",
+  "category": "Auto Repair",
+  "schemaType": "AutoRepair",
+  "preset": "auto-shop",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#1E3A5F",
+    "accent": "#E06D22",
+    "heroBg": "#0F1E33"
+  },
+  "area": "Webster",
+  "isResidential": false,
+  "address": "893 Ridge Rd, Webster, NY 14580",
+  "addressParts": {
+    "street": "893 Ridge Rd",
+    "city": "Webster",
+    "state": "NY",
+    "zip": "14580"
+  },
+  "mapQuery": "893 Ridge Rd, Webster, NY 14580",
+  "phone": "(585) 671-9480",
+  "phoneHref": "tel:+15856719480",
+  "socialLink": "http://www.facebook.com/Webster-auto-clinic-124415190967522/",
+  "socialLabel": "Facebook Page",
+  "rating": "4.9",
+  "reviewCount": 66,
+  "hoursVerified": false,
+  "bookingLabel": "Request an Appointment",
+  "formHeading": "Schedule Service at Webster Auto Clinic",
+  "tagline": "4.9-star auto repair, alignments, and NYS inspections in Webster.",
+  "heroSubtitle": "Trusted by Webster drivers for oil changes, tires, alignments, diagnostics, and New York State inspections right on Ridge Road.",
+  "servicesHeading": "Complete Auto Care in Webster",
+  "servicesIntro": "Full-service maintenance and diagnostics to keep your vehicle safe and inspected year-round.",
+  "services": [
+    {
+      "title": "New York State Inspections",
+      "desc": "Fast, thorough NYS safety and emissions inspections."
+    },
+    {
+      "title": "Oil Changes & Maintenance",
+      "desc": "Manufacturer-recommended oil, filter, and fluid service."
+    },
+    {
+      "title": "Tires & Wheel Alignments",
+      "desc": "New tires, mounting, balancing, and precision wheel alignments."
+    },
+    {
+      "title": "Computer Diagnostics",
+      "desc": "Accurate check-engine light and electrical troubleshooting."
+    },
+    {
+      "title": "Brakes & Suspension",
+      "desc": "Brake pads, rotors, shocks, struts, and steering repairs."
+    },
+    {
+      "title": "Heating, A/C & General Repair",
+      "desc": "Year-round comfort and dependable mechanical repairs."
+    }
+  ],
+  "aboutHeading": "Trusted Neighborhood Auto Care on Ridge Road",
+  "aboutParagraphs": [
+    "Webster Auto Clinic at 893 Ridge Rd provides honest, thorough automotive service for Webster and eastern Monroe County drivers.",
+    "Our 4.9-star Google rating across 66 reviews reflects dependable workmanship on everything from NYS inspections to complex diagnostics."
+  ],
+  "highlights": [
+    "4.9 ★ Google rating across 66 Webster reviews",
+    "NYS inspections, alignments, tires, oil changes & diagnostics",
+    "Convenient Ridge Road location in Webster, NY",
+    "Call (585) 671-9480 to schedule your visit"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "auto-2",
+    "secondary": "auto-1",
+    "altHero": "Auto technician performing careful diagnostics and repair",
+    "altSecondary": "Friendly local mechanic servicing a car"
+  },
+  "metaDescription": "Webster Auto Clinic at 893 Ridge Rd, Webster, NY. 4.9-star auto repair, tires, alignments, diagnostics & NYS inspections. Call (585) 671-9480."
+}

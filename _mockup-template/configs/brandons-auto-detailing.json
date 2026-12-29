@@ -1,0 +1,119 @@
+{
+  "slug": "brandons-auto-detailing",
+  "name": "Brandon's Auto Detailing",
+  "logoText": "Brandon's Auto Detailing",
+  "category": "Auto Detailing",
+  "schemaType": "AutoWash",
+  "preset": "auto-shop",
+  "heroStyle": "full",
+  "palette": {
+    "primary": "#111827",
+    "accent": "#2563EB",
+    "heroBg": "#0B1120"
+  },
+  "area": "Henrietta",
+  "isResidential": false,
+  "address": "1921 Brighton Henrietta Town Line Rd Building 1 Unit 1, Rochester, NY 14623",
+  "addressParts": {
+    "street": "1921 Brighton Henrietta Town Line Rd Bldg 1 Unit 1",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14623"
+  },
+  "mapQuery": "1921 Brighton Henrietta Town Line Rd, Rochester, NY 14623",
+  "phone": "(585) 770-8527",
+  "phoneHref": "tel:+15857708527",
+  "socialLink": "https://www.facebook.com/Brandons-Auto-Detailing-112304547230599",
+  "socialLabel": "Facebook Page",
+  "rating": "5.0",
+  "reviewCount": 126,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Wed 9–5 · Thu–Sat 8–6",
+  "hoursSummary": "Mon–Wed 9:00 AM – 5:00 PM · Thu–Sat 8:00 AM – 6:00 PM · Closed Sun",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "8:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "8:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "8:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-We 09:00-17:00",
+    "Th-Sa 08:00-18:00"
+  ],
+  "servicesNavLabel": "Packages",
+  "servicesHeading": "Detailing & Protection Packages",
+  "servicesIntro": "Showroom-level interior and exterior detailing, paint correction, and ceramic coating in Henrietta.",
+  "bookingLabel": "Request a Detailing Quote",
+  "formHeading": "Book Your Detail",
+  "tagline": "5.0-star auto detailing, paint correction, and ceramic coating in Henrietta.",
+  "heroSubtitle": "With a perfect 5.0 rating across 126 Google reviews, Brandon's Auto Detailing restores and protects your vehicle inside and out.",
+  "services": [
+    {
+      "title": "Full Interior Detailing",
+      "desc": "Deep vacuuming, steam sanitizing, carpet & seat extraction, and leather conditioning."
+    },
+    {
+      "title": "Exterior Wash & Decontamination",
+      "desc": "Foam wash, clay bar treatment, wheel & tire detailing, and gloss sealant."
+    },
+    {
+      "title": "Paint Correction",
+      "desc": "Machine polishing to remove swirls, light scratches, and oxidation for deep clarity."
+    },
+    {
+      "title": "Ceramic Coating",
+      "desc": "Long-term hydrophobic paint protection built to handle Western NY winters."
+    },
+    {
+      "title": "Full Inside & Out Package",
+      "desc": "Complete top-to-bottom restoration for daily drivers and weekend vehicles."
+    },
+    {
+      "title": "Pre-Sale & Lease Return Prep",
+      "desc": "Refresh your vehicle to look its absolute best before selling or turning it in."
+    }
+  ],
+  "aboutHeading": "Obsessive Attention to Every Finish",
+  "aboutParagraphs": [
+    "Located on Brighton Henrietta Town Line Road, Brandon's Auto Detailing treats every vehicle — from family SUVs to collector cars — with meticulous care.",
+    "Our 5.0-star Google rating across 126 reviews reflects our commitment to spotless interiors, mirror-like paint, and reliable scheduling."
+  ],
+  "highlights": [
+    "Perfect 5.0 ★ rating across 126 Google reviews",
+    "Interior & exterior detailing, paint correction, and ceramic coating",
+    "Convenient Henrietta shop on Brighton Henrietta Town Line Rd",
+    "Open Monday through Saturday"
+  ],
+  "reviewThemes": [],
+  "photos": {
+    "hero": "detail-1",
+    "secondary": "detail-2",
+    "altHero": "Auto detailer machine-polishing a vehicle's paint finish",
+    "altSecondary": "Foam wash treatment on a freshly detailed car"
+  },
+  "metaDescription": "Brandon's Auto Detailing in Henrietta, NY. 5.0-star interior & exterior detailing, paint correction & ceramic coating. Call (585) 770-8527."
+}
