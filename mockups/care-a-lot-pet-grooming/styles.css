@@ -1205,29 +1205,1006 @@ p:last-child { margin-bottom: 0; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
+
+/* === V3 DRIBBBLE-INSPIRED BESPOKE HEROES & POLISH === */
+.hero { overflow-x: clip; }
+.hero-title em { font-style: italic; color: var(--accent); }
+.btn-outline-light {
+  background: transparent;
+  color: #FFFFFF;
+  border: 1.5px solid rgba(255,255,255,0.52);
+}
+.btn-outline-light:hover { background: rgba(255,255,255,0.12); border-color: #FFFFFF; }
+.btn-light-solid {
+  background: #FFFFFF;
+  color: #141414;
+  border: 1.5px solid #FFFFFF;
+}
+.btn-light-solid:hover { background: #F0ECE6; }
+
+/* Section Dividers */
+.section-divider { line-height: 0; overflow: hidden; }
+.divider-wave svg { display: block; width: 100%; height: 54px; }
+.divider-scallop {
+  height: 22px;
+  background-color: var(--scallop-bg, var(--bg));
+  background-image: radial-gradient(circle at 18px 22px, var(--scallop-fg, var(--bg-alt)) 16px, transparent 17px);
+  background-size: 36px 22px;
+}
+
+/* Smooth Infinite Marquee */
+.marquee-band {
+  overflow: hidden;
+  padding: 13px 0;
+  white-space: nowrap;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.marquee-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  will-change: transform;
+  animation: yc-marquee 26s linear infinite;
+}
+.marquee-dark { background: #242321; color: #F4ECE8; }
+.marquee-cream { background: #FFF8EB; color: #C41E2B; border-top: 2px solid #241612; border-bottom: 2px solid #241612; }
+.marquee-yellow { background: #EAB308; color: #121210; }
+.mq-dot { opacity: 0.65; }
+@keyframes yc-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Giant Footer Wordmark (SALONO) */
+.footer-giant-wordmark {
+  font-family: 'Cinzel', var(--font-display);
+  font-size: clamp(2.6rem, 8.2vw, 7.2rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 0.95;
+  color: #C5A367;
+  text-align: center;
+  padding: 28px 0 18px;
+  border-top: 1px solid rgba(197,163,103,0.28);
+  margin-top: 26px;
+}
+
+/* 1. RAZOR PANEL (Leon's Quality Cuts) */
+.hero-razor {
+  position: relative;
+  padding: 36px 0 44px;
+  background: #1C1612;
+  color: #FAF6F0;
+}
+.hero-razor-bg {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; filter: blur(18px) brightness(0.45) saturate(0.9);
+  transform: scale(1.06);
+}
+.razor-panel {
+  position: relative; z-index: 2;
+  background: #151513;
+  border: 1px solid rgba(194,162,129,0.28);
+  border-radius: 10px;
+  padding: 34px 40px 26px;
+  box-shadow: 0 28px 70px rgba(0,0,0,0.55);
+  overflow: hidden;
+}
+.razor-arc { position: absolute; right: -30px; top: 40px; width: 520px; pointer-events: none; }
+.razor-top-row {
+  display: grid; grid-template-columns: 0.95fr 1.15fr; gap: 36px; align-items: center;
+  position: relative; z-index: 2;
+}
+.razor-sub { color: #D7CEC2; font-size: 0.98rem; margin: 10px 0 20px; max-width: 44ch; }
+.razor-photo-wrap { border-radius: 6px; overflow: hidden; border: 1px solid rgba(194,162,129,0.25); aspect-ratio: 16/10; }
+.razor-photo-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.razor-headline-wrap { margin-top: 22px; position: relative; z-index: 2; }
+.razor-title {
+  font-size: clamp(3.1rem, 7.2vw, 6.4rem);
+  line-height: 0.9;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #C2A281;
+  font-weight: 600;
+  margin: 0;
+}
+.razor-title em { color: #FAF6F0; font-style: italic; }
+.razor-foot-strip {
+  margin-top: 22px; padding-top: 16px;
+  border-top: 1px solid rgba(194,162,129,0.22);
+  display: flex; flex-wrap: wrap; gap: 16px 32px;
+  font-size: 0.9rem; color: #D7CEC2;
+}
+.razor-foot-strip strong { color: #C2A281; }
+
+/* 2. GENTLEMAN MENU (Zool Barbershop) */
+.hero-gentleman {
+  position: relative;
+  background: linear-gradient(135deg, #1A2322 0%, #2C3D3B 100%);
+  color: #F2F0E8;
+  padding: 44px 0 56px;
+}
+.gentleman-top-type {
+  font-family: var(--font-display);
+  font-size: clamp(3.6rem, 11vw, 9.2rem);
+  line-height: 0.85;
+  letter-spacing: 0.02em;
+  color: rgba(242,240,232,0.07);
+  position: absolute; top: 14px; left: 50%; transform: translateX(-50%);
+  white-space: nowrap; pointer-events: none; user-select: none;
+}
+.gentleman-grid {
+  position: relative; z-index: 2;
+  display: grid; grid-template-columns: 1.05fr 0.85fr 0.95fr; gap: 28px; align-items: center;
+}
+.gentleman-title {
+  font-size: clamp(2.8rem, 5.2vw, 4.7rem);
+  line-height: 0.95; text-transform: uppercase; color: #F2F0E8; margin-bottom: 14px;
+}
+.gentleman-title em { color: #C98A4B; font-style: normal; }
+.gentleman-left .hero-sub { color: #CFD8D4; }
+.gentleman-meta {
+  display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 18px;
+  font-size: 0.88rem; color: #CFD8D4;
+}
+.gentleman-portrait {
+  border-radius: 180px 180px 14px 14px;
+  overflow: hidden;
+  border: 2px solid rgba(201,138,75,0.45);
+  box-shadow: 0 24px 50px rgba(0,0,0,0.45);
+  aspect-ratio: 4/5;
+}
+.gentleman-portrait img { width: 100%; height: 100%; object-fit: cover; }
+.gentleman-menu-col {
+  background: rgba(15,21,20,0.68);
+  border: 1px solid rgba(242,240,232,0.14);
+  border-radius: 14px;
+  padding: 22px 22px 18px;
+  backdrop-filter: blur(8px);
+}
+.gentleman-list { list-style: none; padding: 0; margin: 0; }
+.gentleman-list li {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 13px 0; border-bottom: 1px solid rgba(242,240,232,0.14);
+  font-size: 0.96rem; font-weight: 500;
+}
+.gentleman-list li:last-child { border-bottom: 0; }
+.gentleman-book-pill {
+  padding: 5px 13px; border-radius: 999px;
+  background: #C98A4B; color: #141B1A; font-weight: 700; font-size: 0.8rem;
+  text-decoration: none; text-transform: uppercase; letter-spacing: 0.06em;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.gentleman-book-pill:hover { background: #DDA162; transform: translateY(-1px); }
+
+/* 3. PENO POLAROID (Visions Barbershop) */
+.hero-peno {
+  background: #E7DAD4;
+  color: #242321;
+  padding: 36px 0 0;
+}
+.peno-grid {
+  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center;
+  padding-bottom: 36px;
+}
+.peno-pill {
+  display: inline-block; padding: 6px 14px; border-radius: 999px;
+  background: #242321; color: #F4ECE8; font-weight: 700; font-size: 0.8rem;
+  letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px;
+}
+.peno-title {
+  font-size: clamp(3.3rem, 6.8vw, 6rem);
+  line-height: 0.92; letter-spacing: 0.01em; text-transform: uppercase;
+  margin: 0 0 22px; color: #242321;
+}
+.peno-title em { color: #B8405E; font-style: normal; }
+.peno-lower-row { display: grid; grid-template-columns: 175px 1fr; gap: 24px; align-items: center; }
+.peno-polaroid {
+  margin: 0; background: #FFFFFF; padding: 10px 10px 14px; border-radius: 4px;
+  box-shadow: 0 16px 32px rgba(36,35,33,0.18);
+  transform: rotate(-4deg);
+  transition: transform 0.25s ease;
+}
+.peno-polaroid:hover { transform: rotate(-1deg) scale(1.02); }
+.peno-polaroid img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 2px; }
+.peno-polaroid figcaption { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 8px; text-align: center; color: #5C5450; }
+.peno-meta { font-size: 0.86rem; color: #5C5450; margin-top: 14px; font-weight: 500; }
+.peno-main-photo { position: relative; border-radius: 14px; overflow: visible; }
+.peno-main-photo img { width: 100%; aspect-ratio: 4/4.4; object-fit: cover; border-radius: 14px; box-shadow: 0 24px 48px rgba(36,35,33,0.22); }
+.peno-stat-float {
+  position: absolute; bottom: -16px; left: -18px;
+  background: #B8405E; color: #FFFFFF; padding: 14px 20px; border-radius: 12px;
+  box-shadow: 0 14px 30px rgba(184,64,94,0.35);
+}
+.peno-stat-float strong { display: block; font-family: var(--font-display); font-size: 1.9rem; line-height: 1; }
+.peno-stat-float span { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* 4. FASHION B&W (Rock's Hair Design) */
+.hero-fashion-bw {
+  background: #0D0D0D; color: #F3F1EB; padding: 28px 0 54px;
+}
+.fashion-top-bar {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  padding-bottom: 16px; margin-bottom: 28px;
+  border-bottom: 1px solid rgba(243,241,235,0.18);
+  font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: #BDBDBD;
+}
+.fashion-grid { display: grid; grid-template-columns: 0.95fr 1.15fr; gap: 40px; align-items: center; }
+.fashion-title {
+  font-size: clamp(3.6rem, 7.6vw, 6.8rem);
+  line-height: 0.88; text-transform: uppercase; letter-spacing: -0.01em;
+  color: #F3F1EB; margin: 0 0 18px;
+}
+.fashion-title em { font-style: italic; font-weight: 400; color: #D4CFC4; }
+.fashion-sub { color: #C7C3BA; }
+.fashion-addr { margin-top: 18px; font-size: 0.86rem; color: #A6A29A; letter-spacing: 0.04em; }
+.fashion-portraits { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; align-items: end; }
+.fashion-portraits figure { margin: 0; }
+.fashion-portraits img {
+  width: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.06);
+  transition: filter 0.35s ease, transform 0.35s ease;
+}
+.fashion-portraits figure:hover img { filter: grayscale(0%) contrast(1.02); transform: scale(1.015); }
+.fashion-p1 img { aspect-ratio: 4/5; }
+.fashion-p2 img { aspect-ratio: 4/4.6; }
+.fashion-portraits figcaption {
+  margin-top: 8px; font-size: 0.74rem; letter-spacing: 0.14em; color: #9E9A92;
+}
+
+/* 5. SALONO INLINE (Inamagic African Hair Braiding) */
+.hero-salono {
+  background: #10100F; color: #F2EEE5; padding: 42px 0 56px;
+}
+.salono-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
+.salono-title {
+  font-size: clamp(2.8rem, 6.1vw, 5.4rem);
+  line-height: 1.02; letter-spacing: 0.01em; color: #F2EEE5; margin: 10px 0 18px;
+}
+.salono-line { display: block; }
+.salono-mid { display: flex; align-items: center; gap: 16px; }
+.salono-inline-pill {
+  display: inline-block; width: clamp(92px, 12vw, 155px); height: clamp(46px, 5.5vw, 72px);
+  border-radius: 999px; overflow: hidden; border: 2px solid #C5A367; flex-shrink: 0;
+}
+.salono-inline-pill img { width: 100%; height: 100%; object-fit: cover; }
+.salono-title em { color: #C5A367; font-style: italic; font-family: 'Cinzel', Georgia, serif; }
+.salono-sub { color: #C7C2B6; }
+.salono-meta {
+  margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px 22px;
+  font-size: 0.88rem; color: #C7C2B6;
+}
+.salono-meta strong { color: #C5A367; }
+.salono-arch {
+  border-radius: 220px 220px 14px 14px; overflow: hidden;
+  border: 2px solid rgba(197,163,103,0.45);
+  box-shadow: 0 28px 60px rgba(0,0,0,0.55);
+  aspect-ratio: 4/4.8;
+}
+.salono-arch img { width: 100%; height: 100%; object-fit: cover; }
+
+/* 6. HALO EDITORIAL (CC Nails) */
+.hero-halo { background: #E9E1D8; color: #292623; padding: 28px 0 58px; }
+.halo-meta-top {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  padding-bottom: 14px; margin-bottom: 26px; border-bottom: 1px solid #CBBFAE;
+  font-size: 0.76rem; letter-spacing: 0.14em; text-transform: uppercase; color: #615850;
+}
+.halo-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 40px; align-items: center; }
+.halo-title {
+  font-size: clamp(3.2rem, 6.4vw, 5.6rem);
+  font-weight: 500; line-height: 0.95; letter-spacing: -0.02em; margin: 0 0 18px;
+}
+.halo-title em { color: #9C5A64; font-style: italic; }
+.halo-sub { color: #544C45; }
+.halo-right { position: relative; padding-bottom: 42px; }
+.halo-photo { border-radius: 8px; overflow: hidden; aspect-ratio: 1/1; box-shadow: 0 20px 44px rgba(41,38,35,0.14); }
+.halo-photo img { width: 100%; height: 100%; object-fit: cover; }
+.halo-float-card {
+  position: absolute; bottom: 0; left: -28px; width: min(320px, 92%);
+  background: #FAF7F3; border: 1px solid #D5C8B9; border-radius: 10px;
+  padding: 16px 18px; box-shadow: 0 18px 36px rgba(41,38,35,0.14);
+}
+.halo-float-head {
+  display: flex; justify-content: space-between; font-size: 0.74rem;
+  text-transform: uppercase; letter-spacing: 0.12em; color: #7C6E63;
+  padding-bottom: 8px; border-bottom: 1px solid #E3D9CD; margin-bottom: 8px;
+}
+.halo-float-card ul { list-style: none; padding: 0; margin: 0; }
+.halo-float-card li {
+  display: flex; justify-content: space-between; padding: 6px 0;
+  font-size: 0.88rem; border-bottom: 1px solid #EFE8DF;
+}
+.halo-float-card li:last-child { border-bottom: 0; }
+.halo-float-card a { color: #9C5A64; font-weight: 600; text-decoration: none; }
+
+/* 7. GLAM ARCH (Ty Ty Nails) */
+.hero-glam { background: #F6EEDC; color: #2E1C22; padding: 40px 0 36px; }
+.glam-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 44px; align-items: center; }
+.glam-visual { position: relative; max-width: 440px; margin: 0 auto; width: 100%; }
+.glam-arch-frame {
+  border-radius: 220px 220px 18px 18px; overflow: hidden;
+  border: 6px solid #FFFDF8; box-shadow: 0 22px 44px rgba(46,28,34,0.14);
+  aspect-ratio: 4/4.6;
+}
+.glam-arch-frame img { width: 100%; height: 100%; object-fit: cover; }
+.glam-circle-badge {
+  position: absolute; bottom: -14px; right: -18px; width: 138px; height: 138px;
+  border-radius: 50%; overflow: hidden; border: 5px solid #FFFDF8;
+  box-shadow: 0 14px 28px rgba(184,71,101,0.24);
+}
+.glam-circle-badge img { width: 100%; height: 100%; object-fit: cover; }
+.glam-script-tag {
+  font-family: 'Caveat', cursive; font-size: 1.45rem; color: #B84765;
+  display: inline-block; margin-bottom: 6px;
+}
+.glam-title { font-size: clamp(2.8rem, 5.4vw, 4.6rem); line-height: 1.02; margin: 0 0 14px; }
+.glam-title em { color: #B84765; font-style: italic; }
+.glam-quick-tiles {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px;
+}
+.glam-tile {
+  background: #FFFDF8; border: 1px solid #DFD2B8; border-radius: 12px;
+  padding: 12px 14px; text-decoration: none; color: #2E1C22;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.glam-tile:hover { transform: translateY(-2px); border-color: #B84765; }
+.glam-tile strong { display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #B84765; }
+.glam-tile span { font-size: 0.85rem; font-weight: 600; }
+
+/* 8. LACQUER FLOAT (TT Nail Spa) */
+.hero-lacquer { background: #ECF2EB; color: #183024; padding: 38px 0 54px; }
+.lacquer-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+.lacquer-pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #FFFFFF; border: 1px solid #CFDDD0; border-radius: 999px;
+  padding: 6px 14px; font-size: 0.8rem; font-weight: 600; color: #1B3B2B; margin-bottom: 16px;
+}
+.lacquer-title { font-size: clamp(2.9rem, 5.4vw, 4.7rem); line-height: 1.02; margin: 0 0 16px; }
+.lacquer-title em { color: #8A6B39; font-style: italic; }
+.lacquer-ribbon {
+  margin-top: 22px; padding-top: 16px; border-top: 1px solid #CFDDD0;
+  display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 0.88rem; color: #415A4D;
+}
+.lacquer-right { position: relative; }
+.lacquer-photo {
+  border-radius: 26px; overflow: hidden; aspect-ratio: 4/4.3;
+  box-shadow: 0 24px 50px rgba(24,48,36,0.14);
+}
+.lacquer-photo img { width: 100%; height: 100%; object-fit: cover; }
+.lacquer-review-float {
+  position: absolute; bottom: 20px; left: -24px;
+  background: rgba(255,255,255,0.94); backdrop-filter: blur(10px);
+  border: 1px solid #CFDDD0; border-radius: 16px; padding: 14px 18px;
+  box-shadow: 0 16px 34px rgba(24,48,36,0.16);
+}
+.lacquer-stars { color: #C2913E; font-size: 0.95rem; letter-spacing: 2px; }
+.lacquer-review-float strong { display: block; font-size: 0.98rem; color: #183024; }
+.lacquer-review-float span { font-size: 0.8rem; color: #4E6659; }
+
+/* 9. MIDNIGHT TWIN ARCH (Vibe Nails) */
+.hero-midnight-twin {
+  background: radial-gradient(circle at 50% 28%, rgba(244,166,193,0.18), transparent 55%), #120B16;
+  color: #F8F1F6; padding: 42px 0 58px;
+}
+.midnight-twin-grid {
+  display: grid; grid-template-columns: 0.72fr 1.2fr 0.72fr; gap: 28px; align-items: center;
+}
+.midnight-arch-side {
+  border-radius: 180px 180px 18px 18px; overflow: hidden;
+  border: 1px solid rgba(244,166,193,0.34); aspect-ratio: 3/4.1;
+  box-shadow: 0 22px 48px rgba(0,0,0,0.5);
+}
+.midnight-arch-alt { border-radius: 18px 18px 180px 180px; }
+.midnight-arch-side img { width: 100%; height: 100%; object-fit: cover; }
+.midnight-center { text-align: center; }
+.midnight-title { font-size: clamp(3rem, 5.8vw, 5.1rem); line-height: 0.96; margin: 10px 0 16px; color: #F8F1F6; }
+.midnight-title em { color: #F4A6C1; font-style: italic; }
+.midnight-center .hero-sub { color: #D0BFD2; margin-left: auto; margin-right: auto; }
+.midnight-glass-bar {
+  margin-top: 22px; display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 10px 20px;
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(244,166,193,0.24);
+  border-radius: 999px; padding: 10px 20px; font-size: 0.84rem; color: #E8D9EA;
+}
+.midnight-glass-bar strong { color: #F4A6C1; }
+
+/* 10. GOLDEN POSTER (Borinquen Bakery) */
+.hero-golden-poster {
+  background: #E85D2A; padding: 26px 0 32px;
+}
+.golden-frame {
+  background: #FFF6EB; color: #241610; border-radius: 20px;
+  padding: 24px 32px 30px; box-shadow: 0 24px 56px rgba(90,26,4,0.28);
+  text-align: center;
+}
+.golden-top-tags {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; color: #0F6B6E;
+  text-transform: uppercase; margin-bottom: 10px;
+}
+.golden-stage { position: relative; padding: 10px 0 16px; display: grid; place-items: center; }
+.golden-giant-title {
+  font-size: clamp(3.6rem, 10.5vw, 8.8rem);
+  line-height: 0.88; letter-spacing: 0.02em; color: #E85D2A;
+  text-transform: uppercase; margin: 0; position: relative; z-index: 1;
+}
+.golden-giant-title em { color: #0F6B6E; font-style: normal; }
+.golden-center-pastry {
+  position: relative; z-index: 2; margin-top: -58px;
+  width: clamp(200px, 24vw, 270px); height: clamp(200px, 24vw, 270px);
+}
+.golden-center-pastry img {
+  width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
+  border: 6px solid #FFF6EB; box-shadow: 0 20px 44px rgba(36,22,16,0.28);
+}
+.golden-sticker {
+  position: absolute; border-radius: 50%; width: 88px; height: 88px;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-size: 0.72rem; font-weight: 800; line-height: 1.15; text-transform: uppercase;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+}
+.sticker-left { left: -46px; top: 22px; background: #F7C948; color: #241610; transform: rotate(-10deg); }
+.sticker-right { right: -42px; bottom: 24px; background: #0F6B6E; color: #FFFFFF; transform: rotate(9deg); }
+.golden-sub { max-width: 58ch; margin: 12px auto 18px; color: #543D32; font-size: 0.98rem; }
+
+/* 11. MAISON LUXURY (Special T Cakes & Desserts) */
+.hero-maison { background: #FBF4F6; color: #3A1326; padding: 36px 0 38px; text-align: center; }
+.maison-title {
+  font-size: clamp(3.1rem, 6.2vw, 5.4rem); line-height: 0.96; margin: 8px auto 14px; max-width: 14ch;
+}
+.maison-title em { color: #C93B6B; font-style: italic; font-weight: 500; }
+.maison-sub { max-width: 54ch; margin: 0 auto 20px; color: #6B4557; }
+.maison-trio {
+  margin-top: 26px; display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap;
+}
+.maison-medallion {
+  border-radius: 50%; overflow: hidden; border: 5px solid #FFFFFF;
+  box-shadow: 0 18px 38px rgba(58,19,38,0.14);
+}
+.maison-medallion.m-main { width: 220px; height: 220px; }
+.maison-medallion.m-side { width: 155px; height: 155px; }
+.maison-medallion img { width: 100%; height: 100%; object-fit: cover; }
+.maison-note-wrap {
+  text-align: left; background: #FFFFFF; border: 1px solid #E8CFD8;
+  border-radius: 16px; padding: 16px 20px; max-width: 220px;
+}
+.maison-script { display: block; font-family: 'Caveat', cursive; font-size: 1.4rem; color: #C93B6B; line-height: 1.1; margin-bottom: 6px; }
+.maison-stat { display: block; font-size: 0.9rem; color: #3A1326; }
+.maison-hours { display: block; font-size: 0.82rem; color: #734B5D; margin-top: 4px; }
+
+/* 12. ATLAS BREAKOUT (Pastrymancer) */
+.hero-atlas {
+  background: radial-gradient(circle at 20% 20%, rgba(233,196,106,0.12), transparent 45%), #120E24;
+  color: #F7F2E8; padding: 38px 0 54px;
+}
+.atlas-panel {
+  border: 1px solid rgba(233,196,106,0.34);
+  border-radius: 20px; padding: 38px 40px;
+  background: rgba(27,21,53,0.72);
+  display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center;
+  position: relative;
+}
+.atlas-title { font-size: clamp(2.8rem, 5.2vw, 4.6rem); line-height: 1.0; margin: 10px 0 16px; color: #F7F2E8; }
+.atlas-title em { color: #E9C46A; font-style: italic; font-family: 'Cormorant Garamond', Georgia, serif; }
+.atlas-sub { color: #CBC4DC; }
+.atlas-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.atlas-chip {
+  padding: 5px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+  background: rgba(233,196,106,0.14); color: #F3D992; border: 1px solid rgba(233,196,106,0.34);
+}
+.atlas-meta { font-size: 0.84rem; color: #B4ABC9; margin-top: 14px; }
+.atlas-right { position: relative; }
+.atlas-breakout-img {
+  border-radius: 18px; overflow: hidden; margin-right: -24px;
+  box-shadow: 0 26px 56px rgba(0,0,0,0.55); border: 2px solid rgba(233,196,106,0.38);
+  aspect-ratio: 4/3.6;
+}
+.atlas-breakout-img img { width: 100%; height: 100%; object-fit: cover; }
+.atlas-seal {
+  position: absolute; top: -18px; right: -10px; width: 92px; height: 92px; border-radius: 50%;
+  background: #E9C46A; color: #120E24; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center;
+  box-shadow: 0 12px 26px rgba(0,0,0,0.4); border: 2px dashed #120E24;
+}
+.atlas-seal strong { font-size: 1.25rem; line-height: 1; }
+.atlas-seal span { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.06em; margin-top: 3px; }
+
+/* 13. HIRANA DINER (Mr. Beenz Diner) */
+.hero-hirana { background: #C41E2B; color: #FFF8EB; padding: 38px 0 0; }
+.hirana-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; padding-bottom: 38px; }
+.hirana-badge {
+  display: inline-block; padding: 5px 12px; border-radius: 4px;
+  background: #F7C948; color: #241612; font-weight: 800; font-size: 0.78rem;
+  letter-spacing: 0.08em; margin-bottom: 12px;
+}
+.hirana-title { font-size: clamp(3rem, 5.8vw, 5.1rem); line-height: 1.0; color: #FFF8EB; margin: 0 0 16px; }
+.hirana-title em { color: #F7C948; font-style: normal; }
+.hirana-sub { color: #FFE8E0; }
+.hirana-meta { margin-top: 16px; font-size: 0.88rem; color: #FFE2D6; }
+.hirana-right { position: relative; }
+.hirana-polaroid {
+  background: #FFF8EB; padding: 12px 12px 26px; border-radius: 6px;
+  transform: rotate(2.5deg); box-shadow: 0 24px 48px rgba(40,6,8,0.38);
+}
+.hirana-polaroid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 3px; }
+.hirana-round-sticker {
+  position: absolute; bottom: -14px; left: -16px; width: 96px; height: 96px; border-radius: 50%;
+  background: #157A7A; color: #FFFFFF; border: 3px solid #FFF8EB;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  transform: rotate(-10deg); box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+.hirana-round-sticker strong { font-family: 'Oswald', sans-serif; font-size: 1.15rem; letter-spacing: 0.06em; }
+.hirana-round-sticker span { font-size: 0.65rem; letter-spacing: 0.08em; }
+
+/* 14. NOCTURNE EMBER (Grill Kingz) */
+.hero-nocturne {
+  background: radial-gradient(circle at 75% 40%, rgba(230,154,53,0.18), transparent 52%), #0D0B0A;
+  color: #F5ECE2; padding: 44px 0 56px;
+}
+.nocturne-grid { display: grid; grid-template-columns: 0.72fr 1.15fr 0.95fr; gap: 30px; align-items: center; }
+.nocturne-dishes { list-style: none; padding: 0; margin: 10px 0 20px; }
+.nocturne-dishes li {
+  display: flex; gap: 10px; padding: 10px 0;
+  border-bottom: 1px solid rgba(230,154,53,0.18); font-size: 0.9rem; color: #E4D6C5;
+}
+.noct-idx { color: #E69A35; font-weight: 700; font-size: 0.8rem; }
+.nocturne-info { display: flex; flex-direction: column; gap: 4px; font-size: 0.82rem; color: #BCAE9E; }
+.nocturne-info strong { color: #E69A35; }
+.nocturne-title {
+  font-size: clamp(3rem, 5.8vw, 5.2rem); line-height: 0.94; text-transform: uppercase;
+  background: linear-gradient(135deg, #FFF5E6 20%, #E69A35 90%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  margin: 8px 0 16px;
+}
+.nocturne-sub { color: #CFC2B3; }
+.nocturne-actions { display: flex; align-items: center; gap: 18px; margin-top: 20px; flex-wrap: wrap; }
+.nocturne-circle-cta {
+  width: 96px; height: 96px; border-radius: 50%; background: #E69A35; color: #0D0B0A;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-weight: 800; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em;
+  text-decoration: none; padding: 10px; transition: transform 0.2s ease, background 0.2s ease;
+}
+.nocturne-circle-cta:hover { transform: scale(1.06); background: #F4B150; }
+.nocturne-photo {
+  border-radius: 14px; overflow: hidden; border: 1px solid rgba(230,154,53,0.3);
+  box-shadow: 0 26px 56px rgba(0,0,0,0.6); aspect-ratio: 4/4.6;
+}
+.nocturne-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+/* 15. HARVEST COLLAGE (Alpha European Grocery & Deli) */
+.hero-harvest { background: #8F262F; color: #FFFFFF; padding: 38px 0 36px; }
+.harvest-stage { display: grid; grid-template-columns: 1.05fr 1fr; gap: 36px; align-items: center; }
+.harvest-photos { position: relative; padding-bottom: 36px; }
+.harvest-p1 { border-radius: 8px; overflow: hidden; box-shadow: 0 22px 44px rgba(30,4,8,0.35); aspect-ratio: 4/3.1; }
+.harvest-p1 img, .harvest-p2 img { width: 100%; height: 100%; object-fit: cover; }
+.harvest-p2 {
+  position: absolute; bottom: 0; right: -16px; width: 48%;
+  border-radius: 8px; overflow: hidden; border: 5px solid #8F262F;
+  box-shadow: 0 18px 34px rgba(30,4,8,0.4); aspect-ratio: 4/3;
+}
+.harvest-tag { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: #F3D38C; font-weight: 700; }
+.harvest-title { font-size: clamp(3rem, 5.8vw, 5.2rem); line-height: 0.96; color: #FFFFFF; margin: 10px 0 14px; }
+.harvest-title em { color: #F3D38C; font-style: italic; }
+.harvest-sub { color: #F7E4E6; font-size: 1rem; margin-bottom: 20px; }
+.harvest-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.harvest-circle-btn {
+  width: 96px; height: 96px; border-radius: 50%; background: #FFFFFF; color: #8F262F;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-weight: 800; font-size: 0.78rem; line-height: 1.2; text-transform: uppercase;
+  text-decoration: none; box-shadow: 0 12px 26px rgba(0,0,0,0.22); transition: transform 0.2s ease;
+}
+.harvest-circle-btn:hover { transform: scale(1.06); }
+.harvest-strip {
+  margin-top: 26px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.2);
+  display: flex; flex-wrap: wrap; gap: 12px 32px; font-size: 0.88rem; color: #F7E4E6;
+}
+.harvest-strip strong { color: #F3D38C; }
+
+/* 16. ROMANOS TICKET (D & B Auto Service) */
+.hero-romanos {
+  background: linear-gradient(135deg, #6E0A10 0%, #B8161E 60%, #171414 100%);
+  color: #FFFFFF; padding: 40px 0 54px;
+}
+.romanos-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 36px; align-items: center; }
+.romanos-title { font-size: clamp(3.3rem, 6.5vw, 5.8rem); line-height: 0.92; text-transform: uppercase; color: #FFFFFF; margin: 8px 0 14px; }
+.romanos-title em { color: #FFD27D; font-style: normal; }
+.romanos-sub { color: #FBE6E7; }
+.romanos-circles { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 22px; }
+.romanos-circle-item {
+  width: 78px; height: 78px; border-radius: 50%;
+  background: rgba(255,255,255,0.12); border: 1.5px solid rgba(255,255,255,0.34);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+}
+.romanos-num { color: #FFD27D; font-size: 0.78rem; }
+.romanos-photo { border-radius: 16px; overflow: hidden; box-shadow: 0 22px 48px rgba(0,0,0,0.4); aspect-ratio: 16/10; }
+.romanos-photo img { width: 100%; height: 100%; object-fit: cover; }
+.romanos-ticket {
+  margin-top: -24px; position: relative; z-index: 2; margin-left: 16px; margin-right: 16px;
+  background: #F8EEEA; color: #171414; border-radius: 14px; padding: 16px 20px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+  box-shadow: 0 16px 32px rgba(0,0,0,0.28); border: 2px dashed rgba(200,29,37,0.35);
+}
+.romanos-ticket small { display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; color: #C81D25; }
+.romanos-ticket strong { font-size: 0.86rem; }
+
+/* 17. MODERN SHOWROOM (Brandon's Auto Detailing) */
+.hero-showroom { background: #0D0E12; color: #F3F4F8; padding: 28px 0 46px; }
+.showroom-panel {
+  background: linear-gradient(145deg, #171923 0%, #101219 100%);
+  border: 1px solid #2A2E3F; border-radius: 24px; padding: 34px 36px;
+  box-shadow: 0 28px 60px rgba(0,0,0,0.5);
+}
+.showroom-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 34px; align-items: center; }
+.showroom-pill {
+  display: inline-block; padding: 6px 14px; border-radius: 999px;
+  background: rgba(225,29,72,0.16); color: #FB7185; border: 1px solid rgba(225,29,72,0.38);
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px;
+}
+.showroom-title { font-size: clamp(2.8rem, 5.4vw, 4.7rem); line-height: 0.96; text-transform: uppercase; margin: 0 0 14px; color: #FFFFFF; }
+.showroom-title em { color: #FB7185; font-style: normal; }
+.showroom-sub { color: #B4B9C9; }
+.showroom-photo { border-radius: 16px; overflow: hidden; border: 1px solid #2D3244; aspect-ratio: 16/10; }
+.showroom-photo img { width: 100%; height: 100%; object-fit: cover; }
+.showroom-stats {
+  margin-top: 26px; padding-top: 20px; border-top: 1px solid #282C3C;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+}
+.showroom-stat strong { display: block; font-family: var(--font-display); font-size: 1.35rem; color: #FB7185; }
+.showroom-stat span { font-size: 0.86rem; color: #B4B9C9; }
+
+/* 18. MONTIR GLOW (Sam's Tires) */
+.hero-montir { background: #121210; color: #F5F5F0; padding: 38px 0 0; }
+.montir-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 36px; align-items: center; padding-bottom: 40px; }
+.montir-badge {
+  display: inline-block; padding: 5px 12px; background: #EAB308; color: #121210;
+  font-weight: 800; font-size: 0.76rem; letter-spacing: 0.08em; transform: skewX(-10deg); margin-bottom: 14px;
+}
+.montir-title {
+  font-size: clamp(3rem, 5.8vw, 5.1rem); line-height: 0.94; font-style: italic;
+  text-transform: uppercase; color: #FFFFFF; margin: 0 0 14px;
+}
+.montir-title em { color: #EAB308; font-style: italic; }
+.montir-sub { color: #C9C9BC; }
+.montir-meta { margin-top: 16px; font-size: 0.86rem; color: #B8B8AA; }
+.montir-right { position: relative; padding-bottom: 24px; }
+.montir-glow-ring {
+  position: absolute; inset: -10% 5% 5% 5%;
+  background: radial-gradient(circle, rgba(234,179,8,0.34) 0%, transparent 68%);
+  pointer-events: none;
+}
+.montir-photo { position: relative; z-index: 2; border-radius: 14px; overflow: hidden; border: 2px solid rgba(234,179,8,0.5); aspect-ratio: 16/10; }
+.montir-photo img { width: 100%; height: 100%; object-fit: cover; }
+.montir-tilted-cards {
+  position: relative; z-index: 3; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+  margin-top: -22px; padding: 0 10px;
+}
+.montir-card {
+  background: #1E1E19; border: 1.5px solid #EAB308; border-radius: 10px;
+  padding: 10px 12px; box-shadow: 0 12px 24px rgba(0,0,0,0.5);
+}
+.montir-card.mc-0 { transform: rotate(-2deg); }
+.montir-card.mc-2 { transform: rotate(2deg); }
+.montir-card strong { display: block; color: #EAB308; font-size: 0.78rem; }
+.montir-card span { font-size: 0.8rem; font-weight: 600; color: #F5F5F0; }
+
+/* 19. CLINICAL CHECKLIST (Webster Auto Clinic) */
+.hero-clinical { background: #FFFFFF; color: #0F172A; padding: 38px 0 54px; border-bottom: 1px solid #D7E2EE; }
+.clinical-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+.clinical-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.clinical-tag {
+  padding: 5px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+  background: #EAF1F8; color: #1D4ED8;
+}
+.clinical-title { font-size: clamp(2.8rem, 5.2vw, 4.4rem); line-height: 1.04; letter-spacing: -0.025em; margin: 0 0 14px; }
+.clinical-title em { color: #1D4ED8; font-style: normal; }
+.clinical-meta { margin-top: 18px; font-size: 0.88rem; color: #475569; }
+.clinical-right { position: relative; padding-bottom: 34px; }
+.clinical-photo { border-radius: 18px; overflow: hidden; box-shadow: 0 22px 44px rgba(15,23,42,0.12); aspect-ratio: 4/3.1; }
+.clinical-photo img { width: 100%; height: 100%; object-fit: cover; }
+.clinical-check-card {
+  position: absolute; bottom: 0; left: -24px; background: #FFFFFF;
+  border: 1px solid #D7E2EE; border-radius: 14px; padding: 16px 20px;
+  box-shadow: 0 18px 36px rgba(15,23,42,0.14); width: min(300px, 90%);
+}
+.clinical-check-card ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.clinical-check-card li { font-size: 0.86rem; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.clinical-check-card .chk { color: #1D4ED8; font-weight: 800; }
+
+/* 20. SWISS INDEX (L&T Auto Repair) */
+.hero-swiss-idx { background: #F4F1EA; color: #151513; padding: 32px 0 48px; }
+.swiss-idx-box {
+  border: 2px solid #151513; background: #FFFFFF;
+  display: grid; grid-template-columns: 1.05fr 0.95fr;
+}
+.swiss-idx-left { padding: 30px 32px; border-right: 2px solid #151513; }
+.swiss-idx-top {
+  display: flex; justify-content: space-between; font-size: 0.76rem; font-weight: 700;
+  letter-spacing: 0.12em; color: #D9531E; padding-bottom: 12px; border-bottom: 1px solid #DDD6C8; margin-bottom: 16px;
+}
+.swiss-idx-title { font-size: clamp(2.8rem, 5.4vw, 4.7rem); line-height: 0.94; text-transform: uppercase; margin: 0 0 12px; }
+.swiss-idx-title em { color: #14452F; font-style: normal; }
+.swiss-idx-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; margin-top: 16px; padding-top: 14px; border-top: 1px solid #DDD6C8; }
+.swiss-idx-row { display: flex; gap: 8px; font-size: 0.88rem; }
+.swiss-idx-row span { color: #D9531E; font-weight: 800; }
+.swiss-idx-right { display: flex; flex-direction: column; }
+.swiss-idx-photo { position: relative; flex: 1; min-height: 320px; }
+.swiss-idx-photo img { width: 100%; height: 100%; object-fit: cover; }
+.swiss-stamp {
+  position: absolute; top: 18px; right: 18px; background: #14452F; color: #FFFFFF;
+  padding: 10px 14px; border: 2px solid #FFFFFF; text-align: center;
+}
+.swiss-stamp strong { display: block; font-family: var(--font-display); font-size: 1.5rem; line-height: 1; }
+.swiss-stamp span { font-size: 0.66rem; letter-spacing: 0.08em; }
+.swiss-idx-foot {
+  border-top: 2px solid #151513; padding: 12px 18px; background: #F4F1EA;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 0.84rem; font-weight: 600;
+}
+
+/* 21. VINTAGE EMBLEM (Tydings Automotive) */
+.hero-vintage { background: #FAF6EE; color: #16263D; padding: 38px 0 54px; }
+.vintage-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+.vintage-emblem-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.vintage-seal {
+  width: 66px; height: 66px; border-radius: 50%; background: #1B365D; color: #FFFFFF;
+  border: 2px dashed #FAF6EE; outline: 2px solid #B91C1C;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.vintage-seal strong { font-size: 1.05rem; line-height: 1; }
+.vintage-seal span { font-size: 0.5rem; letter-spacing: 0.08em; font-weight: 700; margin-top: 2px; }
+.vintage-title { font-size: clamp(2.8rem, 5.2vw, 4.5rem); line-height: 1.0; margin: 0 0 14px; }
+.vintage-title em { color: #B91C1C; font-style: italic; }
+.vintage-ticket-bar {
+  margin-top: 20px; padding: 12px 16px; background: #FFFFFF; border: 1.5px dashed #1B365D;
+  border-radius: 10px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.86rem;
+}
+.vintage-right { position: relative; padding-bottom: 40px; }
+.vintage-p1 {
+  background: #FFFFFF; padding: 10px; border-radius: 8px;
+  box-shadow: 0 18px 36px rgba(22,38,61,0.14); transform: rotate(-1.8deg);
+}
+.vintage-p1 img, .vintage-p2 img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 4px; }
+.vintage-p2 {
+  position: absolute; bottom: 0; right: -10px; width: 52%;
+  background: #FFFFFF; padding: 8px; border-radius: 8px;
+  box-shadow: 0 16px 32px rgba(22,38,61,0.2); transform: rotate(3deg);
+}
+
+/* 22. FONDRILL BOOKING (BIG Landscaping) */
+.hero-fondrill {
+  position: relative; padding: 48px 0 56px; color: #FFFFFF; background: #173324;
+}
+.fondrill-bg {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; filter: brightness(0.46) saturate(1.08);
+}
+.fondrill-grid {
+  position: relative; z-index: 2;
+  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center;
+}
+.fondrill-pill {
+  display: inline-block; padding: 6px 14px; border-radius: 999px;
+  background: rgba(255,255,255,0.16); backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.3); font-size: 0.82rem; font-weight: 600; margin-bottom: 14px;
+}
+.fondrill-title { font-size: clamp(3.3rem, 6.4vw, 5.6rem); line-height: 0.94; color: #FFFFFF; margin: 0 0 16px; }
+.fondrill-title em { color: #A6E38B; font-style: italic; }
+.fondrill-sub { color: #E8F1E6; font-size: 1.04rem; max-width: 48ch; margin-bottom: 22px; }
+.fondrill-card {
+  background: #FFFFFF; color: #17201B; border-radius: 20px; padding: 26px 26px 22px;
+  box-shadow: 0 26px 56px rgba(0,0,0,0.35);
+}
+.fondrill-card h3 { font-size: 1.45rem; margin: 0 0 14px; color: #17201B; }
+.fondrill-steps { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 11px; }
+.fondrill-steps li { padding-left: 12px; border-left: 2px solid #176B3B; }
+.fondrill-steps strong { display: block; font-size: 0.88rem; color: #173324; }
+.fondrill-steps span { font-size: 0.82rem; color: #546258; }
+.fondrill-cta {
+  display: flex; align-items: center; justify-content: space-between;
+  background: #176B3B; color: #FFFFFF; padding: 10px 10px 10px 20px;
+  border-radius: 999px; font-weight: 700; text-decoration: none;
+  transition: background 0.2s ease;
+}
+.fondrill-cta:hover { background: #12562F; }
+.fondrill-arrow {
+  width: 34px; height: 34px; border-radius: 50%; background: #FFFFFF; color: #176B3B;
+  display: inline-flex; align-items: center; justify-content: center; font-weight: 800;
+}
+.fondrill-card-meta { margin: 12px 0 0; font-size: 0.78rem; color: #5C6B60; text-align: center; }
+
+/* 23. LAWNC SWATCH (F&F Painting & Solutions) */
+.hero-lawnc { background: #FAF8F4; color: #1C1917; padding: 32px 0 52px; }
+.lawnc-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
+.lawnc-panel {
+  background: #B84A2C; color: #FFFFFF; border-radius: 26px; padding: 38px 36px;
+  box-shadow: 0 22px 44px rgba(184,74,44,0.22);
+}
+.lawnc-pill {
+  display: inline-block; padding: 5px 12px; border-radius: 999px;
+  background: rgba(255,255,255,0.18); font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.06em; margin-bottom: 14px;
+}
+.lawnc-title { font-size: clamp(2.9rem, 5.4vw, 4.7rem); line-height: 0.98; color: #FFFFFF; margin: 0 0 14px; }
+.lawnc-title em { color: #FDE68A; font-style: normal; }
+.lawnc-sub { color: #FDECE6; margin-bottom: 22px; }
+.lawnc-meta {
+  margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.24);
+  display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.86rem; color: #FDECE6;
+}
+.lawnc-visual { position: relative; padding: 14px 28px 14px 0; }
+.swatch-stack-bg {
+  position: absolute; right: 0; width: 64px; height: 28%; border-radius: 0 14px 14px 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.65rem; font-weight: 800; letter-spacing: 0.1em; color: #FFFFFF;
+  writing-mode: vertical-rl;
+}
+.swatch-c1 { top: 8%; background: #3E6B52; }
+.swatch-c2 { top: 37%; background: #2D5A88; }
+.swatch-c3 { top: 66%; background: #C28A1A; color: #1C1917; }
+.lawnc-photo {
+  position: relative; z-index: 2; border-radius: 24px; overflow: hidden;
+  box-shadow: 0 22px 46px rgba(28,25,23,0.16); aspect-ratio: 4/4.2;
+}
+.lawnc-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+/* 24. BLUEPRINT SPEC (Fast Finish) */
+.hero-blueprint-spec {
+  background-color: #0F1F33;
+  background-image:
+    linear-gradient(rgba(148,187,233,0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148,187,233,0.09) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: #F4F7FB; padding: 40px 0 54px;
+}
+.bp-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 38px; align-items: center; }
+.bp-tag {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: #FB923C;
+  letter-spacing: 0.1em; display: inline-block; margin-bottom: 12px;
+}
+.bp-title { font-size: clamp(2.9rem, 5.4vw, 4.7rem); line-height: 0.98; color: #FFFFFF; margin: 0 0 14px; }
+.bp-title em { color: #FB923C; font-style: normal; }
+.bp-sub { color: #C5D4E6; }
+.bp-meta {
+  margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px 22px;
+  font-size: 0.86rem; color: #B4C6DC;
+}
+.bp-meta strong { color: #FB923C; }
+.bp-spec-card {
+  background: #FFFFFF; color: #0F1F33; border-radius: 16px; overflow: hidden;
+  box-shadow: 0 24px 52px rgba(0,0,0,0.4); border: 2px solid rgba(251,146,60,0.35);
+}
+.bp-spec-photo { aspect-ratio: 16/8.5; overflow: hidden; }
+.bp-spec-photo img { width: 100%; height: 100%; object-fit: cover; }
+.bp-spec-body { padding: 18px 22px 22px; }
+.bp-spec-label {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; font-weight: 700;
+  color: #EA580C; letter-spacing: 0.1em; display: block; margin-bottom: 10px;
+}
+.bp-checks { list-style: none; padding: 0; margin: 0 0 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; }
+.bp-checks li { font-size: 0.85rem; font-weight: 600; display: flex; gap: 6px; }
+.bp-checks span { color: #EA580C; }
+
+/* 25. WAG BUTTER (Care A Lot Pet Grooming) */
+.hero-wag { background: #FFE9A3; color: #3B2D60; padding: 34px 0 38px; text-align: center; }
+.wag-center { max-width: 760px; margin: 0 auto; }
+.wag-portrait-stage { position: relative; display: inline-block; margin-bottom: 18px; }
+.wag-circle-photo {
+  width: 220px; height: 220px; border-radius: 50%; overflow: hidden;
+  border: 6px solid #FFFFFF; box-shadow: 0 20px 42px rgba(73,59,114,0.2);
+}
+.wag-circle-photo img { width: 100%; height: 100%; object-fit: cover; }
+.wag-sticker {
+  position: absolute; padding: 7px 14px; border-radius: 999px; font-weight: 700;
+  font-size: 0.78rem; box-shadow: 0 10px 20px rgba(59,45,96,0.16); white-space: nowrap;
+}
+.ws-1 { top: 14px; left: -92px; background: #E8634F; color: #FFFFFF; transform: rotate(-8deg); }
+.ws-2 { top: 26px; right: -116px; background: #493B72; color: #FFFFFF; transform: rotate(7deg); }
+.ws-3 { bottom: 10px; left: -74px; background: #E2D5F5; color: #3B2D60; transform: rotate(-5deg); }
+.wag-loc-pill {
+  display: inline-block; padding: 6px 16px; border-radius: 999px;
+  background: #FFFFFF; color: #3B2D60; font-size: 0.82rem; font-weight: 600; margin-bottom: 12px;
+}
+.wag-title { font-size: clamp(3rem, 6vw, 4.9rem); line-height: 0.98; margin: 0 0 12px; color: #3B2D60; }
+.wag-title em { color: #D94E3B; font-style: normal; }
+.wag-sub { max-width: 54ch; margin: 0 auto 20px; color: #54447B; }
+
+/* Responsive Mobile Stacking (<= 900px) */
+@media (max-width: 900px) {
+  .razor-panel { padding: 22px 20px; }
+  .razor-top-row, .gentleman-grid, .peno-grid, .fashion-grid, .salono-grid,
+  .halo-grid, .glam-grid, .lacquer-grid, .midnight-twin-grid, .atlas-panel,
+  .hirana-grid, .nocturne-grid, .harvest-stage, .romanos-grid, .showroom-grid,
+  .montir-grid, .clinical-grid, .swiss-idx-box, .vintage-grid, .fondrill-grid,
+  .lawnc-grid, .bp-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .peno-lower-row { grid-template-columns: 1fr; }
+  .peno-polaroid { max-width: 220px; transform: rotate(-2deg); }
+  .peno-stat-float { left: 12px; bottom: 12px; }
+  .halo-float-card, .clinical-check-card, .lacquer-review-float {
+    position: static; width: 100%; margin-top: 14px;
+  }
+  .halo-right, .clinical-right, .harvest-photos, .vintage-right { padding-bottom: 0; }
+  .midnight-arch-side { display: none; }
+  .midnight-arch-side:first-child { display: block; max-width: 300px; margin: 0 auto; aspect-ratio: 4/3; border-radius: 20px; }
+  .golden-frame { padding: 18px 16px 24px; }
+  .golden-center-pastry { margin-top: -22px; }
+  .sticker-left { left: -16px; width: 74px; height: 74px; font-size: 0.64rem; }
+  .sticker-right { right: -16px; width: 74px; height: 74px; font-size: 0.64rem; }
+  .atlas-panel { padding: 24px 20px; }
+  .atlas-breakout-img { margin-right: 0; }
+  .atlas-seal { right: 8px; top: -14px; width: 76px; height: 76px; }
+  .hirana-polaroid { transform: none; }
+  .hirana-round-sticker { left: 10px; bottom: -10px; width: 78px; height: 78px; }
+  .harvest-p2, .vintage-p2 { position: static; width: 100%; margin-top: 12px; transform: none; }
+  .vintage-p1 { transform: none; }
+  .romanos-ticket, .showroom-stats, .glam-quick-tiles, .montir-tilted-cards {
+    grid-template-columns: 1fr; margin-top: 14px; margin-left: 0; margin-right: 0;
+  }
+  .montir-card.mc-0, .montir-card.mc-2 { transform: none; }
+  .swiss-idx-left { border-right: 0; border-bottom: 2px solid #151513; padding: 22px 18px; }
+  .lawnc-panel { padding: 26px 22px; }
+  .lawnc-visual { padding: 0; }
+  .swatch-stack-bg { display: none; }
+  .ws-1, .ws-2, .ws-3 { position: static; display: inline-block; margin: 6px 4px 0; transform: none; }
+  .wag-portrait-stage { display: flex; flex-direction: column; align-items: center; }
+  .glam-circle-badge { width: 96px; height: 96px; right: 4px; bottom: -8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+  .peno-polaroid, .fashion-portraits img, .nocturne-circle-cta, .harvest-circle-btn { transition: none; }
+}
+
+/* === V3 VISUAL QA POLISH PASS === */
+body { overflow-x: clip; }
+.wag-portrait-stage { display: block; width: 220px; margin: 0 auto 18px; }
+.hero-wag + .section-divider { background: #FFE9A3; }
+.hero-tyty + .section-divider { background: #F5EEDD; }
+.hero-patisserie + .section-divider { background: #FAF3F6; }
+.hero-borinquen + .section-divider { background: #E35325; }
+.lawnc-visual { padding-right: 44px; }
+.swatch-stack-bg { width: 58px; padding-right: 6px; justify-content: flex-end; }
+.showroom-panel { overflow: hidden; }
+@media (max-width: 900px) {
+  .showroom-panel { padding: 26px 18px; }
+  .showroom-title { font-size: clamp(1.5rem, 6.6vw, 2.15rem); overflow-wrap: anywhere; }
+  .harvest-overlay { order: -1; }
+  .harvest-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .harvest-p1, .harvest-p2 { position: static; width: auto; margin: 0; }
+  .harvest-p1 img, .harvest-p2 img { aspect-ratio: 4/3; height: auto; }
+  .nocturne-main { order: -1; }
+  .wag-portrait-stage { width: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .wag-portrait { width: 176px; height: 176px; flex: 0 0 176px; margin: 0 100% 6px; }
+  .wag-sticker { position: static; transform: none; display: inline-flex; margin: 0; font-size: 0.72rem; padding: 6px 11px; }
+}
+
 /* --- Theme: playful-pet-spa --- */
 :root {
-  --bg: #F1FAF6;
-  --bg-alt: #E1F3EC;
+  --bg: #FFFBF0;
+  --bg-alt: #E2D5F5;
   --surface: #FFFFFF;
-  --surface-2: #E9F7F1;
-  --ink: #133633;
-  --ink-muted: #476B67;
-  --primary: #156B66;
+  --surface-2: #F6F0FD;
+  --ink: #3B2D60;
+  --ink-muted: #625387;
+  --primary: #493B72;
   --primary-ink: #FFFFFF;
-  --accent: #E58B10;
+  --accent: #E8634F;
   --accent-ink: #FFFFFF;
-  --hero-bg: #F1FAF6;
-  --hero-ink: #133633;
-  --border: #C9E6DC;
+  --hero-bg: #FFE9A3;
+  --hero-ink: #3B2D60;
+  --border: #E5D9F2;
   --radius: 20px;
   --radius-lg: 30px;
   --shadow: 0 14px 30px rgba(21,107,102,0.09);
-  --proposal-bg: #133633;
+  --proposal-bg: #3B2D60;
   --proposal-ink: #F1FAF6;
-  --proposal-btn-bg: #F5A623;
-  --proposal-btn-ink: #133633;
+  --proposal-btn-bg: #FFE9A3;
+  --proposal-btn-ink: #3B2D60;
   --font-display: 'Fredoka', system-ui, sans-serif;
   --font-body: 'Nunito', system-ui, sans-serif;
 }
-
+.site-header { background: #FFE9A3; border-bottom: 1px solid rgba(73,59,114,0.14); } .site-header .nav-pill-wrap { background: #FFFFFF; } .site-header .nav-cta { background: #E8634F; color: #FFFFFF; }

@@ -72,5 +72,11 @@
     "altSecondary": "Lawn care equipment on a neatly trimmed backyard"
   },
   "metaDescription": "BIG Landscaping serving Irondequoit & Greater Rochester, NY. Lawn mowing, mulching, cleanups & snow plowing. Call (585) 216-5497.",
-  "theme": "botanical-grounds-bento"
+  "theme": "botanical-grounds-bento",
+  "heroHeadline": "Four-Season<br><em>Property Care</em>",
+  "heroBadges": [
+    "4.7 ★ · 12 Reviews",
+    "Irondequoit, NY",
+    "Lawn & Snow"
+  ]
 }

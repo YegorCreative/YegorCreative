@@ -80,5 +80,11 @@
     "altSecondary": "Curated cheese display at a specialty grocery"
   },
   "metaDescription": "Alpha European Grocery & Deli at 305 East Ridge Rd, Rochester, NY. Smoked sausages, European cheeses & specialty groceries. Call (585) 342-3888.",
-  "theme": "old-world-deli"
+  "theme": "old-world-deli",
+  "heroHeadline": "Old-World<br><em>Deli & Imports</em>",
+  "heroBadges": [
+    "4.6 ★ · 88 Reviews",
+    "East Ridge Rd",
+    "Smoked Meats & Cheese"
+  ]
 }

@@ -77,5 +77,11 @@
     "altSecondary": "Mechanic mounting a car tire"
   },
   "metaDescription": "Sams Tires at 855 St Paul St, Rochester, NY. 4.9-star tire shop for new & used tires, flat repairs, balancing, brakes & oil changes. Call (585) 790-7124.",
-  "theme": "pitstop-tires"
+  "theme": "pitstop-tires",
+  "heroHeadline": "FAST TIRES.<br><em>FAIR PRICES.</em>",
+  "heroBadges": [
+    "4.9 ★ · 64 Reviews",
+    "New & Used Tires",
+    "St Paul St"
+  ]
 }

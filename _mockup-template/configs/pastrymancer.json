@@ -117,5 +117,11 @@
     "altSecondary": "Artisan pastries ready for morning coffee"
   },
   "metaDescription": "Pastrymancer at 184 Monroe Ave (Savannah St entrance), Rochester, NY. 5.0-star rotating sweet & savory pastries, vegan & GF options. Call (585) 472-1846.",
-  "theme": "enchanted-patisserie"
+  "theme": "enchanted-patisserie",
+  "heroHeadline": "Imaginative<br><em>Flaky Craft</em>",
+  "heroBadges": [
+    "5.0 ★ · 111 Reviews",
+    "Vegan & GF Options",
+    "Monroe Ave"
+  ]
 }

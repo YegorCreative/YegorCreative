@@ -77,5 +77,11 @@
     "altSecondary": "Home improvement wall repair and remodeling work"
   },
   "metaDescription": "Fast Finish in Henrietta, NY. 5.0-star contractor & handyman for drywall, flooring, painting, remodeling & home repairs. Call (585) 417-0508.",
-  "theme": "blueprint-craftsman"
+  "theme": "blueprint-craftsman",
+  "heroHeadline": "BUILT RIGHT.<br><em>FINISHED CLEAN.</em>",
+  "heroBadges": [
+    "5.0 ★ · 22 Reviews",
+    "Henrietta, NY",
+    "Drywall to Remodels"
+  ]
 }

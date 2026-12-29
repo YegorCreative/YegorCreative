@@ -73,11 +73,17 @@
   ],
   "reviewThemes": [],
   "photos": {
-    "hero": "auto-2",
-    "secondary": "auto-1",
-    "altHero": "Auto technician performing careful diagnostics and repair",
-    "altSecondary": "Friendly local mechanic servicing a car"
+    "hero": "auto-3",
+    "secondary": "detail-1",
+    "altHero": "Auto technician inspecting a vehicle wheel and undercarriage in the service bay",
+    "altSecondary": "Close-up of a technician checking automotive components with gloved hands"
   },
   "metaDescription": "Webster Auto Clinic at 893 Ridge Rd, Webster, NY. 4.9-star auto repair, tires, alignments, diagnostics & NYS inspections. Call (585) 671-9480.",
-  "theme": "clinical-auto-bento"
+  "theme": "clinical-auto-bento",
+  "heroHeadline": "Precision Auto<br><em>Care in Webster.</em>",
+  "heroBadges": [
+    "4.9 ★ · 66 Reviews",
+    "NYS Inspections",
+    "Ridge Rd"
+  ]
 }

@@ -86,11 +86,17 @@
     }
   ],
   "photos": {
-    "hero": "pet-1",
-    "secondary": "pet-2",
-    "altHero": "Pet groomer gently washing a dog",
-    "altSecondary": "Close-up of a dog enjoying a warm bath"
+    "hero": "pet-2",
+    "secondary": "pet-1",
+    "altHero": "Small Yorkshire terrier enjoying a gentle warm bath at the pet grooming spa",
+    "altSecondary": "Pet groomer carefully washing a dog in a stainless steel grooming tub"
   },
   "metaDescription": "Care A Lot Pet Grooming at 67 Stonewood Ave, Rochester, NY. 4.8-star dog grooming trusted across Greece & Irondequoit. Call (585) 865-3425.",
-  "theme": "playful-pet-spa"
+  "theme": "playful-pet-spa",
+  "heroHeadline": "Happy Pets.<br><em>Gentle Care.</em>",
+  "heroBadges": [
+    "4.8 ★ · 240 Reviews",
+    "Fresh & Fluffy",
+    "Stonewood Ave"
+  ]
 }

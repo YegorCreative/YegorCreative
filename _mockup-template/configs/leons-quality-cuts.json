@@ -126,5 +126,11 @@
     "altSecondary": "Close-up of barber scissor work"
   },
   "metaDescription": "Leon's Quality Cuts LLC at 411 Chili Ave, Rochester, NY. 4.9-star Black-owned barbershop serving all ages and hair textures. Call (585) 295-3357.",
-  "theme": "heritage-barber"
+  "theme": "heritage-barber",
+  "heroHeadline": "PRECISION<br>MEETS <em>CRAFT</em>",
+  "heroBadges": [
+    "4.9 ★ · 371 Reviews",
+    "Chili Ave · Rochester",
+    "Black-Owned"
+  ]
 }

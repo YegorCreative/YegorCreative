@@ -94,5 +94,11 @@
     "altSecondary": "Variety of handcrafted desserts and cakes"
   },
   "metaDescription": "Special T Cakes & Desserts at 870 Long Pond Rd, Rochester (Greece), NY. Custom cakes, cupcakes, cookies & pies. Call (585) 621-1515.",
-  "theme": "pastel-patisserie"
+  "theme": "pastel-patisserie",
+  "heroHeadline": "Every Slice,<br><em>Pure Celebration</em>",
+  "heroBadges": [
+    "4.6 ★ · 132 Reviews",
+    "Custom Cakes",
+    "Greece, NY"
+  ]
 }

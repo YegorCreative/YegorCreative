@@ -68,11 +68,17 @@
   ],
   "reviewThemes": [],
   "photos": {
-    "hero": "paint-1",
-    "secondary": "paint-2",
-    "altHero": "Painter rolling a smooth fresh coat of paint onto an interior wall",
-    "altSecondary": "Fresh interior wall painting project in progress"
+    "hero": "paint-2",
+    "secondary": "paint-1",
+    "altHero": "Fresh paint roller coating a deep architectural accent wall with crisp coverage",
+    "altSecondary": "Close-up of a paint roller applying smooth interior wall finish"
   },
   "metaDescription": "F&F Painting&Solutions LLC serving Henrietta & Greater Rochester, NY. 5.0-star family-owned interior & exterior painting contractor. Call (585) 512-5965.",
-  "theme": "paint-swatch-poster"
+  "theme": "paint-swatch-poster",
+  "heroHeadline": "Crisp Lines.<br><em>Clean Finish.</em>",
+  "heroBadges": [
+    "5.0 ★ · 30 Reviews",
+    "Family-Owned",
+    "Henrietta & Rochester"
+  ]
 }

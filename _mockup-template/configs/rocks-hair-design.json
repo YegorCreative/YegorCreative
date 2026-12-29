@@ -110,11 +110,17 @@
   ],
   "reviewThemes": [],
   "photos": {
-    "hero": "salon-1",
-    "secondary": "salon-2",
-    "altHero": "Hair stylist cutting and shaping a client's hair in a salon",
-    "altSecondary": "Client receiving a smooth salon blow-dry"
+    "hero": "salon-2",
+    "secondary": "salon-1",
+    "altHero": "Stylist blow-drying and finishing a client's hair in front of a bright salon mirror",
+    "altSecondary": "Hair stylist shaping and styling a client's hair at the salon chair"
   },
   "metaDescription": "Rock's Hair Design at 2680 W Ridge Rd Suite 105, Rochester (Greece), NY. 4.7-star hair salon open Tue–Sat. Call (585) 225-1080.",
-  "theme": "editorial-hair-studio"
+  "theme": "editorial-hair-studio",
+  "heroHeadline": "ROCK'S HAIR<br><em>DESIGN</em>",
+  "heroBadges": [
+    "4.7 ★ · 26 Reviews",
+    "West Ridge Rd",
+    "Tue–Sat"
+  ]
 }

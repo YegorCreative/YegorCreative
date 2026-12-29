@@ -77,5 +77,11 @@
     "altSecondary": "Client getting a clean fade haircut"
   },
   "metaDescription": "Visions Barbershop at 511 Thurston Rd in Rochester's 19th Ward. Neighborhood haircuts, fades & beard trims. Call (585) 491-6308.",
-  "theme": "streetwear-brutal"
+  "theme": "streetwear-brutal",
+  "heroHeadline": "CLASSIC CUTS.<br><em>19TH WARD.</em>",
+  "heroBadges": [
+    "4.6 ★ · 106 Reviews",
+    "Thurston Rd",
+    "Neighborhood Classic"
+  ]
 }

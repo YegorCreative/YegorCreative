@@ -77,5 +77,11 @@
     "altSecondary": "Technician inspecting a tire and brake assembly"
   },
   "metaDescription": "L&t Auto Repair at 475 Chili Ave, Rochester, NY. 4.8-star auto shop for tires, brakes, exhaust & suspension. Call (585) 235-7320.",
-  "theme": "swiss-garage-poster"
+  "theme": "swiss-garage-poster",
+  "heroHeadline": "DEPENDABLE<br><em>CHILI AVE</em> SHOP.",
+  "heroBadges": [
+    "4.8 ★ · 100 Reviews",
+    "Tires & Brakes",
+    "Chili Ave"
+  ]
 }

@@ -113,5 +113,11 @@
     "altSecondary": "Relaxing manicure session at a nail salon"
   },
   "metaDescription": "Vibe Nails at 2761 E Henrietta Rd, Henrietta, NY. 4.6-star nail salon open Mon–Sat for manicures, gel, dip & pedicures. Call (585) 334-8470.",
-  "theme": "midnight-glam-nails"
+  "theme": "midnight-glam-nails",
+  "heroHeadline": "Modern <em>Nail</em><br>Artistry.",
+  "heroBadges": [
+    "4.6 ★ · 31 Reviews",
+    "E Henrietta Rd",
+    "Mon–Sat"
+  ]
 }

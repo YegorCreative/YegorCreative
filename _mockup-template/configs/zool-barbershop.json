@@ -83,5 +83,11 @@
     "altSecondary": "Barber crafting a clean haircut in a stylish shop"
   },
   "metaDescription": "Zool Barbershop Rochester at 800 S Clinton Ave, Rochester, NY. 4.9-star fades, beard trims, hot towel shaves & facials. Book on Booksy or call (585) 415-5264.",
-  "theme": "dark-bento-lounge"
+  "theme": "dark-bento-lounge",
+  "heroHeadline": "SHARP FADES.<br><em>SOUTH CLINTON.</em>",
+  "heroBadges": [
+    "4.9 ★ · 93 Reviews",
+    "Book on Booksy",
+    "Walk-Ins Welcome"
+  ]
 }

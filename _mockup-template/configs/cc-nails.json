@@ -90,5 +90,11 @@
     "altSecondary": "Freshly polished nails at a beauty salon"
   },
   "metaDescription": "CC Nails at 100 Marketplace Dr Ste 360, Rochester (Henrietta), NY. 4.6-star nail salon for manicures & pedicures. Call (585) 355-4120.",
-  "theme": "parisian-swiss-nails"
+  "theme": "parisian-swiss-nails",
+  "heroHeadline": "Quiet <em>luxury</em>,<br>at your<br>fingertips.",
+  "heroBadges": [
+    "4.6 ★ · 93 Reviews",
+    "Marketplace Dr",
+    "Henrietta, NY"
+  ]
 }

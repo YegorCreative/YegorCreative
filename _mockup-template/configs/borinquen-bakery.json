@@ -128,5 +128,11 @@
     "altSecondary": "Baker preparing fresh baked treats"
   },
   "metaDescription": "Borinquen Bakery at 1195 N Clinton Ave, Rochester, NY. Puerto Rican bakery & restaurant open Mon–Sat 7 AM–5:30 PM. Call (585) 544-7455.",
-  "theme": "puerto-rican-tile"
+  "theme": "puerto-rican-tile",
+  "heroHeadline": "BORINQUEN<br><em>BAKERY</em>",
+  "heroBadges": [
+    "4.5 ★ · 1,088 Reviews",
+    "Fresh Daily",
+    "North Clinton Ave"
+  ]
 }

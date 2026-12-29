@@ -125,5 +125,11 @@
     "altSecondary": "Mechanic performing careful engine service"
   },
   "metaDescription": "D & B Auto Service at 90 Mt Hope Ave, Rochester, NY. 4.9-star honest auto repair for oil changes, tune-ups, brakes & maintenance. Call (585) 454-0570.",
-  "theme": "industrial-garage"
+  "theme": "industrial-garage",
+  "heroHeadline": "HONEST AUTO<br><em>REPAIR.</em>",
+  "heroBadges": [
+    "4.9 ★ · 177 Reviews",
+    "Mt Hope Ave",
+    "Mon–Fri 8–5:30"
+  ]
 }

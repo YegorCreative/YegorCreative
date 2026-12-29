@@ -116,5 +116,11 @@
     "altSecondary": "Foam wash treatment on a freshly detailed car"
   },
   "metaDescription": "Brandon's Auto Detailing in Henrietta, NY. 5.0-star interior & exterior detailing, paint correction & ceramic coating. Call (585) 770-8527.",
-  "theme": "showroom-detailing"
+  "theme": "showroom-detailing",
+  "heroHeadline": "SHOWROOM<br><em>PERFECTION.</em>",
+  "heroBadges": [
+    "5.0 ★ · 126 Reviews",
+    "Paint & Ceramic",
+    "Henrietta, NY"
+  ]
 }

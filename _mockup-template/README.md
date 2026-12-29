@@ -5,9 +5,9 @@ Each mockup is **100% self-contained** (relative links, local WebP images, local
 
 ## Architecture (One Config + Reusable Theme Library)
 
-- **`configs/<slug>.json`** — Single source of truth for each business's verified data: name, phone, address (or `isResidential: true` + `serviceArea`), verified hours (or `hoursVerified: false` -> "Call for hours"), services, verified review themes, booking link, stock photo keys, and `"theme": "<theme-id>"`.
+- **`configs/<slug>.json`** — Single source of truth for each business's verified data: name, phone, address (or `isResidential: true` + `serviceArea`), verified hours (or `hoursVerified: false` -> "Call for hours"), services, verified review themes, booking link, stock photo keys, optional `heroHeadline` (supports `<em>` / `<br>`) & `heroBadges`, and `"theme": "<theme-id>"`.
 - **`themes.mjs`** — Library of 25 bespoke, business-agnostic visual themes (unique hero layout, nav style, Google Font pairing, color tokens, section order, card/menu styles, and decorative motifs).
-- **`styles.css` & `main.js`** — Mobile-first modular layout system (14 hero layouts, 5 nav styles, 5 services layouts, 4 review layouts, 3 story layouts) + subtle `prefers-reduced-motion`-safe scroll reveals.
+- **`styles.css` & `main.js`** — Mobile-first modular layout system (25 bespoke hero layouts, 5 nav styles, 5 services layouts, 4 review layouts, 3 story layouts, SVG wavy/scalloped dividers, infinite marquees, and giant wordmark footers) + subtle `prefers-reduced-motion`-safe scroll reveals.
 - **`stock/`** — Free-license Pexels WebP stock photos only (never copy photos from a business's Google or social pages).
 - **`build.mjs`** — Builds all configs (or a single `<slug>`) into `mockups/<slug>/`.
 

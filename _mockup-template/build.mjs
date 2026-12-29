@@ -215,386 +215,847 @@ ${renderMotifTop(theme.motif)}
 </header>`;
 }
 
+function escHeadline(str) {
+  return esc(str || "")
+    .replace(/&lt;em&gt;/g, "<em>")
+    .replace(/&lt;\/em&gt;/g, "</em>")
+    .replace(/&lt;br\s*\/?&gt;/g, "<br>");
+}
+
+function renderDivider(theme) {
+  if (!theme.divider) return "";
+  if (theme.divider === "wave-raspberry") {
+    return `<div class="section-divider divider-wave" aria-hidden="true">
+  <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path fill="#B84765" d="M0,36 C180,72 360,0 540,36 C720,72 900,0 1080,36 C1260,72 1350,18 1440,36 L1440,72 L0,72 Z"/></svg>
+</div>`;
+  }
+  if (theme.divider === "wave-lavender") {
+    return `<div class="section-divider divider-wave" aria-hidden="true">
+  <svg viewBox="0 0 1440 72" preserveAspectRatio="none"><path fill="#E2D5F5" d="M0,28 C240,72 480,0 720,38 C960,72 1200,4 1440,34 L1440,72 L0,72 Z"/></svg>
+</div>`;
+  }
+  if (theme.divider === "scallop-orange") {
+    return `<div class="section-divider divider-scallop" style="--scallop-bg:#E85D2A;--scallop-fg:#F7E6D0;" aria-hidden="true"></div>`;
+  }
+  if (theme.divider === "scallop-berry") {
+    return `<div class="section-divider divider-scallop" style="--scallop-bg:#FBF4F6;--scallop-fg:#5A1838;" aria-hidden="true"></div>`;
+  }
+  return "";
+}
+
+function renderMarquee(items, extraClass = "") {
+  const chunk = items.map((t) => `<span>${esc(t)}</span><span class="mq-dot" aria-hidden="true">✦</span>`).join("");
+  return `<div class="marquee-band ${extraClass}" aria-hidden="true"><div class="marquee-track">${chunk}${chunk}${chunk}${chunk}</div></div>`;
+}
+
 function renderHero(cfg, theme) {
   const heroImg = "img/" + cfg.photos.hero + ".webp";
   const secImg = "img/" + cfg.photos.secondary + ".webp";
   const loc = displayLocation(cfg);
   const hoursLine = cfg.hoursVerified ? cfg.hoursShort : "Call for hours";
   const ratingText = `${cfg.rating} ★ (${cfg.reviewCount} Google reviews)`;
+  const headline = escHeadline(cfg.heroHeadline || cfg.tagline);
+  const badges = cfg.heroBadges || [ratingText, cfg.area + ", NY"];
+  const topServices = (cfg.services || []).slice(0, 4);
   const icon = renderMotifIcon(theme.motif);
 
   switch (theme.heroLayout) {
-    case "fullbleed-cinema":
-      return `<section class="hero hero-fullbleed-cinema">
-  <img class="hero-bg-img" src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="1200" height="800">
+    /* 1. LEON'S QUALITY CUTS — Razor & Rogue floating dark editorial panel over blurred warm backdrop */
+    case "razor-panel":
+      return `<section class="hero hero-razor">
+  <img class="hero-razor-bg" src="${heroImg}" alt="" aria-hidden="true" width="1200" height="800">
   <div class="container">
-    <div class="hero-cinema-box">
-      <span class="eyebrow">${icon}${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
-      <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-      <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
-      <div class="btn-group">
-        ${primaryCta(cfg, "btn-accent")}
-        <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+    <div class="razor-panel">
+      <svg class="razor-arc" viewBox="0 0 600 320" aria-hidden="true"><path d="M-40,300 Q280,20 640,180" fill="none" stroke="rgba(194,162,129,0.22)" stroke-width="1"/></svg>
+      <div class="razor-top-row">
+        <div class="razor-intro">
+          <span class="eyebrow" style="color:#C2A281;">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+          <p class="razor-sub">${esc(cfg.heroSubtitle)}</p>
+          <div class="btn-group">
+            ${primaryCta(cfg, "btn-accent")}
+            <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+          </div>
+        </div>
+        <div class="razor-photo-wrap">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="800" height="520">
+        </div>
       </div>
-    </div>
-    <div class="hero-cinema-stats">
-      <div class="hero-cinema-stat"><strong>${esc(cfg.rating)} ★ Google Rating</strong><span>${esc(cfg.reviewCount)} local reviews</span></div>
-      <div class="hero-cinema-stat"><strong>Hours</strong><span>${esc(hoursLine)}</span></div>
-      <div class="hero-cinema-stat"><strong>${cfg.isResidential ? "Service Area" : "Location"}</strong><span>${esc(loc)}</span></div>
+      <div class="razor-headline-wrap">
+        <h1 class="hero-title razor-title">${headline}</h1>
+      </div>
+      <div class="razor-foot-strip">
+        <span><strong>${esc(cfg.rating)} ★</strong> (${esc(cfg.reviewCount)} reviews)</span>
+        <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
+        <span><strong>Shop:</strong> ${esc(loc)}</span>
+      </div>
     </div>
   </div>
 </section>`;
 
-    case "streetwear-brutal":
-      return `<section class="hero hero-streetwear-brutal">
+    /* 2. ZOOL BARBERSHOP — The Gentleman's Club dark slate hero with service menu + Booksy right in hero */
+    case "gentleman-menu":
+      return `<section class="hero hero-gentleman">
   <div class="container">
-    <div class="brutal-grid">
-      <div>
-        <span class="hero-sticker">${esc(ratingText)}</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
+    <div class="gentleman-top-type" aria-hidden="true">${esc((cfg.logoText || cfg.name).toUpperCase())}</div>
+    <div class="gentleman-grid">
+      <div class="gentleman-left">
+        <span class="eyebrow" style="color:#C98A4B;">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+        <h1 class="hero-title gentleman-title">${headline}</h1>
         <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
         <div class="btn-group">
-          ${primaryCta(cfg, "btn-primary")}
-          <a class="btn ${theme.isDark ? "btn-outline" : "btn-accent"}" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+          ${primaryCta(cfg, "btn-accent")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
         </div>
-        <div class="hero-meta-strip">
-          <span><strong>${cfg.isResidential ? "Area:" : "Shop:"}</strong> ${esc(loc)}</span>
-          <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
+        <div class="gentleman-meta">
+          <span><strong>${esc(cfg.rating)} ★</strong> (${esc(cfg.reviewCount)} reviews)</span>
+          <span>${esc(hoursLine)}</span>
+          <span>${esc(loc)}</span>
         </div>
       </div>
-      <div class="brutal-photo-frame">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="675">
+      <div class="gentleman-portrait">
+        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="640" height="800">
+      </div>
+      <div class="gentleman-menu-col">
+        <span class="eyebrow" style="color:#C98A4B;margin-bottom:10px;">Popular Cuts &amp; Grooming</span>
+        <ul class="gentleman-list">
+          ${topServices.map((s) => `<li>
+            <span>${esc(s.title)}</span>
+            <a class="gentleman-book-pill" href="${esc(cfg.bookingUrl || "contact.html")}"${cfg.bookingUrl ? ' target="_blank" rel="noopener"' : ""}>Book</a>
+          </li>`).join("")}
+        </ul>
       </div>
     </div>
   </div>
-  <div class="ticker-band" aria-hidden="true">${esc(cfg.logoText)} • ${esc(cfg.area.toUpperCase())} NY • ${esc(cfg.rating)}★ RATED • ${esc(cfg.phone)} • ${esc(cfg.category.toUpperCase())}</div>
 </section>`;
 
-    case "bento":
-      return `<section class="hero hero-bento">
+    /* 3. VISIONS BARBERSHOP — Peno Lab asymmetric split with rotated Polaroid + animated marquee */
+    case "peno-polaroid":
+      return `<section class="hero hero-peno">
   <div class="container">
-    <div class="bento-hero-grid">
-      <div class="bento-tile bento-tile-main">
-        <div>
-          <span class="eyebrow">${icon}${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
-          <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-          <p class="hero-sub muted">${esc(cfg.heroSubtitle)}</p>
+    <div class="peno-grid">
+      <div class="peno-left">
+        <span class="peno-pill">${esc(badges[0])}</span>
+        <h1 class="hero-title peno-title">${headline}</h1>
+        <div class="peno-lower-row">
+          <figure class="peno-polaroid">
+            <img src="${secImg}" alt="${esc(cfg.photos.altSecondary)}" width="360" height="360">
+            <figcaption>${esc(cfg.area)} · 19th Ward</figcaption>
+          </figure>
+          <div class="peno-copy">
+            <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
+            <div class="btn-group">
+              ${primaryCta(cfg, "btn-primary")}
+              <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+            </div>
+            <p class="peno-meta">${esc(loc)} · ${esc(hoursLine)}</p>
+          </div>
         </div>
+      </div>
+      <div class="peno-right">
+        <div class="peno-main-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="720" height="860">
+          <div class="peno-stat-float">
+            <strong>${esc(cfg.rating)}★</strong>
+            <span>${esc(cfg.reviewCount)} reviews</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  ${renderMarquee([cfg.logoText || cfg.name, cfg.area.toUpperCase() + " NY", cfg.rating + "★ RATED", cfg.phone, "WALK-INS & APPOINTMENTS"], "marquee-dark")}
+</section>`;
+
+    /* 4. ROCK'S HAIR DESIGN — Honin IT B&W fashion-magazine staggered portraits */
+    case "fashion-bw":
+      return `<section class="hero hero-fashion-bw">
+  <div class="container">
+    <div class="fashion-top-bar">
+      <span>${esc(cfg.category.toUpperCase())} / ${esc(cfg.area.toUpperCase())}, NY</span>
+      <span>${esc(ratingText)}</span>
+      <span>${esc(hoursLine)}</span>
+    </div>
+    <div class="fashion-grid">
+      <div class="fashion-left">
+        <h1 class="hero-title fashion-title">${headline}</h1>
+        <p class="hero-sub fashion-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-light-solid")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <p class="fashion-addr">${esc(loc)}</p>
+      </div>
+      <div class="fashion-portraits">
+        <figure class="fashion-p1">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="640" height="760">
+          <figcaption>01 / CUT &amp; STYLE</figcaption>
+        </figure>
+        <figure class="fashion-p2">
+          <img src="${secImg}" alt="${esc(cfg.photos.altSecondary)}" width="480" height="580">
+          <figcaption>02 / COLOR &amp; FINISH</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 5. INAMAGIC AFRICAN HAIR BRAIDING — SALONO black+gold with inline photo pill inside stacked headline */
+    case "salono-inline":
+      return `<section class="hero hero-salono">
+  <div class="container">
+    <div class="salono-grid">
+      <div class="salono-left">
+        <span class="eyebrow" style="color:#C5A367;">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+        <h1 class="hero-title salono-title">
+          <span class="salono-line">CROWNED</span>
+          <span class="salono-line salono-mid">
+            <span class="salono-inline-pill"><img src="${secImg}" alt="" aria-hidden="true" width="220" height="90"></span>
+            <em>BRAID</em>
+          </span>
+          <span class="salono-line">ARTISTRY.</span>
+        </h1>
+        <p class="hero-sub salono-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-accent")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="salono-meta">
+          <span><strong>${esc(cfg.rating)} ★</strong> (${esc(cfg.reviewCount)} reviews)</span>
+          <span>${esc(hoursLine)}</span>
+          <span>${esc(loc)}</span>
+        </div>
+      </div>
+      <div class="salono-right">
+        <div class="salono-arch">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="680" height="820">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 6. CC NAILS — Halo Nail Studio warm-stone editorial with dusty-rose word & floating mini price/service card */
+    case "halo-editorial":
+      return `<section class="hero hero-halo">
+  <div class="container">
+    <div class="halo-meta-top">
+      <span>${esc(cfg.category.toUpperCase())}</span>
+      <span>${esc(loc)}</span>
+      <span>${esc(cfg.rating)} ★ (${esc(cfg.reviewCount)})</span>
+    </div>
+    <div class="halo-grid">
+      <div class="halo-left">
+        <h1 class="hero-title halo-title">${headline}</h1>
+        <p class="hero-sub halo-sub">${esc(cfg.heroSubtitle)}</p>
         <div class="btn-group">
           ${primaryCta(cfg, "btn-primary")}
           <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
         </div>
       </div>
-      <div class="bento-tile bento-tile-photo">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="720">
-      </div>
-      <div class="bento-sub-row">
-        <div class="bento-tile bento-tile-accent">
-          <div class="bento-stat-num">${esc(cfg.rating)}★</div>
-          <strong>${esc(cfg.reviewCount)} Google Reviews</strong>
-          <p class="muted" style="font-size:0.88rem;margin-top:4px;">${cfg.area === "Rochester" ? "Trusted across Greater Rochester" : "Trusted across " + esc(cfg.area) + " &amp; Rochester"}</p>
+      <div class="halo-right">
+        <div class="halo-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="720" height="720">
         </div>
-        <div class="bento-tile">
-          <span class="eyebrow" style="margin-bottom:6px;">Hours</span>
-          <p style="font-weight:700;margin-bottom:6px;">${esc(hoursLine)}</p>
-          <p class="muted" style="font-size:0.86rem;">${esc(loc)}</p>
+        <div class="halo-float-card">
+          <div class="halo-float-head">
+            <span>Signature Menu</span>
+            <span>${esc(hoursLine)}</span>
+          </div>
+          <ul>
+            ${topServices.slice(0, 3).map((s) => `<li><span>${esc(s.title)}</span><a href="services.html">View →</a></li>`).join("")}
+          </ul>
         </div>
-      </div>
-      <div class="bento-tile" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
-        <div>
-          <span class="eyebrow" style="margin-bottom:4px;">Direct Line</span>
-          <p style="font-weight:700;font-size:1.1rem;margin:0;"><a href="${esc(cfg.phoneHref)}" style="text-decoration:none;">${esc(cfg.phone)}</a></p>
-        </div>
-        <a class="btn btn-accent" href="services.html">Explore ${esc(cfg.servicesNavLabel || "Services")} →</a>
       </div>
     </div>
   </div>
 </section>`;
 
-    case "editorial-split":
+    /* 7. TY TY NAILS — Glam Nails cream collage with arched cutout, circular nail medallion, 3 quick tiles & wavy raspberry divider */
+    case "glam-arch":
+      return `<section class="hero hero-glam">
+  <div class="container">
+    <div class="glam-grid">
+      <div class="glam-visual">
+        <div class="glam-arch-frame">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="640" height="780">
+        </div>
+        <div class="glam-circle-badge">
+          <img src="${secImg}" alt="${esc(cfg.photos.altSecondary)}" width="220" height="220">
+        </div>
+      </div>
+      <div class="glam-copy">
+        <span class="glam-script-tag">${esc(cfg.area)}, NY · ${esc(cfg.rating)} ★ (${esc(cfg.reviewCount)} reviews)</span>
+        <h1 class="hero-title glam-title">${headline}</h1>
+        <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-primary")}
+          <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="glam-quick-tiles">
+          <a class="glam-tile" href="services.html"><strong>Services</strong><span>Nails &amp; Waxing →</span></a>
+          <a class="glam-tile" href="contact.html"><strong>Hours</strong><span>${esc(hoursLine)}</span></a>
+          <a class="glam-tile" href="${esc(cfg.phoneHref)}"><strong>Direct Line</strong><span>${esc(cfg.phone)}</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 8. TT NAIL SPA — Lacquer serene sage-mist hero with floating glass review card */
+    case "lacquer-float":
+      return `<section class="hero hero-lacquer">
+  <div class="container">
+    <div class="lacquer-grid">
+      <div class="lacquer-left">
+        <span class="lacquer-pill">${icon}${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+        <h1 class="hero-title lacquer-title">${headline}</h1>
+        <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-primary")}
+          <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="lacquer-ribbon">
+          <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
+          <span><strong>Visit:</strong> ${esc(loc)}</span>
+        </div>
+      </div>
+      <div class="lacquer-right">
+        <div class="lacquer-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="720" height="820">
+        </div>
+        <div class="lacquer-review-float">
+          <div class="lacquer-stars" aria-hidden="true">★★★★★</div>
+          <strong>${esc(cfg.rating)} Google Rating</strong>
+          <span>${esc(cfg.reviewCount)} Brighton regulars</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 9. VIBE NAILS — Deep plum-black centered editorial with twin arched nail photos & glass CTA bar */
+    case "midnight-twin-arch":
+      return `<section class="hero hero-midnight-twin">
+  <div class="container">
+    <div class="midnight-twin-grid">
+      <div class="midnight-arch-side">
+        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="520" height="680">
+      </div>
+      <div class="midnight-center">
+        <span class="eyebrow" style="color:#F4A6C1;">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+        <h1 class="hero-title midnight-title">${headline}</h1>
+        <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group" style="justify-content:center;">
+          ${primaryCta(cfg, "btn-accent")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="midnight-glass-bar">
+          <span><strong>${esc(cfg.rating)} ★</strong> (${esc(cfg.reviewCount)})</span>
+          <span>${esc(hoursLine)}</span>
+          <span>${esc(loc)}</span>
+        </div>
+      </div>
+      <div class="midnight-arch-side midnight-arch-alt">
+        <img src="${secImg}" alt="${esc(cfg.photos.altSecondary)}" width="520" height="680">
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 10. BORINQUEN BAKERY — Golden Crust Bakery orange poster hero with giant lettering, overlapping pastry & stickers */
+    case "golden-poster":
+      return `<section class="hero hero-golden-poster">
+  <div class="container">
+    <div class="golden-frame">
+      <div class="golden-top-tags">
+        <span>${esc(cfg.area.toUpperCase())}, NY · NORTH CLINTON AVE</span>
+        <span>${esc(hoursLine)}</span>
+      </div>
+      <div class="golden-stage">
+        <h1 class="hero-title golden-giant-title">${headline}</h1>
+        <div class="golden-center-pastry">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="520" height="520">
+          <span class="golden-sticker sticker-left">${esc(cfg.rating)}★<br>${esc(cfg.reviewCount)} Reviews</span>
+          <span class="golden-sticker sticker-right">Fresh<br>Daily</span>
+        </div>
+      </div>
+      <div class="golden-bottom">
+        <p class="golden-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group" style="justify-content:center;">
+          ${primaryCta(cfg, "btn-primary")}
+          <a class="btn btn-accent" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 11. SPECIAL T CAKES & DESSERTS — Maison d'Été centered luxury patisserie with trio of circular dessert medallions */
+    case "maison-luxury":
+      return `<section class="hero hero-maison">
+  <div class="container">
+    <div class="maison-center">
+      <span class="eyebrow">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+      <h1 class="hero-title maison-title">${headline}</h1>
+      <p class="hero-sub maison-sub">${esc(cfg.heroSubtitle)}</p>
+      <div class="btn-group" style="justify-content:center;">
+        ${primaryCta(cfg, "btn-primary")}
+        <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+      </div>
+      <div class="maison-trio">
+        <div class="maison-medallion m-side"><img src="${secImg}" alt="${esc(cfg.photos.altSecondary)}" width="300" height="300"></div>
+        <div class="maison-medallion m-main"><img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="420" height="420"></div>
+        <div class="maison-note-wrap">
+          <span class="maison-script">Handcrafted in Greece, NY</span>
+          <span class="maison-stat"><strong>${esc(cfg.rating)} ★</strong> · ${esc(cfg.reviewCount)} reviews</span>
+          <span class="maison-hours">${esc(hoursLine)}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 12. PASTRYMANCER — Atlas Bakery in celestial midnight & gold with breakout pastry photo & gold seal */
+    case "atlas-breakout":
+      return `<section class="hero hero-atlas">
+  <div class="container">
+    <div class="atlas-panel">
+      <div class="atlas-left">
+        <span class="eyebrow" style="color:#E9C46A;">✦ ${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+        <h1 class="hero-title atlas-title">${headline}</h1>
+        <p class="hero-sub atlas-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-accent")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="atlas-chips">
+          ${badges.map((b) => `<span class="atlas-chip">${esc(b)}</span>`).join("")}
+        </div>
+        <p class="atlas-meta">${esc(hoursLine)} · ${esc(loc)}</p>
+      </div>
+      <div class="atlas-right">
+        <div class="atlas-breakout-img">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="760" height="680">
+        </div>
+        <div class="atlas-seal" aria-hidden="true">
+          <strong>${esc(cfg.rating)}★</strong>
+          <span>${esc(cfg.reviewCount)} REVIEWS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 13. MR. BEENZ DINER — Hirana Yakitori x 1950s cherry-red retro print hero + angled Polaroid + marquee */
+    case "hirana-diner":
+      return `<section class="hero hero-hirana">
+  <div class="container">
+    <div class="hirana-grid">
+      <div class="hirana-left">
+        <span class="hirana-badge">${esc(cfg.area.toUpperCase())}, NY · ${esc(cfg.rating)}★ (${esc(cfg.reviewCount)} REVIEWS)</span>
+        <h1 class="hero-title hirana-title">${headline}</h1>
+        <p class="hero-sub hirana-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-accent")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <p class="hirana-meta">${esc(loc)} · ${esc(hoursLine)}</p>
+      </div>
+      <div class="hirana-right">
+        <div class="hirana-polaroid">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="720" height="560">
+        </div>
+        <div class="hirana-round-sticker">
+          <strong>GATES</strong>
+          <span>BUFFALO RD</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  ${renderMarquee(["MR. BEENZ DINER", "HOT COFFEE", "FLUFFY OMELETS", "CLASSIC BURGERS", cfg.phone, "BUFFALO RD · GATES"], "marquee-cream")}
+</section>`;
+
+    /* 14. GRILL KINGZ — The Nocturne dark candlelit luxury with amber gradient headline & vertical dish list */
+    case "nocturne-ember":
+      return `<section class="hero hero-nocturne">
+  <div class="container">
+    <div class="nocturne-grid">
+      <div class="nocturne-menu-col">
+        <span class="eyebrow" style="color:#E69A35;">House Favorites</span>
+        <ul class="nocturne-dishes">
+          ${topServices.map((s, i) => `<li><span class="noct-idx">0${i + 1}</span><span>${esc(s.title)}</span></li>`).join("")}
+        </ul>
+        <div class="nocturne-info">
+          <strong>${esc(cfg.rating)} ★ (${esc(cfg.reviewCount)} reviews)</strong>
+          <span>${esc(hoursLine)}</span>
+          <span>${esc(loc)}</span>
+        </div>
+      </div>
+      <div class="nocturne-main">
+        <span class="eyebrow" style="color:#E69A35;">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+        <h1 class="hero-title nocturne-title">${headline}</h1>
+        <p class="hero-sub nocturne-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="nocturne-actions">
+          <a class="nocturne-circle-cta" href="contact.html">${esc(cfg.ctaText || "Order Now")}</a>
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+      </div>
+      <div class="nocturne-photo">
+        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="680" height="760">
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 15. ALPHA EUROPEAN GROCERY & DELI — Harvest Table brick-red overlapping food collage with staggered white serif */
+    case "harvest-collage":
+      return `<section class="hero hero-harvest">
+  <div class="container">
+    <div class="harvest-stage">
+      <div class="harvest-photos">
+        <div class="harvest-p1"><img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="680" height="540"></div>
+        <div class="harvest-p2"><img src="${secImg}" alt="${esc(cfg.photos.altSecondary)}" width="460" height="360"></div>
+      </div>
+      <div class="harvest-overlay">
+        <span class="harvest-tag">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+        <h1 class="hero-title harvest-title">${headline}</h1>
+        <p class="harvest-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="harvest-actions">
+          <a class="harvest-circle-btn" href="contact.html">Weekly<br>Specials</a>
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+      </div>
+    </div>
+    <div class="harvest-strip">
+      <span><strong>${esc(cfg.rating)} ★</strong> (${esc(cfg.reviewCount)} Google reviews)</span>
+      <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
+      <span><strong>Visit:</strong> ${esc(loc)}</span>
+    </div>
+  </div>
+</section>`;
+
+    /* 16. D & B AUTO SERVICE — Romanos Auto energetic red hero + 4 circular service badges + cream ticket info panel */
+    case "romanos-ticket":
+      return `<section class="hero hero-romanos">
+  <div class="container">
+    <div class="romanos-grid">
+      <div class="romanos-left">
+        <span class="eyebrow" style="color:#FFD4D6;">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+        <h1 class="hero-title romanos-title">${headline}</h1>
+        <p class="hero-sub romanos-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-light-solid")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="romanos-circles">
+          ${topServices.map((s, i) => `<div class="romanos-circle-item"><span class="romanos-num">0${i + 1}</span><span>${esc(s.title.split(" ")[0])}</span></div>`).join("")}
+        </div>
+      </div>
+      <div class="romanos-right">
+        <div class="romanos-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="760" height="540">
+        </div>
+        <div class="romanos-ticket">
+          <div><small>RATING</small><strong>${esc(cfg.rating)} ★ (${esc(cfg.reviewCount)})</strong></div>
+          <div><small>HOURS</small><strong>${esc(hoursLine)}</strong></div>
+          <div><small>SHOP</small><strong>${esc(loc)}</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 17. BRANDON'S AUTO DETAILING — Modern Car Repair dark rounded inset showroom panel + 3-col numeric stats */
+    case "modern-showroom":
+      return `<section class="hero hero-showroom">
+  <div class="container">
+    <div class="showroom-panel">
+      <div class="showroom-grid">
+        <div class="showroom-left">
+          <span class="showroom-pill">${esc(badges[0])}</span>
+          <h1 class="hero-title showroom-title">${headline}</h1>
+          <p class="hero-sub showroom-sub">${esc(cfg.heroSubtitle)}</p>
+          <div class="btn-group">
+            ${primaryCta(cfg, "btn-accent")}
+            <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+          </div>
+        </div>
+        <div class="showroom-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="780" height="540">
+        </div>
+      </div>
+      <div class="showroom-stats">
+        <div class="showroom-stat"><strong>${esc(cfg.rating)}★</strong><span>${esc(cfg.reviewCount)} Google Reviews</span></div>
+        <div class="showroom-stat"><strong>Hours</strong><span>${esc(hoursLine)}</span></div>
+        <div class="showroom-stat"><strong>Location</strong><span>${esc(loc)}</span></div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 18. SAM'S TIRES — MontirQu pitch black + mustard-yellow radial glow + slanted italic headline + tilted service cards */
+    case "montir-glow":
+      return `<section class="hero hero-montir">
+  <div class="container">
+    <div class="montir-grid">
+      <div class="montir-left">
+        <span class="montir-badge">${esc(cfg.rating)} ★ · ${esc(cfg.reviewCount)} GOOGLE REVIEWS</span>
+        <h1 class="hero-title montir-title">${headline}</h1>
+        <p class="hero-sub montir-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-accent")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <p class="montir-meta">${esc(loc)} · ${esc(hoursLine)}</p>
+      </div>
+      <div class="montir-right">
+        <div class="montir-glow-ring" aria-hidden="true"></div>
+        <div class="montir-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="720" height="540">
+        </div>
+        <div class="montir-tilted-cards">
+          ${topServices.slice(0, 3).map((s, i) => `<div class="montir-card mc-${i}"><strong>0${i + 1}</strong><span>${esc(s.title)}</span></div>`).join("")}
+        </div>
+      </div>
+    </div>
+  </div>
+  ${renderMarquee(["SAM'S TIRES", "NEW & USED TIRES", "FAST FLAT REPAIRS", "BRAKES & BALANCING", cfg.phone, "ST PAUL ST · ROCHESTER"], "marquee-yellow")}
+</section>`;
+
+    /* 19. WEBSTER AUTO CLINIC — Bright white & cobalt diagnostic hero with floating inspection checklist card */
+    case "clinical-checklist":
+      return `<section class="hero hero-clinical">
+  <div class="container">
+    <div class="clinical-grid">
+      <div class="clinical-left">
+        <div class="clinical-tags">
+          ${badges.map((b) => `<span class="clinical-tag">${esc(b)}</span>`).join("")}
+        </div>
+        <h1 class="hero-title clinical-title">${headline}</h1>
+        <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-primary")}
+          <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <p class="clinical-meta"><strong>Visit:</strong> ${esc(loc)} · <strong>Hours:</strong> ${esc(hoursLine)}</p>
+      </div>
+      <div class="clinical-right">
+        <div class="clinical-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="740" height="580">
+        </div>
+        <div class="clinical-check-card">
+          <span class="eyebrow" style="margin-bottom:8px;">Core Diagnostics</span>
+          <ul>
+            ${topServices.slice(0, 4).map((s) => `<li><span class="chk" aria-hidden="true">✓</span>${esc(s.title)}</li>`).join("")}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 20. L&T AUTO REPAIR — Swiss Garage Poster with giant condensed headline & numbered 4-item service index */
+    case "swiss-index":
+      return `<section class="hero hero-swiss-idx">
+  <div class="container">
+    <div class="swiss-idx-box">
+      <div class="swiss-idx-left">
+        <div class="swiss-idx-top">
+          <span>${esc(cfg.category.toUpperCase())}</span>
+          <span>${esc(cfg.area.toUpperCase())}, NY</span>
+        </div>
+        <h1 class="hero-title swiss-idx-title">${headline}</h1>
+        <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="swiss-idx-list">
+          ${topServices.map((s, i) => `<div class="swiss-idx-row"><span>0${i + 1}</span><strong>${esc(s.title)}</strong></div>`).join("")}
+        </div>
+        <div class="btn-group" style="margin-top:20px;">
+          ${primaryCta(cfg, "btn-primary")}
+          <a class="btn btn-accent" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+      </div>
+      <div class="swiss-idx-right">
+        <div class="swiss-idx-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="700" height="720">
+          <div class="swiss-stamp"><strong>${esc(cfg.rating)}★</strong><span>${esc(cfg.reviewCount)} REVIEWS</span></div>
+        </div>
+        <div class="swiss-idx-foot">
+          <span>${esc(loc)}</span>
+          <span>${esc(hoursLine)}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 21. TYDINGS AUTOMOTIVE — Heritage Service Station with vintage circular emblem & counter-rotated Polaroid duo */
+    case "vintage-emblem":
+      return `<section class="hero hero-vintage">
+  <div class="container">
+    <div class="vintage-grid">
+      <div class="vintage-left">
+        <div class="vintage-emblem-row">
+          <div class="vintage-seal"><strong>${esc(cfg.rating)}★</strong><span>IRONDEQUOIT</span></div>
+          <div>
+            <span class="eyebrow" style="margin-bottom:4px;">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
+            <p class="muted" style="font-size:0.88rem;margin:0;">${esc(cfg.reviewCount)} verified Google reviews</p>
+          </div>
+        </div>
+        <h1 class="hero-title vintage-title">${headline}</h1>
+        <p class="hero-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-primary")}
+          <a class="btn btn-accent" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="vintage-ticket-bar">
+          <span><strong>Shop:</strong> ${esc(loc)}</span>
+          <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
+        </div>
+      </div>
+      <div class="vintage-right">
+        <div class="vintage-p1"><img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="680" height="500"></div>
+        <div class="vintage-p2"><img src="${secImg}" alt="${esc(cfg.photos.altSecondary)}" width="440" height="320"></div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 22. BIG LANDSCAPING — Fondrill full-width lawn photo + left serif headline + floating white 3-step booking card */
+    case "fondrill-booking":
+      return `<section class="hero hero-fondrill">
+  <img class="fondrill-bg" src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="1440" height="860">
+  <div class="container">
+    <div class="fondrill-grid">
+      <div class="fondrill-left">
+        <span class="fondrill-pill">${esc(cfg.area)}, NY · ${esc(cfg.rating)} ★ (${esc(cfg.reviewCount)} reviews)</span>
+        <h1 class="hero-title fondrill-title">${headline}</h1>
+        <p class="fondrill-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+          <a class="btn btn-outline-light" href="services.html">Explore Services</a>
+        </div>
+      </div>
+      <div class="fondrill-card">
+        <span class="eyebrow" style="color:#176B3B;margin-bottom:8px;">Free Property Estimate</span>
+        <h3>Simple 3-Step Care</h3>
+        <ol class="fondrill-steps">
+          <li><strong>01 · Call or Request</strong><span>Tell us your lawn or snow needs in ${esc(cfg.area)}.</span></li>
+          <li><strong>02 · Fast On-Site Quote</strong><span>Clear, straightforward seasonal pricing.</span></li>
+          <li><strong>03 · Four-Season Upkeep</strong><span>Reliable mowing, mulching &amp; winter plowing.</span></li>
+        </ol>
+        <a class="fondrill-cta" href="contact.html"><span>${esc(cfg.ctaText || "Request a Free Quote")}</span><span class="fondrill-arrow" aria-hidden="true">→</span></a>
+        <p class="fondrill-card-meta">Serving ${esc(loc)} · ${esc(hoursLine)}</p>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 23. F&F PAINTING & SOLUTIONS — Lawnc x Paint Swatch Studio: terracotta rounded panel + offset paint swatches */
+    case "lawnc-swatch":
+      return `<section class="hero hero-lawnc">
+  <div class="container">
+    <div class="lawnc-grid">
+      <div class="lawnc-panel">
+        <span class="lawnc-pill">${esc(badges[0])} · ${esc(badges[1])}</span>
+        <h1 class="hero-title lawnc-title">${headline}</h1>
+        <p class="lawnc-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-light-solid")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="lawnc-meta">
+          <span><strong>Service Area:</strong> ${esc(loc)}</span>
+          <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
+        </div>
+      </div>
+      <div class="lawnc-visual">
+        <div class="swatch-stack-bg swatch-c1" aria-hidden="true"><span>SAGE</span></div>
+        <div class="swatch-stack-bg swatch-c2" aria-hidden="true"><span>SLATE</span></div>
+        <div class="swatch-stack-bg swatch-c3" aria-hidden="true"><span>OCHRE</span></div>
+        <div class="lawnc-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="700" height="720">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 24. FAST FINISH — Architectural Blueprint Craftsman with drafting registration marks & floating Project Scope card */
+    case "blueprint-spec":
+      return `<section class="hero hero-blueprint-spec">
+  <div class="container">
+    <div class="bp-grid">
+      <div class="bp-left">
+        <span class="bp-tag">SPEC // ${esc(cfg.category.toUpperCase())} · ${esc(cfg.area.toUpperCase())}, NY</span>
+        <h1 class="hero-title bp-title">${headline}</h1>
+        <p class="hero-sub bp-sub">${esc(cfg.heroSubtitle)}</p>
+        <div class="btn-group">
+          ${primaryCta(cfg, "btn-accent")}
+          <a class="btn btn-outline-light" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+        </div>
+        <div class="bp-meta">
+          <span><strong>${esc(cfg.rating)} ★</strong> (${esc(cfg.reviewCount)} reviews)</span>
+          <span>${esc(hoursLine)}</span>
+          <span>${esc(loc)}</span>
+        </div>
+      </div>
+      <div class="bp-right">
+        <div class="bp-spec-card">
+          <div class="bp-spec-photo">
+            <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="680" height="380">
+          </div>
+          <div class="bp-spec-body">
+            <span class="bp-spec-label">PROJECT SCOPE CHECKLIST</span>
+            <ul class="bp-checks">
+              ${topServices.map((s) => `<li><span>☑</span>${esc(s.title)}</li>`).join("")}
+            </ul>
+            <a class="btn btn-primary" style="width:100%;" href="contact.html">Request a Project Quote →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* 25. CARE A LOT PET GROOMING — Wag & Whisker butter-yellow centered hero with circular Yorkie portrait & floating stickers */
+    case "wag-butter":
+      return `<section class="hero hero-wag">
+  <div class="container">
+    <div class="wag-center">
+      <div class="wag-portrait-stage">
+        <div class="wag-circle-photo">
+          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="440" height="440">
+        </div>
+        <span class="wag-sticker ws-1">Fresh &amp; Fluffy</span>
+        <span class="wag-sticker ws-2">${esc(cfg.rating)} ★ · ${esc(cfg.reviewCount)} Reviews</span>
+        <span class="wag-sticker ws-3">Gentle Care</span>
+      </div>
+      <span class="wag-loc-pill">🐾 ${esc(loc)} · ${esc(hoursLine)}</span>
+      <h1 class="hero-title wag-title">${headline}</h1>
+      <p class="hero-sub wag-sub">${esc(cfg.heroSubtitle)}</p>
+      <div class="btn-group" style="justify-content:center;">
+        ${primaryCta(cfg, "btn-accent")}
+        <a class="btn btn-primary" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
+      </div>
+    </div>
+  </div>
+</section>`;
+
+    /* Fallback */
+    default:
       return `<section class="hero hero-editorial-split">
   <div class="container">
     <div class="editorial-grid">
       <div>
         <span class="eyebrow">${icon}${esc(cfg.category)} — ${esc(cfg.area)}, NY</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
+        <h1 class="hero-title">${headline}</h1>
         <p class="hero-sub muted">${esc(cfg.heroSubtitle)}</p>
         <div class="btn-group">
           ${primaryCta(cfg, "btn-primary")}
           <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-        </div>
-        <div class="hero-meta-strip muted">
-          <span><strong class="stars">★★★★★</strong> ${esc(cfg.rating)} (${esc(cfg.reviewCount)} reviews)</span>
-          <span>${esc(hoursLine)}</span>
-          <span>${esc(loc)}</span>
         </div>
       </div>
       <div class="editorial-photo-wrap">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="800" height="880">
-        <div class="editorial-caption">
-          <span>${esc(cfg.logoText)}</span>
-          <span>${esc(cfg.area)}, NY</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>`;
-
-    case "collage-magazine":
-      return `<section class="hero hero-collage-magazine">
-  <div class="container">
-    <div class="collage-grid">
-      <div>
-        <div class="rating-pill" style="margin-bottom:16px;"><span class="stars">${renderStars(cfg.rating)}</span> ${esc(ratingText)}</div>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-        <p class="hero-sub muted">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          ${primaryCta(cfg, "btn-primary")}
-          <a class="btn btn-accent" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-        </div>
-        <div class="hero-meta-strip muted">
-          <span><strong>${cfg.isResidential ? "Serving:" : "Visit:"}</strong> ${esc(loc)}</span>
-          <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
-        </div>
-      </div>
-      <div class="collage-stack">
-        <div class="collage-primary">
-          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="720">
-        </div>
-        <div class="collage-secondary">
-          <img src="${secImg}" alt="${esc(cfg.photos.altSecondary)}" width="600" height="450">
-        </div>
-      </div>
-    </div>
-  </div>
-</section>`;
-
-    case "luxe-center":
-      return `<section class="hero hero-luxe-center">
-  <div class="container">
-    <div class="luxe-header">
-      <span class="eyebrow">${icon}${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
-      <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-      <p class="hero-sub muted">${esc(cfg.heroSubtitle)}</p>
-      <div class="btn-group">
-        ${primaryCta(cfg, "btn-primary")}
-        <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-      </div>
-    </div>
-    <div class="luxe-arch-wrap">
-      <div class="luxe-arch">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="1100" height="620">
-      </div>
-      <div class="luxe-float-bar">
-        <span><span class="stars">★</span> ${esc(ratingText)}</span>
-        <span>${esc(hoursLine)}</span>
-        <span>${esc(loc)}</span>
-      </div>
-    </div>
-  </div>
-</section>`;
-
-    case "minimal-swiss":
-      return `<section class="hero hero-minimal-swiss">
-  <div class="container">
-    <div class="swiss-top">
-      <div>
-        <span class="eyebrow">${esc(cfg.category)} / ${esc(cfg.area)}, NY</span>
-        <h1 class="hero-title" style="margin-bottom:0;">${esc(cfg.tagline)}</h1>
-      </div>
-      <div>
-        <p class="muted" style="margin-bottom:18px;">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          ${primaryCta(cfg, "btn-primary")}
-          <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">${esc(cfg.phone)}</a>
-        </div>
-      </div>
-    </div>
-    <div class="swiss-photo">
-      <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="1200" height="520">
-    </div>
-    <div class="hero-meta-strip muted" style="justify-content:space-between;">
-      <span><strong>${esc(cfg.rating)} ★</strong> (${esc(cfg.reviewCount)} Google reviews)</span>
-      <span>${esc(hoursLine)}</span>
-      <span>${esc(loc)}</span>
-    </div>
-  </div>
-</section>`;
-
-    case "playful-organic":
-      return `<section class="hero hero-playful-organic">
-  <div class="container">
-    <div class="organic-grid">
-      <div>
-        <span class="rating-pill" style="margin-bottom:14px;">${icon}<span class="stars">${renderStars(cfg.rating)}</span> ${esc(ratingText)}</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-        <p class="hero-sub muted">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          ${primaryCta(cfg, "btn-primary")}
-          <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-        </div>
-        <div class="hero-meta-strip muted">
-          <span>${esc(hoursLine)}</span>
-          <span>${esc(loc)}</span>
-        </div>
-      </div>
-      <div class="organic-photo">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="760">
-      </div>
-    </div>
-  </div>
-</section>`;
-
-    case "dark-moody":
-      return `<section class="hero hero-dark-moody">
-  <div class="container">
-    <div class="moody-grid">
-      <div>
-        <span class="eyebrow">${icon}${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-        <p class="hero-sub muted">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          ${primaryCta(cfg, "btn-primary")}
-          <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-        </div>
-        <div class="hero-meta-strip muted">
-          <span><strong class="stars">★</strong> ${esc(ratingText)}</span>
-          <span>${esc(hoursLine)}</span>
-          <span>${esc(loc)}</span>
-        </div>
-      </div>
-      <div class="moody-photo">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="760">
-      </div>
-    </div>
-  </div>
-</section>`;
-
-    case "industrial-garage":
-      return `<section class="hero hero-industrial-garage">
-  <div class="container">
-    <div class="garage-grid">
-      <div>
-        <span class="eyebrow">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-        <p class="hero-sub" style="opacity:0.9;">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          ${primaryCta(cfg, "btn-accent")}
-          <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-        </div>
-      </div>
-      <div class="garage-photo">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="675">
-      </div>
-    </div>
-    <div class="spec-strip">
-      <div class="spec-cell"><span class="spec-label">Google Rating</span><span class="spec-val">${esc(cfg.rating)} ★ (${esc(cfg.reviewCount)} reviews)</span></div>
-      <div class="spec-cell"><span class="spec-label">Hours</span><span class="spec-val">${esc(hoursLine)}</span></div>
-      <div class="spec-cell"><span class="spec-label">Phone</span><span class="spec-val">${esc(cfg.phone)}</span></div>
-      <div class="spec-cell"><span class="spec-label">${cfg.isResidential ? "Service Area" : "Shop Address"}</span><span class="spec-val">${esc(loc)}</span></div>
-    </div>
-  </div>
-</section>`;
-
-    case "poster-grid":
-      return `<section class="hero hero-poster-grid">
-  <div class="container">
-    <div class="poster-frame">
-      <div class="poster-left">
-        <span class="eyebrow">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-        <p class="hero-sub muted">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          ${primaryCta(cfg, "btn-primary")}
-          <a class="btn btn-accent" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-        </div>
-      </div>
-      <div class="poster-right">
-        <div class="poster-photo">
-          <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="850" height="640">
-        </div>
-        <div class="poster-footer">
-          <span><span class="stars">★</span> ${esc(cfg.rating)} (${esc(cfg.reviewCount)} reviews)</span>
-          <span>${esc(hoursLine)}</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>`;
-
-    case "tile-cultural":
-      return `<section class="hero hero-tile-cultural">
-  <div class="container">
-    <div class="cultural-grid">
-      <div>
-        <span class="rating-pill" style="margin-bottom:14px;"><span class="stars">${renderStars(cfg.rating)}</span> ${esc(ratingText)}</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-        <p class="hero-sub muted">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          ${primaryCta(cfg, "btn-accent")}
-          <a class="btn btn-primary" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-        </div>
-        <div class="hero-meta-strip muted">
-          <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
-          <span><strong>Visit:</strong> ${esc(loc)}</span>
-        </div>
-      </div>
-      <div class="cultural-photo-card">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="780">
-      </div>
-    </div>
-  </div>
-</section>`;
-
-    case "diner-retro":
-      return `<section class="hero hero-diner-retro">
-  <div class="container">
-    <div class="diner-marquee">
-      <div>
-        <span class="eyebrow" style="color:#F4B41A;">${esc(cfg.category)} · ${esc(cfg.area)}, NY · ${esc(cfg.rating)}★ (${esc(cfg.reviewCount)} Reviews)</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-        <p class="hero-sub" style="opacity:0.95;">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          <a class="btn btn-accent" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-          ${primaryCta(cfg, "btn-outline")}
-        </div>
-        <div class="hero-meta-strip">
-          <span><strong>Visit:</strong> ${esc(loc)}</span>
-          <span><strong>Hours:</strong> ${esc(hoursLine)}</span>
-        </div>
-      </div>
-      <div class="diner-photo">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="675">
-      </div>
-    </div>
-  </div>
-</section>`;
-
-    case "blueprint-craft":
-    default:
-      return `<section class="hero hero-blueprint-craft">
-  <div class="container">
-    <div class="blueprint-grid">
-      <div>
-        <span class="eyebrow">${esc(cfg.category)} · ${esc(cfg.area)}, NY</span>
-        <h1 class="hero-title">${esc(cfg.tagline)}</h1>
-        <p class="hero-sub" style="opacity:0.92;">${esc(cfg.heroSubtitle)}</p>
-        <div class="btn-group">
-          ${primaryCta(cfg, "btn-accent")}
-          <a class="btn btn-outline" href="${esc(cfg.phoneHref)}">Call ${esc(cfg.phone)}</a>
-        </div>
-        <div class="hero-meta-strip">
-          <span><strong class="stars">★</strong> ${esc(ratingText)}</span>
-          <span>${esc(hoursLine)}</span>
-        </div>
-      </div>
-      <div class="blueprint-card">
-        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="850" height="530">
-        <div class="blueprint-card-body">
-          <strong style="display:block;font-size:1.05rem;margin-bottom:4px;">${esc(cfg.formHeading || "Request an Estimate")}</strong>
-          <p class="muted" style="font-size:0.9rem;margin-bottom:12px;">Serving ${esc(loc)} · ${esc(cfg.phone)}</p>
-          <a class="btn btn-primary" style="width:100%;" href="contact.html">${esc(cfg.bookingLabel || "Get a Quote")} →</a>
-        </div>
+        <img src="${heroImg}" alt="${esc(cfg.photos.altHero)}" width="900" height="720">
       </div>
     </div>
   </div>
@@ -776,7 +1237,7 @@ function renderVisitSection(cfg) {
 </section>`;
 }
 
-function renderFooter(cfg) {
+function renderFooter(cfg, theme = {}) {
   const loc = displayLocation(cfg);
   const servicesLabel = cfg.servicesNavLabel || "Services";
   return `<footer class="site-footer">
@@ -805,6 +1266,7 @@ function renderFooter(cfg) {
         </ul>
       </div>
     </div>
+    ${theme.footerStyle === "giant-wordmark" ? `<div class="footer-giant-wordmark" aria-hidden="true">${esc((cfg.logoText || cfg.name).toUpperCase())}</div>` : ""}
     <div class="footer-bottom">
       <span>© ${new Date().getFullYear()} ${esc(cfg.name)}</span>
       <span>Mockup proposal by <a href="${HIRE_URL}" target="_blank" rel="noopener">Yegor Creative</a></span>
@@ -837,7 +1299,7 @@ ${buildJsonLd(cfg)}
   <main id="main-content">
     ${mainHtml}
   </main>
-  ${renderFooter(cfg)}
+  ${renderFooter(cfg, theme)}
   <script src="main.js" defer></script>
 </body>
 </html>
@@ -856,7 +1318,7 @@ function buildHomePage(cfg, theme) {
   return wrapPage(cfg, theme, {
     title: `${cfg.name} | ${cfg.category} in ${cfg.area}, NY`,
     activePage: "home",
-    mainHtml: renderHero(cfg, theme) + "\n" + sectionsHtml
+    mainHtml: renderHero(cfg, theme) + "\n" + renderDivider(theme) + "\n" + sectionsHtml
   });
 }
 
