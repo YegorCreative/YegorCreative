@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -6,7 +6,10 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Pastrymancer | Artisan Pastry Shop in Rochester, NY</title>
   <meta name="description" content="Pastrymancer at 184 Monroe Ave (Savannah St entrance), Rochester, NY. 5.0-star rotating sweet &amp; savory pastries, vegan &amp; GF options. Call (585) 472-1846.">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,116 +40,168 @@
 }
   </script>
 </head>
-<body class="preset-food-bakery">
+<body class="theme-enchanted-patisserie">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="proposal-bar" role="region" aria-label="Website proposal notice">
-    <div class="proposal-bar__inner">
-      <span class="proposal-bar__text">Website proposal for <strong>Pastrymancer</strong> by Yegor Creative</span>
-      <a class="proposal-bar__cta" href="https://yegorcreative.com/contact.html" target="_blank" rel="noopener noreferrer">Hire me</a>
-    </div>
+  <div class="proposal-bar-inner">
+    <p class="proposal-text">Website proposal for <strong>Pastrymancer</strong> by Yegor Creative</p>
+    <a class="proposal-cta" href="https://yegorcreative.com/contact.html" target="_blank" rel="noopener">Hire me</a>
   </div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-name">Pastrymancer</span>
-        <span class="brand-sub">Artisan Pastry Shop · Rochester, NY</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary">
-        <a href="index.html" class="active" aria-current="page">Home</a><a href="services.html">Menu</a><a href="about.html">About</a><a href="contact.html">Contact</a>
-        <a class="nav-phone" href="tel:+15854721846">(585) 472-1846</a>
-      </nav>
-    </div>
-  </header>
+</div>
+
+<header class="site-header nav-minimal-line">
+  <div class="nav-inner">
+    <a class="brand-mark" href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z" fill="currentColor"/></svg><span>Pastrymancer</span></a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li><li><a href="services.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a class="nav-cta" href="tel:+15854721846">(585) 472-1846</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+  </div>
+  <div class="mobile-drawer" id="mobile-nav" data-mobile-drawer>
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li><li><a href="services.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+      <li><a href="tel:+15854721846">Call (585) 472-1846</a></li>
+    </ul>
+  </div>
+</header>
   <main id="main-content">
-<section class="hero hero--framed">
+    <section class="hero hero-dark-moody">
   <div class="container">
-    <div class="hero-frame">
-      <div class="hero-frame-copy">
-        <p class="eyebrow">Rochester, NY · Artisan Pastry Shop</p>
-        <h1>Rotating sweet and savory pastries in Downtown Rochester.</h1>
-        <p class="lead">Rated a perfect 5.0 stars across 111 Google reviews, Pastrymancer pairs imaginative flaky pastries with coffee — plus vegan and gluten-free options every day.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="contact.html">Ask About Today&#39;s Menu</a><a class="btn btn-secondary" href="tel:+15854721846">Call (585) 472-1846</a></div>
-        <div class="rating-pill" aria-label="Google rating 5.0 out of 5 from 111 reviews"><span class="stars" aria-hidden="true">★★★★★</span> <strong>5.0</strong> on Google (111 reviews)</div>
-      </div>
-      <div class="hero-frame-img">
-        <img src="assets/hero.webp" alt="Freshly baked sweet and savory pastries in a display case" width="1200" height="750">
-      </div>
-    </div>
-  </div>
-</section>
-<section class="trust-strip">
-  <div class="container trust-grid">
-    <div><span class="trust-label">Google Rating</span><strong>5.0 ★ (111 reviews)</strong></div>
-    <div><span class="trust-label">Address</span><strong>184 Monroe Ave, Rochester, NY 14607</strong></div>
-    <div><span class="trust-label">Phone</span><strong><a href="tel:+15854721846">(585) 472-1846</a></strong></div>
-    <div><span class="trust-label">Hours</span><strong>Wed–Fri 8–4 · Sat–Sun 8–1</strong></div>
-  </div>
-</section>
-<section class="section">
-  <div class="container">
-    <div class="section-head section-head--row">
+    <div class="moody-grid">
       <div>
-        <p class="eyebrow">What We Offer</p>
-        <h2>Rotating Sweet &amp; Savory Pastries</h2>
+        <span class="eyebrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z" fill="currentColor"/></svg>Artisan Pastry Shop · Rochester, NY</span>
+        <h1 class="hero-title">Rotating sweet and savory pastries in Downtown Rochester.</h1>
+        <p class="hero-sub muted">Rated a perfect 5.0 stars across 111 Google reviews, Pastrymancer pairs imaginative flaky pastries with coffee — plus vegan and gluten-free options every day.</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="contact.html">Ask About Today&#39;s Menu</a>
+          <a class="btn btn-outline" href="tel:+15854721846">Call (585) 472-1846</a>
+        </div>
+        <div class="hero-meta-strip muted">
+          <span><strong class="stars">★</strong> 5.0 ★ (111 Google reviews)</span>
+          <span>Wed–Fri 8–4 · Sat–Sun 8–1</span>
+          <span>184 Monroe Ave, Rochester, NY 14607</span>
+        </div>
       </div>
-      <a class="text-link" href="services.html">View all menu →</a>
-    </div>
-    <div class="grid-3"><article class="card service-card"><div class="service-head"><h3>Savory Hand Pies &amp; Puff Pastries</h3></div><p>Flaky, bold savory bakes like spanakopita puff pastry hand pies and seasonal creations.</p></article><article class="card service-card"><div class="service-head"><h3>Sweet Jam &amp; Fruit Pastries</h3></div><p>Creative small-batch fillings, spiced fruit jams, and laminated morning pastries.</p></article><article class="card service-card"><div class="service-head"><h3>Bi-Weekly Rotating Specials</h3></div><p>A fresh lineup every two weeks so there&#39;s always something new to discover.</p></article><article class="card service-card"><div class="service-head"><h3>Vegan &amp; Gluten-Free Options</h3></div><p>Thoughtfully crafted vegan and gluten-free pastries available every day we&#39;re open.</p></article><article class="card service-card"><div class="service-head"><h3>Morning Coffee &amp; Pairings</h3></div><p>Grab a cup of coffee and a warm pastry for your morning or midday break.</p></article><article class="card service-card"><div class="service-head"><h3>Small-Batch Catering Inquiries</h3></div><p>Call ahead to ask about pastry boxes for meetings and gatherings.</p></article></div>
-  </div>
-</section>
-<section class="section">
-  <div class="container split-feature">
-    <div class="feature-media">
-      <img src="assets/feature.webp" alt="Artisan pastries ready for morning coffee" width="900" height="640" loading="lazy">
-    </div>
-    <div class="feature-copy">
-      <p class="eyebrow">About Pastrymancer</p>
-      <h2>Small-Batch Pastry Craft on Monroe &amp; Savannah</h2>
-      <p>Tucked at 184 Monroe Ave with our entrance facing Savannah Street, Pastrymancer is a downtown Rochester pastry shop dedicated to creative flavor combinations and crisp, buttery pastry craft.</p>
-      <ul class="highlights-list"><li><span class="check" aria-hidden="true">✓</span> Perfect 5.0 ★ Google rating from 111 reviews</li><li><span class="check" aria-hidden="true">✓</span> Menu rotates every two weeks with sweet &amp; savory bakes</li><li><span class="check" aria-hidden="true">✓</span> Vegan and gluten-free options always available</li><li><span class="check" aria-hidden="true">✓</span> Savannah Street entrance with free on-street parking nearby</li></ul>
-      <a class="btn btn-outline" href="about.html">Learn more about us</a>
+      <div class="moody-photo">
+        <img src="img/bakery-3.webp" alt="Freshly baked sweet and savory pastries in a display case" width="900" height="760">
+      </div>
     </div>
   </div>
 </section>
-<section class="section section-alt">
-  <div class="container rating-banner">
-    <div>
-      <p class="eyebrow">Trusted Locally</p>
-      <h2>5.0 ★ Rating from 111 Google Reviews</h2>
-      <p class="muted">Serving Rochester and Greater Rochester, NY.</p>
+<section class="section section-alt reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Menu</span>
+      <h2>Rotating Sweet &amp; Savory Pastries</h2>
+      <p class="muted">Our pastry case rotates every two weeks with creative sweet and savory bakes — always including vegan and gluten-free choices.</p>
     </div>
-    <div><a class="btn btn-primary" href="contact.html">Ask About Today&#39;s Menu</a></div>
+    <div class="menu-board">
+      <div class="menu-item">
+        <div class="menu-item-top">
+          <h3>Savory Hand Pies &amp; Puff Pastries</h3>
+          <span class="menu-tag">01</span>
+        </div>
+        <p>Flaky, bold savory bakes like spanakopita puff pastry hand pies and seasonal creations.</p>
+      </div><div class="menu-item">
+        <div class="menu-item-top">
+          <h3>Sweet Jam &amp; Fruit Pastries</h3>
+          <span class="menu-tag">02</span>
+        </div>
+        <p>Creative small-batch fillings, spiced fruit jams, and laminated morning pastries.</p>
+      </div><div class="menu-item">
+        <div class="menu-item-top">
+          <h3>Bi-Weekly Rotating Specials</h3>
+          <span class="menu-tag">03</span>
+        </div>
+        <p>A fresh lineup every two weeks so there&#39;s always something new to discover.</p>
+      </div><div class="menu-item">
+        <div class="menu-item-top">
+          <h3>Vegan &amp; Gluten-Free Options</h3>
+          <span class="menu-tag">04</span>
+        </div>
+        <p>Thoughtfully crafted vegan and gluten-free pastries available every day we&#39;re open.</p>
+      </div><div class="menu-item">
+        <div class="menu-item-top">
+          <h3>Morning Coffee &amp; Pairings</h3>
+          <span class="menu-tag">05</span>
+        </div>
+        <p>Grab a cup of coffee and a warm pastry for your morning or midday break.</p>
+      </div><div class="menu-item">
+        <div class="menu-item-top">
+          <h3>Small-Batch Catering Inquiries</h3>
+          <span class="menu-tag">06</span>
+        </div>
+        <p>Call ahead to ask about pastry boxes for meetings and gatherings.</p>
+      </div>
+    </div>
+    <div style="margin-top:28px;"><a class="btn btn-outline" href="services.html">View all menu →</a></div>
   </div>
 </section>
-<section class="section">
-  <div class="container contact-preview">
-    <div class="card hours-card">
-      <p class="eyebrow">Visit or Call</p>
-      <h2>Hours &amp; Location</h2>
-      <p class="info-row"><strong>Address:</strong> 184 Monroe Ave, Rochester, NY 14607</p>
-      <p class="info-row"><strong>Phone:</strong> <a href="tel:+15854721846">(585) 472-1846</a></p>
-      <p class="info-note">Entrance faces Savannah Street. Free on-street parking is available on Monroe Ave and Savannah St.</p>
-      <h3>Hours</h3>
-      <ul class="hours-list"><li><span class="day">Monday</span><span class="time">Closed</span></li><li><span class="day">Tuesday</span><span class="time">Closed</span></li><li><span class="day">Wednesday</span><span class="time">8:00 AM – 4:00 PM</span></li><li><span class="day">Thursday</span><span class="time">8:00 AM – 4:00 PM</span></li><li><span class="day">Friday</span><span class="time">8:00 AM – 4:00 PM</span></li><li><span class="day">Saturday</span><span class="time">8:00 AM – 1:00 PM</span></li><li><span class="day">Sunday</span><span class="time">8:00 AM – 1:00 PM</span></li></ul>
-      <div class="cta-row"><a class="btn btn-primary" href="contact.html">Ask About Today&#39;s Menu</a><a class="btn btn-outline" href="tel:+15854721846">Tap to Call</a></div>
+<section class="section reveal">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-photo"><img src="img/bakery-1.webp" alt="Artisan pastries ready for morning coffee" width="900" height="675" loading="lazy"></div><div>
+    <span class="eyebrow">About Us</span>
+    <h2>Small-Batch Pastry Craft on Monroe &amp; Savannah</h2>
+    <p class="muted">Tucked at 184 Monroe Ave with our entrance facing Savannah Street, Pastrymancer is a downtown Rochester pastry shop dedicated to creative flavor combinations and crisp, buttery pastry craft.</p>
+    <ul class="highlights-list">
+      <li>Perfect 5.0 ★ Google rating from 111 reviews</li><li>Menu rotates every two weeks with sweet &amp; savory bakes</li><li>Vegan and gluten-free options always available</li><li>Savannah Street entrance with free on-street parking nearby</li>
+    </ul>
+    <a class="btn btn-outline" href="about.html">More about Pastrymancer →</a>
+  </div>
     </div>
-    <div class="map-frame"><iframe title="Google Maps location for Pastrymancer" src="https://www.google.com/maps?q=184%20Monroe%20Ave%2C%20Rochester%2C%20NY%2014607&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  </div>
+</section>
+<section class="section reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Google Reviews · 5.0 ★ (111)</span>
+      <h2>Why Rochester customers come back</h2>
+    </div>
+    <div class="reviews-grid">
+      
+    </div>
+  </div>
+</section>
+<section class="section section-alt reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Visit & Hours</span>
+      <h2>Find us in Rochester</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <div>
+          <p style="font-weight:700;font-size:1.05rem;margin-bottom:4px;">Pastrymancer</p>
+          <p class="muted" style="margin-bottom:14px;">184 Monroe Ave, Rochester, NY 14607 · Entrance faces Savannah Street. Free on-street parking is available on Monroe Ave and Savannah St.</p>
+          <p style="margin-bottom:18px;"><strong>Phone:</strong> <a href="tel:+15854721846">(585) 472-1846</a></p>
+          <h3 style="font-size:1.05rem;margin-bottom:10px;">Hours</h3>
+          <ul class="hours-list"><li><span class="day">Monday</span><span class="time">Closed</span></li><li><span class="day">Tuesday</span><span class="time">Closed</span></li><li><span class="day">Wednesday</span><span class="time">8:00 AM – 4:00 PM</span></li><li><span class="day">Thursday</span><span class="time">8:00 AM – 4:00 PM</span></li><li><span class="day">Friday</span><span class="time">8:00 AM – 4:00 PM</span></li><li><span class="day">Saturday</span><span class="time">8:00 AM – 1:00 PM</span></li><li><span class="day">Sunday</span><span class="time">8:00 AM – 1:00 PM</span></li></ul>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="tel:+15854721846">Call (585) 472-1846</a>
+          <a class="btn btn-outline" href="contact.html">Ask About Today&#39;s Menu</a>
+        </div>
+      </div>
+      <div class="map-frame">
+    <iframe title="Google Maps location for Pastrymancer" src="https://www.google.com/maps?q=184%20Monroe%20Ave%2C%20Rochester%2C%20NY%2014607&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  </div>
+    </div>
   </div>
 </section>
   </main>
   <footer class="site-footer">
-    <div class="container footer-grid">
+  <div class="container">
+    <div class="footer-grid">
       <div>
-        <p class="footer-brand">Pastrymancer</p>
-        <p class="footer-note">184 Monroe Ave, Rochester, NY 14607</p>
-        <p class="footer-note"><a href="tel:+15854721846">(585) 472-1846</a></p>
-        <p class="footer-note"><a href="https://www.facebook.com/p/Pastrymancer-61565870734444/" target="_blank" rel="noopener noreferrer">Facebook Page</a></p>
+        <h3 style="font-size:1.25rem;margin-bottom:8px;">Pastrymancer</h3>
+        <p style="opacity:0.86;font-size:0.93rem;">Rotating sweet and savory pastries in Downtown Rochester.</p>
       </div>
       <div>
-        <p class="footer-heading">Pages</p>
+        <h4 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">Pages</h4>
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Menu</a></li>
@@ -155,15 +210,21 @@
         </ul>
       </div>
       <div>
-        <p class="footer-heading">Hours</p>
-        <p class="footer-note">Wed–Fri 8:00 AM – 4:00 PM · Sat–Sun 8:00 AM – 1:00 PM · Closed Mon–Tue</p>
-        <p class="footer-note">Google Rating: 5.0 ★ (111 reviews)</p>
+        <h4 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+15854721846">(585) 472-1846</a></li>
+          <li>184 Monroe Ave, Rochester, NY 14607</li>
+          <li>Wed–Fri 8–4 · Sat–Sun 8–1</li>
+          <li><a href="https://www.facebook.com/p/Pastrymancer-61565870734444/" target="_blank" rel="noopener">Facebook Page</a></li>
+        </ul>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2026 Pastrymancer. All rights reserved.</p>
+    <div class="footer-bottom">
+      <span>© 2026 Pastrymancer</span>
+      <span>Mockup proposal by <a href="https://yegorcreative.com/contact.html" target="_blank" rel="noopener">Yegor Creative</a></span>
     </div>
-  </footer>
-  <script src="assets/main.js" defer></script>
+  </div>
+</footer>
+  <script src="main.js" defer></script>
 </body>
 </html>

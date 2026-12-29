@@ -1,32 +1,38 @@
-# Yegor Creative — Reusable Mockup Template
+# Yegor Creative — Bespoke Mockup Generator
 
-This folder holds the single reusable static mockup generator for Yegor Creative local business proposals. Because its name starts with `_`, GitHub Pages (Jekyll) ignores it so template source files and configs are never published as public pages.
+This folder generates fast, mobile-first, unlisted website proposals under `mockups/<slug>/`.
+Each mockup is **100% self-contained** (relative links, local WebP images, local CSS & JS), so when a client signs, you can copy `mockups/<slug>/` straight into its own private GitHub Pages repo.
 
-## Folder Layout
-- `presets.mjs` — 5 category-flavored visual presets (`grooming-barber`, `food-bakery`, `auto-shop`, `home-contractor`, `pet-care`).
-- `styles.css` & `main.js` — Shared mobile-first CSS and minimal accessible JS (mobile nav + demo form confirmation).
-- `stock/` — Curated free-license Pexels stock photos optimized to WebP. Never copy photos from a business's Google or social pages.
-- `configs/<slug>.json` — One config file per business holding all copy, colors, photos, hours, address, services, and SEO data.
-- `build.mjs` — Zero-dependency Node.js generator that outputs self-contained static sites into `mockups/<slug>/`.
-- `LOG.md` — Running log of all mockups and their status/sources.
+## Architecture (One Config + Reusable Theme Library)
 
-## Create a New Mockup in Minutes
-1. Copy an existing config from `_mockup-template/configs/` that matches the business category and save it as `_mockup-template/configs/<new-slug>.json`.
-2. Update the business details in that single JSON file (name, slug, category, schemaType, colors, heroStyle, photos, address/serviceArea, phone, verified hours or `hoursVerified: false`, services, highlights, and only verified review themes).
-3. Run:
-   ```bash
-   node _mockup-template/build.mjs <new-slug>
-   ```
-4. Preview locally with `python3 -m http.server 8000` and open `http://localhost:8000/mockups/<new-slug>/`.
-5. Add a row to `_mockup-template/LOG.md`.
+- **`configs/<slug>.json`** — Single source of truth for each business's verified data: name, phone, address (or `isResidential: true` + `serviceArea`), verified hours (or `hoursVerified: false` -> "Call for hours"), services, verified review themes, booking link, stock photo keys, and `"theme": "<theme-id>"`.
+- **`themes.mjs`** — Library of 25 bespoke, business-agnostic visual themes (unique hero layout, nav style, Google Font pairing, color tokens, section order, card/menu styles, and decorative motifs).
+- **`styles.css` & `main.js`** — Mobile-first modular layout system (14 hero layouts, 5 nav styles, 5 services layouts, 4 review layouts, 3 story layouts) + subtle `prefers-reduced-motion`-safe scroll reveals.
+- **`stock/`** — Free-license Pexels WebP stock photos only (never copy photos from a business's Google or social pages).
+- **`build.mjs`** — Builds all configs (or a single `<slug>`) into `mockups/<slug>/`.
 
-## Reuse a Declined Mockup for Another Lead
-1. Delete the old output folder `mockups/<old-slug>/` and rename `_mockup-template/configs/<old-slug>.json` to `<new-slug>.json`.
-2. Swap out **every** detail of the first business (name, slug, address, phone, rating, review count, hours, services, about copy, social/booking links, meta description, and stock photo picks if needed).
-3. Rebuild with `node _mockup-template/build.mjs <new-slug>` and update `LOG.md`.
+## Usage
 
-## When a Client Signs
-1. Copy `mockups/<slug>/` into its own new private GitHub repo (all links and assets are relative and self-contained inside that folder).
-2. Remove the `.proposal-bar` block and `<meta name="robots" content="noindex, nofollow">` from `index.html`, `services.html`, `about.html`, and `contact.html`.
-3. Connect the client's custom domain (CNAME) on GitHub Pages and wire the contact form if desired.
-4. Update `_mockup-template/LOG.md` with repo, domain, launch date, and plan.
+```bash
+# Build all mockups
+node _mockup-template/build.mjs
+
+# Build or update a single business
+node _mockup-template/build.mjs <slug>
+```
+
+## Reusing a Declined Design for a New Lead
+
+Because visual design lives in `themes.mjs` and business details live in `configs/<slug>.json`, reusing a declined mockup takes two minutes:
+
+1. Create `_mockup-template/configs/<new-slug>.json` with the new lead's verified data and set `"theme": "<declined-theme-id>"`.
+2. Delete the declined business's `configs/<old-slug>.json` and `mockups/<old-slug>/` folder (after Yegor's okay).
+3. Run `node _mockup-template/build.mjs <new-slug>`.
+
+Every detail of the first business is completely replaced while keeping the bespoke design.
+
+## Turning a Signed Mockup into a Live Client Site
+
+1. Copy `mockups/<slug>/` into a new private GitHub repo under Yegor's account.
+2. Remove the `<div class="proposal-bar">...</div>` block and `<meta name="robots" content="noindex, nofollow">` from the 4 HTML files.
+3. Connect the client's custom domain on GitHub Pages and log the launch in `LOG.md`.

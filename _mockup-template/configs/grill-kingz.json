@@ -74,10 +74,11 @@
   ],
   "reviewThemes": [],
   "photos": {
-    "hero": "food-1",
-    "secondary": "food-2",
+    "hero": "food-2",
+    "secondary": "food-1",
     "altHero": "Crispy Southern fried chicken plate served hot",
     "altSecondary": "Golden fried comfort food ready for takeout"
   },
-  "metaDescription": "Grill Kingz Restaurant at 447 North St, Rochester, NY. 4.6-star Southern restaurant serving fried lobster, seafood, wings & chicken sandwiches. Call (585) 281-3593."
+  "metaDescription": "Grill Kingz Restaurant at 447 North St, Rochester, NY. 4.6-star Southern restaurant serving fried lobster, seafood, wings & chicken sandwiches. Call (585) 281-3593.",
+  "theme": "smoky-soul-kitchen"
 }

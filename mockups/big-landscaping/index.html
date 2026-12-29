@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -6,7 +6,10 @@
   <meta name="robots" content="noindex, nofollow">
   <title>BIG Landscaping | Landscaping &amp; Lawn Care in Irondequoit, NY</title>
   <meta name="description" content="BIG Landscaping serving Irondequoit &amp; Greater Rochester, NY. Lawn mowing, mulching, cleanups &amp; snow plowing. Call (585) 216-5497.">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,114 +26,176 @@
 }
   </script>
 </head>
-<body class="preset-home-contractor">
+<body class="theme-botanical-grounds-bento">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="proposal-bar" role="region" aria-label="Website proposal notice">
-    <div class="proposal-bar__inner">
-      <span class="proposal-bar__text">Website proposal for <strong>BIG Landscaping</strong> by Yegor Creative</span>
-      <a class="proposal-bar__cta" href="https://yegorcreative.com/contact.html" target="_blank" rel="noopener noreferrer">Hire me</a>
-    </div>
+  <div class="proposal-bar-inner">
+    <p class="proposal-text">Website proposal for <strong>BIG Landscaping</strong> by Yegor Creative</p>
+    <a class="proposal-cta" href="https://yegorcreative.com/contact.html" target="_blank" rel="noopener">Hire me</a>
   </div>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-name">BIG Landscaping</span>
-        <span class="brand-sub">Landscaping &amp; Lawn Care · Irondequoit, NY</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary">
-        <a href="index.html" class="active" aria-current="page">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a>
-        <a class="nav-phone" href="tel:+15852165497">(585) 216-5497</a>
-      </nav>
-    </div>
-  </header>
+</div>
+
+<header class="site-header nav-pill-bar">
+  <div class="nav-inner">
+    <a class="brand-mark" href="index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 20C5 11 11 5 20 4c-1 9-7 15-15 16z"/><path d="M5 20l8-8"/></svg><span>BIG Landscaping</span></a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a class="nav-cta" href="tel:+15852165497">(585) 216-5497</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+  </div>
+  <div class="mobile-drawer" id="mobile-nav" data-mobile-drawer>
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+      <li><a href="tel:+15852165497">Call (585) 216-5497</a></li>
+    </ul>
+  </div>
+</header>
   <main id="main-content">
-<section class="hero hero--framed">
+    <section class="hero hero-bento">
   <div class="container">
-    <div class="hero-frame">
-      <div class="hero-frame-copy">
-        <p class="eyebrow">Serving Irondequoit &amp; Greater Rochester, NY</p>
-        <h1>Reliable lawn care, mulching, and snow plowing in Irondequoit.</h1>
-        <p class="lead">From crisp weekly mowing and fresh mulch beds in summer to dependable snow plowing in winter, BIG Landscaping keeps Irondequoit properties looking sharp all four seasons.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="contact.html">Request a Free Quote</a><a class="btn btn-secondary" href="tel:+15852165497">Call (585) 216-5497</a></div>
-        <div class="rating-pill" aria-label="Google rating 4.7 out of 5 from 12 reviews"><span class="stars" aria-hidden="true">★★★★★</span> <strong>4.7</strong> on Google (12 reviews)</div>
+    <div class="bento-hero-grid">
+      <div class="bento-tile bento-tile-main">
+        <div>
+          <span class="eyebrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 20C5 11 11 5 20 4c-1 9-7 15-15 16z"/><path d="M5 20l8-8"/></svg>Landscaping &amp; Lawn Care · Irondequoit, NY</span>
+          <h1 class="hero-title">Reliable lawn care, mulching, and snow plowing in Irondequoit.</h1>
+          <p class="hero-sub muted">From crisp weekly mowing and fresh mulch beds in summer to dependable snow plowing in winter, BIG Landscaping keeps Irondequoit properties looking sharp all four seasons.</p>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="contact.html">Request a Free Quote</a>
+          <a class="btn btn-outline" href="tel:+15852165497">Call (585) 216-5497</a>
+        </div>
       </div>
-      <div class="hero-frame-img">
-        <img src="assets/hero.webp" alt="Landscaper mowing a lush green residential lawn" width="1200" height="750">
+      <div class="bento-tile bento-tile-photo">
+        <img src="img/land-1.webp" alt="Landscaper mowing a lush green residential lawn" width="900" height="720">
+      </div>
+      <div class="bento-sub-row">
+        <div class="bento-tile bento-tile-accent">
+          <div class="bento-stat-num">4.7★</div>
+          <strong>12 Google Reviews</strong>
+          <p class="muted" style="font-size:0.88rem;margin-top:4px;">Trusted across Irondequoit &amp; Rochester</p>
+        </div>
+        <div class="bento-tile">
+          <span class="eyebrow" style="margin-bottom:6px;">Hours</span>
+          <p style="font-weight:700;margin-bottom:6px;">Call for hours</p>
+          <p class="muted" style="font-size:0.86rem;">Irondequoit &amp; Greater Rochester, NY</p>
+        </div>
+      </div>
+      <div class="bento-tile" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+        <div>
+          <span class="eyebrow" style="margin-bottom:4px;">Direct Line</span>
+          <p style="font-weight:700;font-size:1.1rem;margin:0;"><a href="tel:+15852165497" style="text-decoration:none;">(585) 216-5497</a></p>
+        </div>
+        <a class="btn btn-accent" href="services.html">Explore Services →</a>
       </div>
     </div>
   </div>
 </section>
-<section class="trust-strip">
-  <div class="container trust-grid">
-    <div><span class="trust-label">Google Rating</span><strong>4.7 ★ (12 reviews)</strong></div>
-    <div><span class="trust-label">Service Area</span><strong>Irondequoit &amp; Greater Rochester, NY</strong></div>
-    <div><span class="trust-label">Phone</span><strong><a href="tel:+15852165497">(585) 216-5497</a></strong></div>
-    <div><span class="trust-label">Hours</span><strong>Call for hours</strong></div>
+<section class="section section-alt reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Services</span>
+      <h2>Four-Season Property Care</h2>
+      <p class="muted">Dependable residential lawn maintenance, landscaping, and winter snow clearing.</p>
+    </div>
+    <div class="services-cards-grid">
+      <article class="card">
+        <span class="card-num">01</span>
+        <h3>Weekly Lawn Mowing</h3>
+        <p>Even mowing, string trimming, and clean edging for a neat curb appeal.</p>
+      </article><article class="card">
+        <span class="card-num">02</span>
+        <h3>Mulching &amp; Bed Refresh</h3>
+        <p>Fresh mulch installation, weeding, and clean garden bed borders.</p>
+      </article><article class="card">
+        <span class="card-num">03</span>
+        <h3>Spring &amp; Fall Cleanups</h3>
+        <p>Leaf removal, branch clearing, and seasonal yard preparation.</p>
+      </article><article class="card">
+        <span class="card-num">04</span>
+        <h3>Shrub &amp; Hedge Trimming</h3>
+        <p>Neat shaping to keep walkways, beds, and foundations tidy.</p>
+      </article><article class="card">
+        <span class="card-num">05</span>
+        <h3>Winter Snow Plowing</h3>
+        <p>Dependable driveway snow clearing through Rochester winters.</p>
+      </article><article class="card">
+        <span class="card-num">06</span>
+        <h3>Seasonal Property Upkeep</h3>
+        <p>Flexible one-time or recurring service plans tailored to your yard.</p>
+      </article>
+    </div>
+    <div style="margin-top:28px;"><a class="btn btn-outline" href="services.html">View all services →</a></div>
   </div>
 </section>
-<section class="section">
+<section class="section section-alt reveal">
   <div class="container">
-    <div class="section-head section-head--row">
+    <div class="story-grid">
       <div>
-        <p class="eyebrow">What We Offer</p>
-        <h2>Four-Season Property Care</h2>
+    <span class="eyebrow">About Us</span>
+    <h2>Year-Round Yard &amp; Snow Care for Irondequoit</h2>
+    <p class="muted">BIG Landscaping serves Irondequoit and surrounding Rochester neighborhoods with straightforward, dependable outdoor maintenance all year long.</p>
+    <ul class="highlights-list">
+      <li>4.7 ★ Google rating in Irondequoit, NY</li><li>Lawn mowing, mulching, cleanups, and winter snow plowing</li><li>Serving Irondequoit and Greater Rochester properties</li><li>Call (585) 216-5497 for a free seasonal quote</li>
+    </ul>
+    <a class="btn btn-outline" href="about.html">More about BIG Landscaping →</a>
+  </div><div class="story-photo"><img src="img/land-2.webp" alt="Lawn care equipment on a neatly trimmed backyard" width="900" height="675" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<section class="section reviews-dark-band reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Local Reputation</span>
+      <h2>Rated 4.7 ★ across 12 Google reviews</h2>
+      <p class="muted">What Irondequoit regulars highlight most about BIG Landscaping.</p>
+    </div>
+    <div class="reviews-grid">
+      
+    </div>
+  </div>
+</section>
+<section class="section section-alt reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Service Area & Hours</span>
+      <h2>Serving Irondequoit &amp; Greater Rochester, NY</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <div>
+          <p style="font-weight:700;font-size:1.05rem;margin-bottom:4px;">BIG Landscaping</p>
+          <p class="muted" style="margin-bottom:14px;">Irondequoit &amp; Greater Rochester, NY</p>
+          <p style="margin-bottom:18px;"><strong>Phone:</strong> <a href="tel:+15852165497">(585) 216-5497</a></p>
+          <h3 style="font-size:1.05rem;margin-bottom:10px;">Hours</h3>
+          <div class="hours-call">
+    <p><strong>Call for hours</strong></p>
+    <p class="muted">Hours can vary by day and season. Call <a href="tel:+15852165497">(585) 216-5497</a> for current availability.</p>
+  </div>
+        </div>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="tel:+15852165497">Call (585) 216-5497</a>
+          <a class="btn btn-outline" href="contact.html">Request a Free Quote</a>
+        </div>
       </div>
-      <a class="text-link" href="services.html">View all services →</a>
-    </div>
-    <div class="grid-3"><article class="card service-card"><div class="service-head"><h3>Weekly Lawn Mowing</h3></div><p>Even mowing, string trimming, and clean edging for a neat curb appeal.</p></article><article class="card service-card"><div class="service-head"><h3>Mulching &amp; Bed Refresh</h3></div><p>Fresh mulch installation, weeding, and clean garden bed borders.</p></article><article class="card service-card"><div class="service-head"><h3>Spring &amp; Fall Cleanups</h3></div><p>Leaf removal, branch clearing, and seasonal yard preparation.</p></article><article class="card service-card"><div class="service-head"><h3>Shrub &amp; Hedge Trimming</h3></div><p>Neat shaping to keep walkways, beds, and foundations tidy.</p></article><article class="card service-card"><div class="service-head"><h3>Winter Snow Plowing</h3></div><p>Dependable driveway snow clearing through Rochester winters.</p></article><article class="card service-card"><div class="service-head"><h3>Seasonal Property Upkeep</h3></div><p>Flexible one-time or recurring service plans tailored to your yard.</p></article></div>
+      <div class="map-frame">
+    <iframe title="Service area map for BIG Landscaping in Irondequoit &amp; Greater Rochester, NY" src="https://www.google.com/maps?q=Irondequoit%2C%20NY&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
   </div>
-</section>
-<section class="section">
-  <div class="container split-feature">
-    <div class="feature-media">
-      <img src="assets/feature.webp" alt="Lawn care equipment on a neatly trimmed backyard" width="900" height="640" loading="lazy">
     </div>
-    <div class="feature-copy">
-      <p class="eyebrow">About BIG Landscaping</p>
-      <h2>Year-Round Yard &amp; Snow Care for Irondequoit</h2>
-      <p>BIG Landscaping serves Irondequoit and surrounding Rochester neighborhoods with straightforward, dependable outdoor maintenance all year long.</p>
-      <ul class="highlights-list"><li><span class="check" aria-hidden="true">✓</span> 4.7 ★ Google rating in Irondequoit, NY</li><li><span class="check" aria-hidden="true">✓</span> Lawn mowing, mulching, cleanups, and winter snow plowing</li><li><span class="check" aria-hidden="true">✓</span> Serving Irondequoit and Greater Rochester properties</li><li><span class="check" aria-hidden="true">✓</span> Call (585) 216-5497 for a free seasonal quote</li></ul>
-      <a class="btn btn-outline" href="about.html">Learn more about us</a>
-    </div>
-  </div>
-</section>
-<section class="section section-alt">
-  <div class="container rating-banner">
-    <div>
-      <p class="eyebrow">Trusted Locally</p>
-      <h2>4.7 ★ Rating from 12 Google Reviews</h2>
-      <p class="muted">Serving Irondequoit &amp; Greater Rochester, NY.</p>
-    </div>
-    <div><a class="btn btn-primary" href="contact.html">Request a Free Quote</a></div>
-  </div>
-</section>
-<section class="section">
-  <div class="container contact-preview">
-    <div class="card hours-card">
-      <p class="eyebrow">Visit or Call</p>
-      <h2>Hours &amp; Location</h2>
-      <p class="info-row"><strong>Service Area:</strong> Irondequoit &amp; Greater Rochester, NY</p>
-      <p class="info-row"><strong>Phone:</strong> <a href="tel:+15852165497">(585) 216-5497</a></p>
-      <h3>Hours</h3>
-      <div class="hours-call"><p><strong>Call for hours</strong></p><p class="muted">Hours can vary by day and season. Call <a href="tel:+15852165497">(585) 216-5497</a> for current availability.</p></div>
-      <div class="cta-row"><a class="btn btn-primary" href="contact.html">Request a Free Quote</a><a class="btn btn-outline" href="tel:+15852165497">Tap to Call</a></div>
-    </div>
-    <div class="map-frame"><iframe title="Service area map for BIG Landscaping in Irondequoit &amp; Greater Rochester, NY" src="https://www.google.com/maps?q=Irondequoit%2C%20NY&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   </div>
 </section>
   </main>
   <footer class="site-footer">
-    <div class="container footer-grid">
+  <div class="container">
+    <div class="footer-grid">
       <div>
-        <p class="footer-brand">BIG Landscaping</p>
-        <p class="footer-note">Serving Irondequoit &amp; Greater Rochester, NY</p>
-        <p class="footer-note"><a href="tel:+15852165497">(585) 216-5497</a></p>
+        <h3 style="font-size:1.25rem;margin-bottom:8px;">BIG Landscaping</h3>
+        <p style="opacity:0.86;font-size:0.93rem;">Reliable lawn care, mulching, and snow plowing in Irondequoit.</p>
       </div>
       <div>
-        <p class="footer-heading">Pages</p>
+        <h4 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">Pages</h4>
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
@@ -139,15 +204,21 @@
         </ul>
       </div>
       <div>
-        <p class="footer-heading">Hours</p>
-        <p class="footer-note">Call for hours</p>
-        <p class="footer-note">Google Rating: 4.7 ★ (12 reviews)</p>
+        <h4 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+15852165497">(585) 216-5497</a></li>
+          <li>Irondequoit &amp; Greater Rochester, NY</li>
+          <li>Call for hours</li>
+          
+        </ul>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2026 BIG Landscaping. All rights reserved.</p>
+    <div class="footer-bottom">
+      <span>© 2026 BIG Landscaping</span>
+      <span>Mockup proposal by <a href="https://yegorcreative.com/contact.html" target="_blank" rel="noopener">Yegor Creative</a></span>
     </div>
-  </footer>
-  <script src="assets/main.js" defer></script>
+  </div>
+</footer>
+  <script src="main.js" defer></script>
 </body>
 </html>

@@ -71,10 +71,11 @@
   ],
   "reviewThemes": [],
   "photos": {
-    "hero": "auto-1",
+    "hero": "auto-4",
     "secondary": "auto-3",
     "altHero": "Local auto mechanic working on a customer's car",
     "altSecondary": "Technician servicing wheels and brakes"
   },
-  "metaDescription": "Tydings Automotive Services Station at 1968 East Ridge Rd, Irondequoit, NY. 4.8-star local auto repair shop. Call (585) 467-2240."
+  "metaDescription": "Tydings Automotive Services Station at 1968 East Ridge Rd, Irondequoit, NY. 4.8-star local auto repair shop. Call (585) 467-2240.",
+  "theme": "vintage-service-station"
 }
