@@ -1,0 +1,105 @@
+{
+  "slug": "hair-extraordinaire",
+  "name": "Hair Extraordinaire",
+  "logoText": "Hair Extraordinaire",
+  "category": "Hair Salon",
+  "schemaType": "HairSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#E7A47A",
+    "accent": "#E7A47A",
+    "heroBg": "#3A1F17"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "659 Titus Ave, Rochester, NY 14617",
+  "addressParts": {
+    "street": "659 Titus Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14617"
+  },
+  "mapQuery": "659 Titus Ave, Rochester, NY 14617",
+  "phone": "(585) 266-3433",
+  "phoneHref": "tel:+15852663433",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "4.7",
+  "reviewCount": 51,
+  "hoursVerified": false,
+  "servicesHeading": "Hair & Beauty",
+  "servicesIntro": "Call (585) 266-3433 to talk it through.",
+  "bookingLabel": "Request an Appointment",
+  "formHeading": "Book an Appointment",
+  "tagline": "Personal hair care on Titus Avenue for over 30 years.",
+  "heroSubtitle": "Susan Harrington and her stylists have cared for Rochester hair for decades, with consistent color and cuts you can count on.",
+  "services": [
+    {
+      "title": "Haircuts",
+      "desc": "Unhurried cuts for women, men, and kids."
+    },
+    {
+      "title": "Color",
+      "desc": "Rich, consistent color and blonding."
+    },
+    {
+      "title": "Styling",
+      "desc": "Finished looks for everyday and occasions."
+    },
+    {
+      "title": "Makeup",
+      "desc": "Makeup services in the salon."
+    },
+    {
+      "title": "Waxing",
+      "desc": "Smooth waxing treatments."
+    },
+    {
+      "title": "Nails",
+      "desc": "Nail services alongside your hair appointment."
+    }
+  ],
+  "aboutHeading": "Decades on Titus Avenue",
+  "aboutParagraphs": [
+    "Owned by master stylist Susan Harrington, Hair Extraordinaire has served the Rochester area for more than 30 years.",
+    "Each client gets personal attention from experienced stylists who keep up with current styles and techniques."
+  ],
+  "highlights": [
+    "4.7 ★ from 51 Google reviews",
+    "Over 30 years serving Rochester",
+    "Master stylist Susan Harrington",
+    "659 Titus Ave"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Consistent Color",
+      "summary": "Regulars say their color comes out right every visit."
+    },
+    {
+      "title": "Experienced Hands",
+      "summary": "Clients praise the owner's deep experience and the team's coloring skills."
+    },
+    {
+      "title": "Patient Care",
+      "summary": "Parents and clients appreciate stylists who take their time."
+    }
+  ],
+  "photos": {
+    "hero": "hairx-1",
+    "secondary": "hairx-2",
+    "altHero": "Portrait of a woman with styled copper hair",
+    "altSecondary": "Stylist blow-drying long hair with a round brush"
+  },
+  "metaDescription": "Hair Extraordinaire, 659 Titus Ave, Rochester, NY. Haircuts, color and beauty services for 30+ years. Rated 4.7. Call (585) 266-3433.",
+  "theme": "copper-silk-salon",
+  "heroHeadline": "Extraordinary<br><em>every visit.</em>",
+  "heroBadges": [
+    "4.7 ★ · 51 Google reviews",
+    "Rochester, NY"
+  ],
+  "heroStat": [
+    "30+",
+    "years serving Rochester"
+  ]
+}

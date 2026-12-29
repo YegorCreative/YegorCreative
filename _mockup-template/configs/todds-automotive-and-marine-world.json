@@ -1,0 +1,102 @@
+{
+  "slug": "todds-automotive-and-marine-world",
+  "name": "Todd's Automotive And Marine World",
+  "logoText": "Todd's Automotive And Marine World",
+  "category": "Auto & Marine Repair",
+  "schemaType": "AutomotiveBusiness",
+  "preset": "auto-shop",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#0A3A4A",
+    "accent": "#F4C95D",
+    "heroBg": "#062A36"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "1640 Lyell Ave, Rochester, NY 14606",
+  "addressParts": {
+    "street": "1640 Lyell Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14606"
+  },
+  "mapQuery": "1640 Lyell Ave, Rochester, NY 14606",
+  "phone": "(585) 254-4710",
+  "phoneHref": "tel:+15852544710",
+  "socialLink": "https://www.facebook.com/toddsautomarineworld",
+  "socialLabel": "Facebook",
+  "rating": "4.3",
+  "reviewCount": 46,
+  "hoursVerified": false,
+  "servicesHeading": "On Land & On Water",
+  "servicesIntro": "Call (585) 254-4710 to talk it through.",
+  "bookingLabel": "Request a Repair",
+  "formHeading": "Tell Todd About Your Vehicle or Boat",
+  "tagline": "Cars, boats, and motorcycles serviced on Lyell Avenue.",
+  "heroSubtitle": "Todd's Automotive And Marine World handles auto repair, boat and outboard work, fiberglass, and motorcycles under one roof.",
+  "services": [
+    {
+      "title": "Auto Repair",
+      "desc": "Diagnostics and repair for your daily driver."
+    },
+    {
+      "title": "Boat Repair",
+      "desc": "Service and repair to get your boat back on the water."
+    },
+    {
+      "title": "Outboard Motors",
+      "desc": "Motor work, including older engines others pass on."
+    },
+    {
+      "title": "Fiberglass Repair",
+      "desc": "Fiberglass restoration and fixes."
+    },
+    {
+      "title": "Motorcycle Repair",
+      "desc": "Repair service for motorcycles."
+    },
+    {
+      "title": "Marine Supplies",
+      "desc": "Marine supplies in the same shop."
+    }
+  ],
+  "aboutHeading": "One Shop, Two Worlds",
+  "aboutParagraphs": [
+    "Todd's Automotive And Marine World at 1640 Lyell Ave serves drivers, boaters, and riders alike.",
+    "Todd brings deep hands-on knowledge to cars, boats, and older motors that other shops won't take on."
+  ],
+  "highlights": [
+    "Auto, boat, and motorcycle repair",
+    "Fiberglass repair and marine supplies",
+    "Experience with older outboard motors",
+    "1640 Lyell Ave"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Knows His Craft",
+      "summary": "A boat owner was confident in Todd from the first phone call and happy with the finished work."
+    },
+    {
+      "title": "Takes On Tough Jobs",
+      "summary": "One customer found Todd after other shops wouldn't repair an older Mercury motor."
+    },
+    {
+      "title": "Patient & Reliable",
+      "summary": "A driver in a frustrating situation praised Todd's patience and follow-through."
+    }
+  ],
+  "photos": {
+    "hero": "marine-1",
+    "secondary": "marine-2",
+    "altHero": "Motorboats docked at a calm marina",
+    "altSecondary": "Mechanic repairing an engine in a workshop"
+  },
+  "metaDescription": "Todd's Automotive And Marine World, 1640 Lyell Ave, Rochester, NY. Auto, boat, outboard, fiberglass and motorcycle repair. Call (585) 254-4710.",
+  "theme": "open-water-marine",
+  "heroHeadline": "From the road<br><em>to the water.</em>",
+  "heroBadges": [
+    "Auto",
+    "Boat",
+    "Motorcycle"
+  ]
+}

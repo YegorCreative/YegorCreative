@@ -1,0 +1,134 @@
+{
+  "slug": "whittiers-landscape",
+  "name": "Whittier's Landscape",
+  "logoText": "Whittier's Landscape",
+  "category": "Landscape Design",
+  "schemaType": "HomeAndConstructionBusiness",
+  "preset": "home-contractor",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#3D4A26",
+    "accent": "#B9A6E0",
+    "heroBg": "#F6F5EE"
+  },
+  "area": "Gates",
+  "isResidential": true,
+  "address": null,
+  "serviceArea": "Gates & Greater Rochester, NY",
+  "mapQuery": "Gates, NY",
+  "phone": "(585) 594-1866",
+  "phoneHref": "tel:+15855941866",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "4.9",
+  "reviewCount": 21,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Fri 8–5, Sat 8–2",
+  "hoursSummary": "Mon–Fri 8:00 AM – 5:00 PM · Sat 8:00 AM – 2:00 PM · Closed Sun",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "8:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "8:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "8:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "8:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "8:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "8:00 AM – 2:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Fr 08:00-17:00",
+    "Sa 08:00-14:00"
+  ],
+  "servicesHeading": "Landscaping & Stonework",
+  "servicesIntro": "Call (585) 594-1866 to talk it through.",
+  "bookingLabel": "Request a Quote",
+  "formHeading": "Tell Us About Your Yard",
+  "locationNote": "Serving the Rochester area",
+  "tagline": "Family-run landscaping and hardscaping around Rochester.",
+  "heroSubtitle": "Overgrown beds brought back to life, paver patios and walkways laid with care, by a family crew that knows Rochester yards.",
+  "services": [
+    {
+      "title": "Landscape Design & Installation",
+      "desc": "Plantings and layouts shaped around your home."
+    },
+    {
+      "title": "Paver Patios",
+      "desc": "Stone patios installed with a careful eye."
+    },
+    {
+      "title": "Walkways",
+      "desc": "Paved paths that tie the yard together."
+    },
+    {
+      "title": "Retaining Walls",
+      "desc": "Walls that hold back soil and add structure."
+    },
+    {
+      "title": "Garden Restoration",
+      "desc": "Overgrown gardens cleaned up and renewed."
+    },
+    {
+      "title": "Mulch, Stone & Soil",
+      "desc": "Dirt, mulch, stone, and sand for pick-up or delivery."
+    }
+  ],
+  "aboutHeading": "A Family Crew for Your Yard",
+  "aboutParagraphs": [
+    "Whittier's Landscape is a family-owned business serving Rochester and the surrounding area.",
+    "From a small paver pad to a full garden revival, the crew shows up on time and works until the job looks right."
+  ],
+  "highlights": [
+    "4.9 ★ from 21 Google reviews",
+    "Family-owned and operated",
+    "Paver patios, walkways, and walls",
+    "Materials for pick-up or delivery"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Revived Gardens",
+      "summary": "A customer watched a badly overgrown garden become beautiful again."
+    },
+    {
+      "title": "Skilled Paver Work",
+      "summary": "Homeowners praise the crew's paver and stone work."
+    },
+    {
+      "title": "On Time & Diligent",
+      "summary": "Repeat customers describe a professional, punctual crew."
+    }
+  ],
+  "photos": {
+    "hero": "garden-1",
+    "secondary": "garden-2",
+    "altHero": "Lush garden with trimmed hedges and a stone path",
+    "altSecondary": "Brick pavers laid in a herringbone pattern"
+  },
+  "metaDescription": "Whittier's Landscape, serving Gates and Greater Rochester, NY. Landscape design, paver patios, walkways and garden restoration. Call (585) 594-1866.",
+  "theme": "garden-path-botanical",
+  "heroHeadline": "Gardens you'll<br><em>wander through.</em>",
+  "heroBadges": [
+    "Family-Owned",
+    "Hardscaping",
+    "Gardens"
+  ]
+}

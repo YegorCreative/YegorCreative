@@ -259,6 +259,8 @@ function renderHero(cfg, theme) {
   const topServices = (cfg.services || []).slice(0, 4);
   const icon = renderMotifIcon(theme.motif);
 
+  if (theme.renderHero) return theme.renderHero(cfg, { heroImg, secImg, loc, hoursLine, ratingText, headline, badges, topServices, primaryCta, renderMarquee });
+
   switch (theme.heroLayout) {
     /* 1. LEON'S QUALITY CUTS — Razor & Rogue floating dark editorial panel over blurred warm backdrop */
     case "razor-panel":

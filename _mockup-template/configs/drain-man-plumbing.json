@@ -1,0 +1,131 @@
+{
+  "slug": "drain-man-plumbing",
+  "name": "Drain Man Plumbing, Inc",
+  "logoText": "Drain Man Plumbing, Inc",
+  "category": "Plumber",
+  "schemaType": "Plumber",
+  "preset": "home-contractor",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#0B5FAE",
+    "accent": "#13B5CB",
+    "heroBg": "#0B2540"
+  },
+  "area": "Rochester",
+  "isResidential": true,
+  "address": null,
+  "serviceArea": "Rochester & Monroe County, NY",
+  "mapQuery": "undefined, NY",
+  "phone": "(585) 704-7051",
+  "phoneHref": "tel:+15857047051",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "5.0",
+  "reviewCount": 682,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Fri 8 AM – 4:30 PM",
+  "hoursSummary": "Mon–Fri 8:00 AM – 4:30 PM · Closed Sat & Sun",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "8:00 AM – 4:30 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "8:00 AM – 4:30 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "8:00 AM – 4:30 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "8:00 AM – 4:30 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "8:00 AM – 4:30 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "Closed"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Fr 08:00-16:30"
+  ],
+  "servicesHeading": "Plumbing Services",
+  "servicesIntro": "Call (585) 704-7051 to talk it through.",
+  "bookingLabel": "Request Service",
+  "formHeading": "Request a Plumber",
+  "tagline": "Honest, full-service plumbing for Rochester homes.",
+  "heroSubtitle": "Elliot and Chris find the cause, explain your options, and let you decide. Call or text (585) 704-7051.",
+  "services": [
+    {
+      "title": "Drain Cleaning",
+      "desc": "Clearing clogs and roots, with camera locating."
+    },
+    {
+      "title": "Water Heaters",
+      "desc": "Tank, tankless, and hybrid water heater replacement."
+    },
+    {
+      "title": "Sump Pumps",
+      "desc": "Sump pumps and backup sump systems."
+    },
+    {
+      "title": "Faucets & Fixtures",
+      "desc": "Faucets, toilets, sinks, and showers."
+    },
+    {
+      "title": "Gas & Water Lines",
+      "desc": "Gas line and water line installation and repair."
+    },
+    {
+      "title": "Backflow Prevention",
+      "desc": "Installation, testing, and certification."
+    }
+  ],
+  "aboutHeading": "Clear Options, Quality Work",
+  "aboutParagraphs": [
+    "Drain Man Plumbing is owned and operated by Elliot Voleshen, working alongside Chris Ballou.",
+    "The team diagnoses the root cause, explains what's wrong, and reviews options and costs without sales pressure. Their vans arrive fully stocked, and they clean up when the job is done."
+  ],
+  "highlights": [
+    "5.0 ★ from 682 Google reviews",
+    "Fully stocked service vans",
+    "No-pressure repair options",
+    "Call or text (585) 704-7051"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Prompt Help",
+      "summary": "Homeowners recall quick responses when something went wrong."
+    },
+    {
+      "title": "No-Pressure Options",
+      "summary": "Customers appreciate having choices explained without any pushiness."
+    },
+    {
+      "title": "Spotless Finish",
+      "summary": "Reviewers mention work areas left clean after the job."
+    }
+  ],
+  "photos": {
+    "hero": "plumb-1",
+    "secondary": "plumb-2",
+    "altHero": "Chrome kitchen faucet with running water",
+    "altSecondary": "Plumber tightening pipe fittings"
+  },
+  "metaDescription": "Drain Man Plumbing, Inc, Rochester, NY. Drain cleaning, water heaters, sump pumps and repairs. 5.0 stars from 682 reviews. Call or text (585) 704-7051.",
+  "theme": "flowline-plumbing",
+  "heroHeadline": "Plumbing fixed.<br><em>No pressure.</em>",
+  "heroBadges": [
+    "5.0 ★ · 682 Google reviews",
+    "Rochester, NY"
+  ]
+}

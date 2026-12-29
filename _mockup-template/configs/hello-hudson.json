@@ -1,0 +1,104 @@
+{
+  "slug": "hello-hudson",
+  "name": "Hello Hudson",
+  "logoText": "Hello Hudson",
+  "category": "Grocery Store",
+  "schemaType": "GroceryStore",
+  "preset": "food-bakery",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#1F7A3A",
+    "accent": "#D02A68",
+    "heroBg": "#FFD84D"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "519 Hudson Ave, Rochester, NY 14605",
+  "addressParts": {
+    "street": "519 Hudson Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14605"
+  },
+  "mapQuery": "519 Hudson Ave, Rochester, NY 14605",
+  "phone": "(585) 325-2210",
+  "phoneHref": "tel:+15853252210",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "4.3",
+  "reviewCount": 93,
+  "hoursVerified": false,
+  "servicesNavLabel": "In Store",
+  "servicesHeading": "What's on the Shelves",
+  "servicesIntro": "Don't see your favorite? Ask and we'll see about ordering it.",
+  "bookingLabel": "Ask About an Item",
+  "formHeading": "Looking for Something?",
+  "tagline": "Your friendly corner store on Hudson Avenue.",
+  "heroSubtitle": "Cold drinks, everyday essentials, and a friendly face at the counter, right on Hudson Ave.",
+  "services": [
+    {
+      "title": "Everyday Groceries",
+      "desc": "Pantry staples and household basics."
+    },
+    {
+      "title": "Cold Drinks",
+      "desc": "A stocked cooler of chilled beverages."
+    },
+    {
+      "title": "Snacks",
+      "desc": "Quick bites for the road."
+    },
+    {
+      "title": "Hair Supplies",
+      "desc": "Hair care items you might not expect."
+    },
+    {
+      "title": "Lottery",
+      "desc": "Lottery at the counter."
+    },
+    {
+      "title": "ATM",
+      "desc": "An in-store ATM."
+    }
+  ],
+  "aboutHeading": "A Hudson Avenue Fixture",
+  "aboutParagraphs": [
+    "Hello Hudson is a neighborhood grocery at 519 Hudson Ave, where some customers have been shopping since their teens.",
+    "If the store doesn't carry something you like, just ask. Regulars say they'll often order it in."
+  ],
+  "highlights": [
+    "4.3 ★ from 93 Google reviews",
+    "Special orders for items you like",
+    "Lottery and an ATM inside",
+    "519 Hudson Ave"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Fair Prices",
+      "summary": "One shopper says prices are lower than most nearby stores."
+    },
+    {
+      "title": "Clean & Organized",
+      "summary": "Customers notice tidy shelves and a well-kept store."
+    },
+    {
+      "title": "They'll Order It",
+      "summary": "A regular appreciates that the store brings in items customers ask for."
+    }
+  ],
+  "photos": {
+    "hero": "hello-1",
+    "secondary": "hello-2",
+    "altHero": "Shopper browsing stocked shelves in a small convenience store",
+    "altSecondary": "Cold bottled drinks in a glass-door cooler"
+  },
+  "metaDescription": "Hello Hudson grocery store, 519 Hudson Ave, Rochester, NY. Groceries, cold drinks, snacks, lottery and ATM. Call (585) 325-2210.",
+  "theme": "awning-corner-market",
+  "heroHeadline": "Hello, <em>neighbor!</em>",
+  "heroBadges": [
+    "Cold Drinks",
+    "Snacks",
+    "Lottery",
+    "ATM"
+  ]
+}

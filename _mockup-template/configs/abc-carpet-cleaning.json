@@ -1,0 +1,89 @@
+{
+  "slug": "abc-carpet-cleaning",
+  "name": "ABC Carpet Cleaning",
+  "logoText": "ABC Carpet Cleaning",
+  "category": "Carpet Cleaning",
+  "schemaType": "HomeAndConstructionBusiness",
+  "preset": "home-contractor",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#3E5FA8",
+    "accent": "#3E5FA8",
+    "heroBg": "#FBF7F1"
+  },
+  "area": "Gates",
+  "isResidential": true,
+  "address": null,
+  "serviceArea": "Gates & Greater Rochester, NY",
+  "mapQuery": "Gates, NY",
+  "phone": "(585) 527-9825",
+  "phoneHref": "tel:+15855279825",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "5.0",
+  "reviewCount": 20,
+  "hoursVerified": false,
+  "servicesHeading": "Cleaning Services",
+  "servicesIntro": "Call (585) 527-9825 to talk it through.",
+  "bookingLabel": "Request a Quote",
+  "formHeading": "Request a Cleaning Quote",
+  "tagline": "Thorough carpet and upholstery cleaning around Rochester.",
+  "heroSubtitle": "A perfect 5.0 on Google for on-time visits, clear quotes, and carpets that look and smell fresh again.",
+  "services": [
+    {
+      "title": "Carpet Cleaning",
+      "desc": "Deep cleaning for wall-to-wall carpet."
+    },
+    {
+      "title": "Upholstery Cleaning",
+      "desc": "Freshen up sofas and chairs."
+    },
+    {
+      "title": "Apartment Cleaning",
+      "desc": "Efficient cleaning for apartments and rentals."
+    },
+    {
+      "title": "Area & Inlaid Carpet",
+      "desc": "Careful treatment for rugs and long-loved carpet."
+    }
+  ],
+  "aboutHeading": "Cleaning Done Properly",
+  "aboutParagraphs": [
+    "ABC Carpet Cleaning serves homes and apartments around Rochester.",
+    "You'll hear the price and how long the job should take before work begins, and the crew arrives when promised."
+  ],
+  "highlights": [
+    "5.0 ★ from 20 Google reviews",
+    "Price discussed before work starts",
+    "Homes and apartments",
+    "Carpet and upholstery"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Looks & Smells Fresh",
+      "summary": "A loyal customer credits ABC with keeping decades-old carpet looking great."
+    },
+    {
+      "title": "On Time & Courteous",
+      "summary": "An apartment client found the crew punctual, professional, and thorough."
+    },
+    {
+      "title": "Upfront Pricing",
+      "summary": "Customers like knowing the cost and timing before the job begins."
+    }
+  ],
+  "photos": {
+    "hero": "carp-1",
+    "secondary": "carp-2",
+    "altHero": "Sunlit living room with sofas on a rug",
+    "altSecondary": "Carpet being cleaned with a vacuum"
+  },
+  "metaDescription": "ABC Carpet Cleaning serving Gates and Greater Rochester, NY. Carpet and upholstery cleaning rated 5.0. Call (585) 527-9825.",
+  "theme": "linen-abc-blocks",
+  "heroHeadline": "Fresh floors.<br><em>Happy homes.</em>",
+  "heroBadges": [
+    "Carpets",
+    "Upholstery",
+    "Apartments"
+  ]
+}

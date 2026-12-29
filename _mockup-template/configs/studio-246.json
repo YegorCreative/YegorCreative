@@ -1,0 +1,139 @@
+{
+  "slug": "studio-246",
+  "name": "Studio 246",
+  "logoText": "Studio 246",
+  "category": "Hair Salon",
+  "schemaType": "HairSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#A4442A",
+    "accent": "#4F5B2E",
+    "heroBg": "#F3E1D2"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "246 Spencerport Rd, Rochester, NY 14606",
+  "addressParts": {
+    "street": "246 Spencerport Rd",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14606"
+  },
+  "mapQuery": "246 Spencerport Rd, Rochester, NY 14606",
+  "phone": "(585) 413-3919",
+  "phoneHref": "tel:+15854133919",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "4.9",
+  "reviewCount": 76,
+  "hoursVerified": true,
+  "hoursShort": "Tue–Sat · see hours",
+  "hoursSummary": "Tue–Thu 9 AM–8 PM · Fri 9 AM–7 PM · Sat 8 AM–4 PM",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "Closed"
+    },
+    {
+      "day": "Tuesday",
+      "time": "9:00 AM – 8:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "9:00 AM – 8:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "9:00 AM – 8:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "9:00 AM – 7:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "8:00 AM – 4:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Tu-Th 09:00-20:00",
+    "Fr 09:00-19:00",
+    "Sa 08:00-16:00"
+  ],
+  "servicesNavLabel": "Salon",
+  "servicesHeading": "Salon Menu",
+  "servicesIntro": "Call (585) 413-3919 to talk it through.",
+  "bookingLabel": "Request an Appointment",
+  "formHeading": "Book Your Visit",
+  "tagline": "An upbeat family-friendly salon on Spencerport Road.",
+  "heroSubtitle": "Cuts, color, and styling for the whole family, from a first haircut to a fresh set of highlights.",
+  "services": [
+    {
+      "title": "Haircuts",
+      "desc": "Cuts tailored to your texture, curls included."
+    },
+    {
+      "title": "Color & Highlights",
+      "desc": "Color, highlights, and lowlights."
+    },
+    {
+      "title": "Styling",
+      "desc": "Blowouts and finishing styles."
+    },
+    {
+      "title": "Kids' Cuts",
+      "desc": "Patient stylists for little ones."
+    },
+    {
+      "title": "Waxing",
+      "desc": "Brow and facial waxing."
+    },
+    {
+      "title": "Nail Treatments",
+      "desc": "Nail care at the same studio."
+    }
+  ],
+  "aboutHeading": "Upbeat, Friendly, Family-Ready",
+  "aboutParagraphs": [
+    "Studio 246 is an upscale salon and spa at 246 Spencerport Rd that welcomes the whole family.",
+    "The stylists offer honest advice and keep an upscale experience at a friendly price."
+  ],
+  "highlights": [
+    "4.9 ★ from 76 Google reviews",
+    "Whole-family salon",
+    "Evening hours Tuesday through Thursday",
+    "246 Spencerport Rd"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Great Advice",
+      "summary": "A longtime client values the practical guidance on what to try with her hair."
+    },
+    {
+      "title": "Clean & Beautiful",
+      "summary": "Customers remark that the salon is spotless and lovely."
+    },
+    {
+      "title": "Family Friendly",
+      "summary": "Families bring kids and grandparents alike and leave smiling."
+    }
+  ],
+  "photos": {
+    "hero": "s246-1",
+    "secondary": "s246-2",
+    "altHero": "Portrait of a woman with curly auburn hair",
+    "altSecondary": "Stylist chatting with a client in a bright salon"
+  },
+  "metaDescription": "Studio 246 hair salon, 246 Spencerport Rd, Rochester, NY. Cuts, color and styling for the whole family. Rated 4.9. Call (585) 413-3919.",
+  "theme": "terracotta-twentyfour-six",
+  "heroHeadline": "Your hair,<br><em>your way.</em>",
+  "heroBadges": [
+    "4.9 ★ · 76 Google reviews",
+    "Rochester, NY"
+  ]
+}

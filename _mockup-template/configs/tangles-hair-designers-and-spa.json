@@ -1,0 +1,103 @@
+{
+  "slug": "tangles-hair-designers-and-spa",
+  "name": "Tangles Hair Designers & Spa",
+  "logoText": "Tangles Hair Designers & Spa",
+  "category": "Hair Salon & Spa",
+  "schemaType": "BeautySalon",
+  "preset": "grooming-barber",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#3F5E52",
+    "accent": "#F2C9C0",
+    "heroBg": "#DCE6DD"
+  },
+  "area": "Irondequoit",
+  "isResidential": false,
+  "address": "2963 Culver Rd, Irondequoit, NY 14622",
+  "addressParts": {
+    "street": "2963 Culver Rd",
+    "city": "Irondequoit",
+    "state": "NY",
+    "zip": "14622"
+  },
+  "mapQuery": "2963 Culver Rd, Irondequoit, NY 14622",
+  "phone": "(585) 467-1000",
+  "phoneHref": "tel:+15854671000",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "4.6",
+  "reviewCount": 120,
+  "hoursVerified": false,
+  "servicesNavLabel": "Menu",
+  "servicesHeading": "Salon & Spa Menu",
+  "servicesIntro": "Call (585) 467-1000 to talk it through.",
+  "bookingLabel": "Request an Appointment",
+  "formHeading": "Reserve Your Time",
+  "tagline": "Hair, nails, and beauty in a relaxed Irondequoit salon.",
+  "heroSubtitle": "Stylists and nail techs under one roof on Culver Road, in a clean, calm salon.",
+  "services": [
+    {
+      "title": "Haircuts & Styling",
+      "desc": "Cuts and styling from experienced designers."
+    },
+    {
+      "title": "Hair Color",
+      "desc": "Color refreshes and full transformations."
+    },
+    {
+      "title": "Nails",
+      "desc": "Shaping, polish, and nail care."
+    },
+    {
+      "title": "Makeup",
+      "desc": "Makeup for occasions or a polished everyday look."
+    },
+    {
+      "title": "Waxing",
+      "desc": "Waxing services."
+    },
+    {
+      "title": "Skin & Spa",
+      "desc": "Facials and other spa treatments."
+    }
+  ],
+  "aboutHeading": "A Calm Place on Culver Road",
+  "aboutParagraphs": [
+    "Tangles Hair Designers & Spa brings hair, nails, and beauty services together at 2963 Culver Rd in Irondequoit.",
+    "The salon pairs an experienced team with a relaxed atmosphere that keeps clients returning."
+  ],
+  "highlights": [
+    "4.6 ★ from 120 Google reviews",
+    "Hair, nails, and spa in one place",
+    "Relaxed, clean salon",
+    "2963 Culver Rd, Irondequoit"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Careful Nail Work",
+      "summary": "A client was fit in at the last minute and happy with meticulous nail shaping."
+    },
+    {
+      "title": "Beautiful & Clean",
+      "summary": "Visitors describe a lovely, tidy salon and friendly staff."
+    },
+    {
+      "title": "Stylists They Trust",
+      "summary": "Repeat clients come back to the same designers for consistent results."
+    }
+  ],
+  "photos": {
+    "hero": "tangl-1",
+    "secondary": "tangl-2",
+    "altHero": "Warm wood-toned beauty salon with styling chairs",
+    "altSecondary": "Client relaxing during a hair wash at the salon"
+  },
+  "metaDescription": "Tangles Hair Designers & Spa, 2963 Culver Rd, Irondequoit, NY. Hair, nails and spa services. Rated 4.6. Call (585) 467-1000.",
+  "theme": "eucalyptus-spa-house",
+  "heroHeadline": "Come in.<br><em>Unwind.</em>",
+  "heroBadges": [
+    "4.6 ★ · 120 Google reviews",
+    "Irondequoit, NY"
+  ],
+  "heroKicker": "Hair · Nails · Spa"
+}

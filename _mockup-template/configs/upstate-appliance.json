@@ -1,0 +1,94 @@
+{
+  "slug": "upstate-appliance",
+  "name": "Upstate Appliance LLC",
+  "logoText": "Upstate Appliance LLC",
+  "category": "Appliance Repair",
+  "schemaType": "HomeAndConstructionBusiness",
+  "preset": "home-contractor",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#12312B",
+    "accent": "#C8102E",
+    "heroBg": "#B8E6D8"
+  },
+  "area": "Rochester",
+  "isResidential": true,
+  "address": null,
+  "serviceArea": "Rochester & Surrounding Areas, NY",
+  "mapQuery": "undefined, NY",
+  "phone": "(585) 880-1823",
+  "phoneHref": "tel:+15858801823",
+  "socialLink": "https://www.facebook.com/share/1BF7Xwyvnn/",
+  "socialLabel": "Facebook",
+  "rating": "4.2",
+  "reviewCount": 127,
+  "hoursVerified": false,
+  "servicesHeading": "Appliance Services",
+  "servicesIntro": "Call (585) 880-1823 to talk it through.",
+  "bookingLabel": "Book Online",
+  "formHeading": "Tell Us What's Broken",
+  "bookingUrl": "https://book.housecallpro.com/book/Upstate-Appliance/60eba00747fd40519557d5151bfbe39d?v2=true",
+  "tagline": "Family-run appliance repair in Rochester.",
+  "heroSubtitle": "Refrigerators, ovens, stoves, and dryers repaired by a family-run team, with a 1-year warranty on repairs and flexible scheduling.",
+  "services": [
+    {
+      "title": "Refrigerator Repair",
+      "desc": "Diagnosis and repair when your fridge stops cooling."
+    },
+    {
+      "title": "Oven & Stove Repair",
+      "desc": "Help with burners, igniters, and ovens that won't heat."
+    },
+    {
+      "title": "Dryer Repair",
+      "desc": "Fixes for dryers that won't start or dry."
+    },
+    {
+      "title": "Appliance Inspection",
+      "desc": "A full evaluation with clear recommendations."
+    },
+    {
+      "title": "Installation & Upgrades",
+      "desc": "Professional installation when it's time to replace."
+    }
+  ],
+  "aboutHeading": "A Family-Run Repair Company",
+  "aboutParagraphs": [
+    "Upstate Appliance is a family-run business that aims to make appliance repair easy and stress-free.",
+    "Expect a 30-minute call-ahead before arrival, tight appointment windows, and same-day service when it's available. Repairs come with a 1-year warranty."
+  ],
+  "highlights": [
+    "1-year warranty on repairs",
+    "30-minute call-ahead",
+    "Same-day service when available",
+    "Book online anytime"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Responsive & Knowledgeable",
+      "summary": "A refrigerator customer found the technician responsive and well informed."
+    },
+    {
+      "title": "Oven Back in Shape",
+      "summary": "Customers were pleased when their oven problem was taken care of."
+    },
+    {
+      "title": "Fast, As Quoted",
+      "summary": "One reviewer said the crew arrived early, finished quickly, and charged the price quoted by phone."
+    }
+  ],
+  "photos": {
+    "hero": "appl-1",
+    "secondary": "appl-2",
+    "altHero": "Bright modern kitchen with stainless steel appliances",
+    "altSecondary": "Washer and dryer in a clean laundry room"
+  },
+  "metaDescription": "Upstate Appliance LLC: family-run appliance repair in Rochester, NY. Refrigerators, ovens, stoves and dryers. 1-year repair warranty. Call (585) 880-1823.",
+  "theme": "mint-control-panel",
+  "heroHeadline": "Back up<br>and <em>running.</em>",
+  "heroBadges": [
+    "Family-Run",
+    "1-year repair warranty",
+    "30-min call-ahead"
+  ]
+}

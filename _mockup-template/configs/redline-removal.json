@@ -1,0 +1,99 @@
+{
+  "slug": "redline-removal",
+  "name": "Redline Removal LLC",
+  "logoText": "Redline Removal LLC",
+  "category": "Junk Removal",
+  "schemaType": "HomeAndConstructionBusiness",
+  "preset": "home-contractor",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#1A1A1A",
+    "accent": "#D7261E",
+    "heroBg": "#F5F3EF"
+  },
+  "area": "Rochester",
+  "isResidential": true,
+  "address": null,
+  "serviceArea": "Rochester & Monroe County, NY",
+  "mapQuery": "undefined, NY",
+  "phone": "(585) 737-0711",
+  "phoneHref": "tel:+15857370711",
+  "socialLink": "https://www.facebook.com/Redlineremovalllc/",
+  "socialLabel": "Facebook",
+  "rating": "5.0",
+  "reviewCount": 90,
+  "hoursVerified": false,
+  "servicesHeading": "How We Help",
+  "servicesIntro": "Call (585) 737-0711 to talk it through.",
+  "bookingLabel": "Get a Quote",
+  "formHeading": "Request a Removal Quote",
+  "locationNote": "Serving all of Monroe County",
+  "tagline": "Junk removal run by off-duty firefighters.",
+  "heroSubtitle": "From a single item to a full-house cleanout, Redline Removal handles the heavy lifting so you get your space back.",
+  "services": [
+    {
+      "title": "Junk Removal",
+      "desc": "Single items or full loads hauled away."
+    },
+    {
+      "title": "Full-House Cleanouts",
+      "desc": "Complete cleanouts of homes, garages, and basements."
+    },
+    {
+      "title": "Downsizing & Estate Removal",
+      "desc": "Respectful help for seniors and families."
+    },
+    {
+      "title": "Demolition",
+      "desc": "Demolition services and debris removal."
+    },
+    {
+      "title": "Dump Trailer Rentals",
+      "desc": "Rent a dump trailer for your own project."
+    },
+    {
+      "title": "Excavation",
+      "desc": "Ask about excavation work."
+    }
+  ],
+  "aboutHeading": "Run by Off-Duty Firefighters",
+  "aboutParagraphs": [
+    "Redline Removal is owned and operated by off-duty firefighters who set out to offer affordable, eco-friendly cleanouts.",
+    "They take special care with seniors and families, working directly with out-of-town relatives so nobody has to manage the process alone."
+  ],
+  "highlights": [
+    "5.0 ★ from 90 Google reviews",
+    "Owned and operated by off-duty firefighters",
+    "Senior and estate cleanouts",
+    "Serving Monroe County"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Efficient Crew",
+      "summary": "Customers are impressed by how quickly large cleanouts get done."
+    },
+    {
+      "title": "Stress-Free",
+      "summary": "One homeowner had everything removed the same day without hassle."
+    },
+    {
+      "title": "Clear Communication",
+      "summary": "Reviewers highlight easy communication and a clean finish."
+    }
+  ],
+  "photos": {
+    "hero": "junk-1",
+    "secondary": "junk-2",
+    "altHero": "Workers carrying a green sofa",
+    "altSecondary": "Cardboard boxes packed for a cleanout"
+  },
+  "metaDescription": "Redline Removal LLC, Rochester, NY. Firefighter-owned junk removal, cleanouts, demolition and dump trailer rentals. 5.0 stars. Call (585) 737-0711.",
+  "theme": "rescue-crew-red",
+  "heroHeadline": "Clear the clutter.<br><em>Rescue the space.</em>",
+  "heroBadges": [
+    "Firefighter-Owned",
+    "Eco-Friendly",
+    "Monroe County"
+  ],
+  "heroKicker": "Owned by off-duty firefighters"
+}

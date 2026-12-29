@@ -1,0 +1,97 @@
+{
+  "slug": "franks-auto-service",
+  "name": "Frank's Auto Service",
+  "logoText": "Frank's Auto Service",
+  "category": "Auto Repair",
+  "schemaType": "AutoRepair",
+  "preset": "auto-shop",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#24456B",
+    "accent": "#C98A4B",
+    "heroBg": "#24456B"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "997 Carter St, Rochester, NY 14621",
+  "addressParts": {
+    "street": "997 Carter St",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14621"
+  },
+  "mapQuery": "997 Carter St, Rochester, NY 14621",
+  "phone": "(585) 270-5162",
+  "phoneHref": "tel:+15852705162",
+  "socialLink": "https://www.facebook.com/FranksAutoSvc/",
+  "socialLabel": "Facebook",
+  "rating": "4.9",
+  "reviewCount": 61,
+  "hoursVerified": false,
+  "servicesHeading": "In the Bays",
+  "servicesIntro": "Call (585) 270-5162 to talk it through.",
+  "bookingLabel": "Schedule Service",
+  "formHeading": "Request Service",
+  "tagline": "Honest car and truck repair on Carter Street.",
+  "heroSubtitle": "Frank and Scott have earned years of loyal customers with practical advice, fair prices, and dependable repairs.",
+  "services": [
+    {
+      "title": "Brake Service",
+      "desc": "Brake inspections and repairs at a sensible price."
+    },
+    {
+      "title": "Check Engine Diagnostics",
+      "desc": "Find out what that light means before you spend money."
+    },
+    {
+      "title": "Battery & Alternator",
+      "desc": "Sorting out no-starts and charging problems."
+    },
+    {
+      "title": "Oil Changes & Maintenance",
+      "desc": "Routine care that keeps your vehicle on the road."
+    },
+    {
+      "title": "Car & Truck Repair",
+      "desc": "Dependable repair work for cars and trucks."
+    }
+  ],
+  "aboutHeading": "Carter Street's Straight Shooters",
+  "aboutParagraphs": [
+    "Frank's Auto Service is a Carter Street shop where customers have been coming back for years.",
+    "Frank and Scott keep it plain: what your vehicle needs, what it doesn't, and what it will cost."
+  ],
+  "highlights": [
+    "4.9 ★ from 61 Google reviews",
+    "Cars and trucks welcome",
+    "Practical, honest advice",
+    "997 Carter St, Rochester"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Honest Advice",
+      "summary": "Customers value a team that won't let them spend money on repairs that aren't worth it."
+    },
+    {
+      "title": "Years of Trust",
+      "summary": "Longtime customers say they come back year after year for fair prices and honest answers."
+    },
+    {
+      "title": "Friendly Help",
+      "summary": "Even small favors, like a rusted license-plate screw, get a warm response."
+    }
+  ],
+  "photos": {
+    "hero": "frank-1",
+    "secondary": "frank-2",
+    "altHero": "Mechanic working in a garage workshop",
+    "altSecondary": "Car raised on a lift in a repair shop"
+  },
+  "metaDescription": "Frank's Auto Service, 997 Carter St, Rochester, NY. Honest car and truck repair rated 4.9 on Google. Call (585) 270-5162.",
+  "theme": "denim-work-order",
+  "heroHeadline": "Straight answers.<br><em>Solid work.</em>",
+  "heroBadges": [
+    "4.9 ★ · 61 Google reviews",
+    "Rochester, NY"
+  ]
+}

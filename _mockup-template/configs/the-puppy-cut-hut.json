@@ -1,0 +1,95 @@
+{
+  "slug": "the-puppy-cut-hut",
+  "name": "The Puppy Cut Hut",
+  "logoText": "The Puppy Cut Hut",
+  "category": "Dog Grooming",
+  "schemaType": "LocalBusiness",
+  "preset": "pet-care",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#1C5D99",
+    "accent": "#FF8A5B",
+    "heroBg": "#BFE3FA"
+  },
+  "area": "Henrietta",
+  "isResidential": true,
+  "address": null,
+  "serviceArea": "Henrietta & Greater Rochester, NY",
+  "mapQuery": "Henrietta, NY",
+  "phone": "(585) 755-7952",
+  "phoneHref": "tel:+15857557952",
+  "socialLink": "https://www.facebook.com/ThePuppyCutHut",
+  "socialLabel": "Facebook",
+  "rating": "4.9",
+  "reviewCount": 40,
+  "hoursVerified": false,
+  "servicesNavLabel": "Grooming",
+  "servicesHeading": "Grooming Menu",
+  "servicesIntro": "Call (585) 755-7952 to talk it through.",
+  "bookingLabel": "Book a Groom",
+  "formHeading": "Request a Grooming Appointment",
+  "locationNote": "By appointment; location details shared when you book",
+  "tagline": "One-on-one dog grooming with a certified groomer in Henrietta.",
+  "heroSubtitle": "Jennifer is a certified groomer and former Seneca Park Zoo keeper. Every dog gets her full care, from the first wash to the final trim.",
+  "services": [
+    {
+      "title": "Puppy Cuts",
+      "desc": "The short, soft, easy-to-keep trim that gave the hut its name."
+    },
+    {
+      "title": "Full Groom",
+      "desc": "A complete haircut shaped to your dog's breed and coat."
+    },
+    {
+      "title": "Bath & Brush",
+      "desc": "A fresh wash and thorough brush-out."
+    },
+    {
+      "title": "Nail Trims",
+      "desc": "Quick nail care on its own or with a groom."
+    },
+    {
+      "title": "Small-Breed Grooming",
+      "desc": "Gentle handling for little dogs like Yorkies, Shih Tzus, and Morkies."
+    }
+  ],
+  "aboutHeading": "Meet Jennifer",
+  "aboutParagraphs": [
+    "Jennifer has been grooming dogs since 2010, after 450 hours of training at the Rochester Institute of Grooming. She opened The Puppy Cut Hut in 2013 and moved it to Henrietta in 2021.",
+    "Before that, she spent 14 years as a zookeeper at the Seneca Park Zoo. Animals have always been her life."
+  ],
+  "highlights": [
+    "Certified dog groomer",
+    "Grooming since 2010",
+    "Former Seneca Park Zoo zookeeper",
+    "4.9 ★ from 40 Google reviews"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Head-Turning Results",
+      "summary": "Owners say their dogs come home looking so good that people ask where they were groomed."
+    },
+    {
+      "title": "Caring Hands",
+      "summary": "Reviewers feel their pups are handled with real care."
+    },
+    {
+      "title": "Reasonable Prices",
+      "summary": "Several customers call out fair pricing for the quality of the work."
+    }
+  ],
+  "photos": {
+    "hero": "puppy-1",
+    "secondary": "puppy-2",
+    "altHero": "Groomer brushing a small terrier on a grooming table",
+    "altSecondary": "Fluffy Pomeranian looking at the camera"
+  },
+  "metaDescription": "The Puppy Cut Hut in Henrietta, NY. Dog grooming by certified groomer Jennifer. 4.9 stars on Google. Call (585) 755-7952 to book.",
+  "theme": "storybook-puppy-cottage",
+  "heroHeadline": "Happy pups.<br><em>Handsome cuts.</em>",
+  "heroBadges": [
+    "Certified Groomer",
+    "Since 2013",
+    "Henrietta, NY"
+  ]
+}

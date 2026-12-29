@@ -1,0 +1,99 @@
+{
+  "slug": "bespoke-designs-by-mary-ellen",
+  "name": "Bespoke Designs by Mary Ellen",
+  "logoText": "Bespoke Designs by Mary Ellen",
+  "category": "Bridal Alterations & Sewing",
+  "schemaType": "ProfessionalService",
+  "preset": "grooming-barber",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#5A4A3F",
+    "accent": "#D8C3A5",
+    "heroBg": "#F6EFE5"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "137 East Ave #201, Rochester, NY 14604",
+  "addressParts": {
+    "street": "137 East Ave #201",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14604"
+  },
+  "mapQuery": "137 East Ave #201, Rochester, NY 14604",
+  "phone": "(585) 429-0223",
+  "phoneHref": "tel:+15854290223",
+  "socialLink": "https://www.facebook.com/bespokedesignsNY",
+  "socialLabel": "Facebook",
+  "rating": "5.0",
+  "reviewCount": 12,
+  "hoursVerified": false,
+  "servicesHeading": "The Atelier",
+  "servicesIntro": "Call (585) 429-0223 to talk it through.",
+  "bookingLabel": "Request a Fitting",
+  "formHeading": "Request a Fitting",
+  "locationNote": "On East Ave in the East End",
+  "tagline": "Bridal alterations and custom sewing on East Avenue.",
+  "heroSubtitle": "Mary Ellen brings more than 30 years of sewing expertise to bridal fittings, custom design, and refined alterations.",
+  "services": [
+    {
+      "title": "Bridal Alterations",
+      "desc": "Expert fitting for wedding gowns, from straps to hems."
+    },
+    {
+      "title": "Bustles",
+      "desc": "A bustle suited to your gown's train."
+    },
+    {
+      "title": "Custom Design",
+      "desc": "Bespoke pieces created with you."
+    },
+    {
+      "title": "Men's & Women's Alterations",
+      "desc": "Precise fit adjustments for everyday and formal wear."
+    },
+    {
+      "title": "Fittings",
+      "desc": "Efficient, unhurried fittings that respect your schedule."
+    }
+  ],
+  "aboutHeading": "Meet Mary Ellen",
+  "aboutParagraphs": [
+    "Mary Ellen has over 30 years of professional sewing experience and a background in fashion design and clothing construction.",
+    "Her studio overlooks East Avenue in Rochester's East End arts district, where she collaborates with each client on fit and finish."
+  ],
+  "highlights": [
+    "5.0 ★ from 12 Google reviews",
+    "30+ years of sewing experience",
+    "Specialist in bridal alterations",
+    "Studio on East Avenue"
+  ],
+  "reviewThemes": [
+    {
+      "title": "A Glove-Like Fit",
+      "summary": "Brides say their dresses fit beautifully after Mary Ellen's work."
+    },
+    {
+      "title": "Eye for Detail",
+      "summary": "Clients admire how she perfects every part of a gown before sending it home."
+    },
+    {
+      "title": "Efficient Fittings",
+      "summary": "One bride appreciated quick, well-run fittings during a busy schedule."
+    }
+  ],
+  "photos": {
+    "hero": "bridal-1",
+    "secondary": "bridal-2",
+    "altHero": "Bride in a white wedding gown standing in a bright room",
+    "altSecondary": "Close-up of lace on a bridal gown"
+  },
+  "metaDescription": "Bespoke Designs by Mary Ellen, 137 East Ave #201, Rochester, NY. Bridal alterations and custom sewing, 5.0 stars. Call (585) 429-0223.",
+  "theme": "ivory-bridal-atelier",
+  "heroHeadline": "The dress, <em>perfected</em><br>for you.",
+  "heroBadges": [
+    "Bridal Specialist",
+    "30+ Years",
+    "East Avenue"
+  ]
+}

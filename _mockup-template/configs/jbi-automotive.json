@@ -1,0 +1,137 @@
+{
+  "slug": "jbi-automotive",
+  "name": "JBI Automotive",
+  "logoText": "JBI Automotive",
+  "category": "Auto Repair",
+  "schemaType": "AutoRepair",
+  "preset": "auto-shop",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#0B5C55",
+    "accent": "#F2A900",
+    "heroBg": "#FFFFFF"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "167 Lee Rd, Rochester, NY 14606",
+  "addressParts": {
+    "street": "167 Lee Rd",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14606"
+  },
+  "mapQuery": "167 Lee Rd, Rochester, NY 14606",
+  "phone": "(585) 512-8903",
+  "phoneHref": "tel:+15855128903",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "4.9",
+  "reviewCount": 54,
+  "hoursVerified": true,
+  "hoursShort": "Mon–Fri 9 AM – 5 PM",
+  "hoursSummary": "Mon–Fri 9:00 AM – 5:00 PM · Closed Sat & Sun",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Tuesday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "Closed"
+    },
+    {
+      "day": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Fr 09:00-17:00"
+  ],
+  "servicesHeading": "What We Fix",
+  "servicesIntro": "Call (585) 512-8903 to talk it through.",
+  "bookingLabel": "Schedule a Repair",
+  "formHeading": "Schedule Service",
+  "locationNote": "Shop is in the rear building",
+  "tagline": "Honest, clearly explained auto repair on Lee Road.",
+  "heroSubtitle": "Jerry at JBI Automotive walks you through what's going on with your car, then fixes it at a fair price.",
+  "services": [
+    {
+      "title": "Diagnostics",
+      "desc": "Patient troubleshooting, including those noises that are hard to pin down."
+    },
+    {
+      "title": "Brakes",
+      "desc": "Inspection and repair when your brakes squeal or feel off."
+    },
+    {
+      "title": "Routine Maintenance",
+      "desc": "Preventive care that helps you avoid bigger repairs later."
+    },
+    {
+      "title": "Oil Changes",
+      "desc": "Regular oil service to keep your engine healthy."
+    },
+    {
+      "title": "Suspension",
+      "desc": "Diagnosis and repair for creaks, clunks, and rough rides."
+    },
+    {
+      "title": "Inspections",
+      "desc": "A clear look at the condition of your vehicle."
+    }
+  ],
+  "aboutHeading": "The Mechanic You Can Trust",
+  "aboutParagraphs": [
+    "JBI Automotive is Jerry's repair shop in the rear building at 167 Lee Rd.",
+    "The shop earns repeat customers by explaining the work up front and standing behind fair pricing."
+  ],
+  "highlights": [
+    "4.9 ★ from 54 Google reviews",
+    "Every repair explained plainly",
+    "Fair, upfront pricing",
+    "Rear building at 167 Lee Rd"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Clear Explanations",
+      "summary": "Drivers who know little about cars say Jerry takes the time to explain the problem so they understand it."
+    },
+    {
+      "title": "Honest and Fair",
+      "summary": "Customers describe an honest mechanic who charges what he quotes."
+    },
+    {
+      "title": "Fixed Right",
+      "summary": "Reviewers praise careful diagnosis and repairs done right the first time."
+    }
+  ],
+  "photos": {
+    "hero": "mech-1",
+    "secondary": "mech-2",
+    "altHero": "Mechanic inspecting under the hood of a car",
+    "altSecondary": "Hands working on a car engine"
+  },
+  "metaDescription": "JBI Automotive, 167 Lee Rd (rear building), Rochester, NY. Honest auto repair and diagnostics, 4.9 stars. Open Mon–Fri 9–5. Call (585) 512-8903.",
+  "theme": "service-desk-teal",
+  "heroHeadline": "Repairs explained.<br><em>Done right.</em>",
+  "heroBadges": [
+    "4.9 ★ · 54 Google reviews",
+    "Rochester, NY"
+  ]
+}

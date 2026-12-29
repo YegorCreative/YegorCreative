@@ -1,0 +1,90 @@
+{
+  "slug": "new-creations-unisex-shop",
+  "name": "New Creations Unisex Shop",
+  "logoText": "New Creations Unisex Shop",
+  "category": "Barber Shop",
+  "schemaType": "HairSalon",
+  "preset": "grooming-barber",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#2317C9",
+    "accent": "#FF7A59",
+    "heroBg": "#2317C9"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "647 Jefferson Ave, Rochester, NY 14611",
+  "addressParts": {
+    "street": "647 Jefferson Ave",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14611"
+  },
+  "mapQuery": "647 Jefferson Ave, Rochester, NY 14611",
+  "phone": "(585) 436-2520",
+  "phoneHref": "tel:+15854362520",
+  "socialLink": "",
+  "socialLabel": "",
+  "rating": "4.4",
+  "reviewCount": 79,
+  "hoursVerified": false,
+  "servicesHeading": "In the Chair",
+  "servicesIntro": "Call (585) 436-2520 to talk it through.",
+  "bookingLabel": "Request an Appointment",
+  "formHeading": "Request Your Chair",
+  "tagline": "Fresh cuts by appointment on Jefferson Avenue.",
+  "heroSubtitle": "Sharp razor work and unhurried attention in a comfortable Jefferson Ave shop. Call ahead to claim your chair.",
+  "services": [
+    {
+      "title": "Haircuts",
+      "desc": "Clean, precise cuts for every look."
+    },
+    {
+      "title": "Razor Line-Ups",
+      "desc": "Crisp edges finished with a razor."
+    },
+    {
+      "title": "Unisex Styling",
+      "desc": "Cuts and shapes for everyone."
+    },
+    {
+      "title": "Beard Trims",
+      "desc": "Shaped and tidied beards."
+    }
+  ],
+  "aboutHeading": "Jefferson Ave Barbers",
+  "aboutParagraphs": [
+    "New Creations Unisex Shop is a professional barbershop at 647 Jefferson Ave in Rochester.",
+    "The barbers typically work by appointment, so give the shop a call before you head over."
+  ],
+  "highlights": [
+    "4.4 ★ from 79 Google reviews",
+    "Typically by appointment",
+    "Unisex cuts and razor work",
+    "647 Jefferson Ave"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Sharp Razor Work",
+      "summary": "A lifelong local calls out the razor skills and efficiency at the shop."
+    },
+    {
+      "title": "Comfortable & Affordable",
+      "summary": "Customers describe a relaxed shop that takes the time to make them look great."
+    }
+  ],
+  "photos": {
+    "hero": "newc-1",
+    "secondary": "newc-2",
+    "altHero": "Barber holding a neck duster brush in a barbershop",
+    "altSecondary": "Clients getting haircuts in a busy barbershop"
+  },
+  "metaDescription": "New Creations Unisex Shop, 647 Jefferson Ave, Rochester, NY. Barber shop for haircuts and razor work, by appointment. Call (585) 436-2520.",
+  "theme": "cobalt-coral-clipper",
+  "heroHeadline": "New cut.<br><em>New you.</em>",
+  "heroBadges": [
+    "By Appointment",
+    "Jefferson Ave",
+    "Unisex"
+  ]
+}

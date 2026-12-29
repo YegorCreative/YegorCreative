@@ -1,0 +1,137 @@
+{
+  "slug": "garcia-towing",
+  "name": "Garcia Towing LLC",
+  "logoText": "Garcia Towing LLC",
+  "category": "Towing Service",
+  "schemaType": "AutomotiveBusiness",
+  "preset": "auto-shop",
+  "heroStyle": "bespoke",
+  "palette": {
+    "primary": "#FFB000",
+    "accent": "#FFB000",
+    "heroBg": "#0F141B"
+  },
+  "area": "Rochester",
+  "isResidential": false,
+  "address": "310 Sherman St, Rochester, NY 14606",
+  "addressParts": {
+    "street": "310 Sherman St",
+    "city": "Rochester",
+    "state": "NY",
+    "zip": "14606"
+  },
+  "mapQuery": "310 Sherman St, Rochester, NY 14606",
+  "phone": "(585) 414-4360",
+  "phoneHref": "tel:+15854144360",
+  "socialLink": "https://www.facebook.com/profile.php?id=100071870854979",
+  "socialLabel": "Facebook",
+  "rating": "4.9",
+  "reviewCount": 361,
+  "hoursVerified": true,
+  "hoursShort": "Open 24/7",
+  "hoursSummary": "Open 24 hours, 7 days a week",
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "Open 24 hours"
+    },
+    {
+      "day": "Tuesday",
+      "time": "Open 24 hours"
+    },
+    {
+      "day": "Wednesday",
+      "time": "Open 24 hours"
+    },
+    {
+      "day": "Thursday",
+      "time": "Open 24 hours"
+    },
+    {
+      "day": "Friday",
+      "time": "Open 24 hours"
+    },
+    {
+      "day": "Saturday",
+      "time": "Open 24 hours"
+    },
+    {
+      "day": "Sunday",
+      "time": "Open 24 hours"
+    }
+  ],
+  "openingHoursSchema": [
+    "Mo-Su 00:00-23:59"
+  ],
+  "servicesHeading": "Roadside & Towing",
+  "servicesIntro": "Call (585) 414-4360 to talk it through.",
+  "bookingLabel": "Schedule a Tow",
+  "formHeading": "Schedule a Tow",
+  "tagline": "24/7 towing and roadside help in Rochester.",
+  "heroSubtitle": "Quick, careful towing and roadside assistance any hour of the day, from a Latino-owned and veteran-owned crew.",
+  "services": [
+    {
+      "title": "24/7 Towing",
+      "desc": "Emergency towing around the clock."
+    },
+    {
+      "title": "Jump Starts",
+      "desc": "A jump to get you moving again."
+    },
+    {
+      "title": "Lockouts",
+      "desc": "Help getting back into your vehicle."
+    },
+    {
+      "title": "Tire Changes",
+      "desc": "Roadside tire swaps."
+    },
+    {
+      "title": "Fuel Delivery",
+      "desc": "Gas brought out when you run dry."
+    },
+    {
+      "title": "Pull Outs",
+      "desc": "Recovery for stuck vehicles."
+    }
+  ],
+  "aboutHeading": "Ready Around the Clock",
+  "aboutParagraphs": [
+    "Garcia Towing keeps its fleet running 24/7 to handle towing emergencies across Rochester.",
+    "The crew, vehicles, and equipment are licensed, bonded, and insured for towing and transport."
+  ],
+  "highlights": [
+    "4.9 ★ from 361 Google reviews",
+    "Open 24 hours, 7 days a week",
+    "Licensed, bonded, and insured",
+    "Latino-owned and veteran-owned"
+  ],
+  "reviewThemes": [
+    {
+      "title": "Careful Handling",
+      "summary": "Drivers say their vehicles were protected and handled with care."
+    },
+    {
+      "title": "Calm in a Crisis",
+      "summary": "Stranded customers found the team made a stressful moment easier."
+    },
+    {
+      "title": "Fair & Communicative",
+      "summary": "Reviewers praise reasonable pricing and good communication."
+    }
+  ],
+  "photos": {
+    "hero": "tow-1",
+    "secondary": "tow-2",
+    "altHero": "Flatbed tow truck carrying a pickup truck",
+    "altSecondary": "Person changing a car tire"
+  },
+  "metaDescription": "Garcia Towing LLC, 310 Sherman St, Rochester, NY. 24/7 towing, jump starts, lockouts and roadside help. Rated 4.9. Call (585) 414-4360.",
+  "theme": "night-dispatch-amber",
+  "heroHeadline": "Stuck?<br><em>We're rolling.</em>",
+  "heroBadges": [
+    "24/7",
+    "Licensed & Insured",
+    "Veteran-Owned"
+  ]
+}
