@@ -1,0 +1,350 @@
+/* Portfolio: Apps highlights */
+.portfolio-page #portfolio-apps {
+    padding: 28px 0 24px;
+}
+
+#portfolio-apps,
+#portfolio-apps * {
+    box-sizing: border-box;
+}
+
+#portfolio-apps .pfa__panel {
+    padding: clamp(16px, 3vw, 36px);
+    border: 1px solid rgba(124, 58, 237, 0.13);
+    border-radius: var(--yc-radius-shell, 32px);
+    background: linear-gradient(135deg, #f5f0ff 0%, #fdfbff 55%, #f3efff 100%);
+}
+
+#portfolio-apps .pfa__header {
+    margin: 0 0 26px;
+    text-align: center;
+}
+
+#portfolio-apps h2#pfa-heading {
+    margin: 0 0 8px;
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(30px, 4vw, 40px);
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--fast-ink, #111827);
+}
+
+#portfolio-apps .pfa__intro {
+    max-width: 760px;
+    margin: 0 auto;
+    color: var(--fast-muted, #4b5563);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+#portfolio-apps ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#portfolio-apps .pfa__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+}
+
+#portfolio-apps .pfa-card {
+    min-width: 0;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(124, 58, 237, 0.14);
+    border-radius: var(--yc-radius-card, 24px);
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.08);
+    text-align: left;
+    transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+#portfolio-apps .pfa-card__art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 156px;
+    padding: 26px;
+    border-radius: 17px;
+    background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.95) 0, transparent 65%), linear-gradient(135deg, #e9ddff, #f6f1ff);
+}
+
+#portfolio-apps .pfa-card__art--chessme {
+    background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.95) 0, transparent 65%), linear-gradient(135deg, #ddd0fb, #eee9ff);
+}
+
+#portfolio-apps .pfa-card__art--guardians {
+    background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.95) 0, transparent 65%), linear-gradient(135deg, #e7e0fc, #f8eeff);
+}
+
+#portfolio-apps .pfa-card__art--fastwise {
+    background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.95) 0, transparent 65%), linear-gradient(135deg, #eee0ff, #ece8ff);
+}
+
+#portfolio-apps img.pfa-card__icon {
+    display: block;
+    width: 96px;
+    height: 96px;
+    max-width: 100%;
+    margin: 0;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 12px 24px rgba(76, 29, 149, 0.20);
+    transition: transform 200ms ease;
+}
+
+#portfolio-apps .pfa-card__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    padding: 18px 10px 10px;
+}
+
+#portfolio-apps h3.pfa-card__title {
+    margin: 0 0 6px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--fast-ink, #111827);
+    overflow-wrap: break-word;
+}
+
+#portfolio-apps .pfa-card__tagline {
+    margin: 0 0 14px;
+    color: var(--fast-muted, #4b5563);
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+#portfolio-apps .pfa-card__platforms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 20px;
+}
+
+#portfolio-apps .pfa-card__platforms li {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #f3edff;
+    color: #6d28d9;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+#portfolio-apps .pfa-card__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid rgba(124, 58, 237, 0.10);
+    transition: opacity 200ms ease, transform 200ms ease;
+}
+
+#portfolio-apps a.pfa-btn,
+#portfolio-apps .pfa-soon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    min-height: 44px;
+    margin: 0;
+    padding: 8px 16px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+}
+
+#portfolio-apps a.pfa-btn--primary {
+    background: #7c3aed;
+    border-color: #7c3aed;
+    color: #fff;
+}
+
+#portfolio-apps a.pfa-btn--primary:hover {
+    background: #6d28d9;
+    border-color: #6d28d9;
+    color: #fff;
+}
+
+#portfolio-apps a.pfa-btn--secondary {
+    background: #fff;
+    border-color: rgba(124, 58, 237, 0.35);
+    color: #6d28d9;
+}
+
+#portfolio-apps a.pfa-btn--secondary:hover {
+    background: #f3edff;
+    color: #5b21b6;
+}
+
+#portfolio-apps a.pfa-btn:focus-visible {
+    outline: 3px solid #7c3aed;
+    outline-offset: 3px;
+}
+
+#portfolio-apps .pfa-soon {
+    min-height: 30px;
+    padding: 4px 12px;
+    background: #f3f4f6;
+    border-color: #e5e7eb;
+    color: #4b5563;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+@media (min-width: 640px) {
+    #portfolio-apps .pfa__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 960px) {
+    #portfolio-apps .pfa__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 640px) {
+    #portfolio-apps .pfa-card__actions {
+        opacity: 0;
+        transform: translateY(6px);
+        pointer-events: none;
+    }
+}
+
+@media (hover: none), (pointer: coarse) {
+    @media (min-width: 640px) {
+        #portfolio-apps.pfa--interactive .pfa-card__actions {
+            opacity: 0;
+            transform: translateY(6px);
+            pointer-events: none;
+        }
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    #portfolio-apps .pfa-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(124, 58, 237, 0.48);
+        box-shadow: 0 22px 44px rgba(124, 58, 237, 0.22);
+    }
+
+    #portfolio-apps .pfa-card:hover img.pfa-card__icon {
+        transform: scale(1.05);
+    }
+
+    #portfolio-apps .pfa-card:hover .pfa-card__actions {
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+    }
+}
+
+#portfolio-apps .pfa-card:focus-within,
+#portfolio-apps .pfa-card.is-active,
+#portfolio-apps .pfa-card.is-pointer-hovered {
+    transform: translateY(-6px);
+    border-color: rgba(124, 58, 237, 0.48);
+    box-shadow: 0 22px 44px rgba(124, 58, 237, 0.22);
+}
+
+#portfolio-apps .pfa-card:focus-within img.pfa-card__icon,
+#portfolio-apps .pfa-card.is-active img.pfa-card__icon,
+#portfolio-apps .pfa-card.is-pointer-hovered img.pfa-card__icon {
+    transform: scale(1.05);
+}
+
+#portfolio-apps .pfa-card:focus-within .pfa-card__actions,
+#portfolio-apps .pfa-card.is-active .pfa-card__actions,
+#portfolio-apps .pfa-card.is-pointer-hovered .pfa-card__actions {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+}
+
+@media (max-width: 639px) {
+    #portfolio-apps {
+        padding: 20px 0;
+    }
+
+    #portfolio-apps .pfa__panel {
+        padding: 22px 12px 12px;
+        border-radius: 24px;
+    }
+
+    #portfolio-apps .pfa__header {
+        margin-bottom: 20px;
+    }
+
+    #portfolio-apps .pfa-card__art {
+        min-height: 128px;
+        padding: 20px;
+    }
+
+    #portfolio-apps img.pfa-card__icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 19px;
+    }
+}
+
+@media (max-width: 359px) {
+    #portfolio-apps .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    #portfolio-apps .pfa__panel {
+        padding: 20px 8px 8px;
+    }
+
+    #portfolio-apps .pfa-card__body {
+        padding-left: 6px;
+        padding-right: 6px;
+    }
+
+    #portfolio-apps a.pfa-btn {
+        padding-left: 12px;
+        padding-right: 12px;
+        font-size: 13px;
+    }
+
+    #portfolio-apps .pfa-card__actions {
+        gap: 6px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #portfolio-apps .pfa-card,
+    #portfolio-apps .pfa-card__icon,
+    #portfolio-apps .pfa-card__actions {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    #portfolio-apps .pfa-card,
+    #portfolio-apps img.pfa-card__icon,
+    #portfolio-apps .pfa-card__actions {
+        transform: none !important;
+    }
+}
