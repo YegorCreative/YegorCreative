@@ -5,7 +5,10 @@
     'matching-memoji.html': 'games.html',
     'sweet-15.html': 'games.html',
     'green-light.html': 'games.html',
-    'drop-15.html': 'games.html'
+    'drop-15.html': 'games.html',
+    'chessme.html': 'games.html',
+    'chessme-privacy.html': 'games.html',
+    'chessme-support.html': 'games.html'
   };
 
   const MORE_FILES = {
