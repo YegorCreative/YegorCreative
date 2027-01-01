@@ -85,6 +85,10 @@
     background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.95) 0, transparent 65%), linear-gradient(135deg, #eee0ff, #ece8ff);
 }
 
+#portfolio-apps .pfa-card__art--letuspray {
+    background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.95) 0, transparent 65%), linear-gradient(135deg, #dce5ff, #ece8ff);
+}
+
 #portfolio-apps img.pfa-card__icon {
     display: block;
     width: 96px;
@@ -215,13 +219,6 @@
     #portfolio-apps .pfa__grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-}
-
-@media (min-width: 960px) {
-    #portfolio-apps .pfa__grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
 }
 
 @media (hover: hover) and (pointer: fine) and (min-width: 640px) {
